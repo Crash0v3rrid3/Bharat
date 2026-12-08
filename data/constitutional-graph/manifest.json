@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "amendment_editorial_relationships": 334,
+    "high_court_notes": 25,
+    "high_court_article_mentions": 2060652,
+    "high_court_article_year_edges": 24927,
+    "supreme_court_article_mentions": 7267,
+    "supreme_court_citation_rows": 4130,
+    "supreme_court_article_year_edges": 2112,
+    "article_relationship_notes": 462,
+    "relationship_edges": 27373
+  },
+  "high_court_source_revision": "30e604222ae94c9881dd42626b2cd07294cf1e56",
+  "verification": "source_reference_aggregates_not_legal_holdings"
+}
