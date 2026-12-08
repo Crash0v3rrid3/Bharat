@@ -53,3 +53,7 @@ Snapshot: 1 May 2026; upstream reports amendments through the 106th Amendment Ac
 - [[Constitution/Appendices/Appendix I|The Constitution (One Hundredth Amendment) Act, 2015]]
 - [[Constitution/Appendices/Appendix II|The Constitution (Application to Jammu and Kashmir) Order, 2019]]
 - [[Constitution/Appendices/Appendix III|Declaration under article 370(3) of the Constitution]]
+
+## Amendment history
+
+- [[Constitution/Amendments/Index|Constitutional amendments 1–106]]

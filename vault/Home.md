@@ -1,10 +1,12 @@
-# India
+# India — Legal knowledge vault
 
 - [[Constitution/Index|Constitution of India]]
-- [[Central Acts/Index|Central Acts]]
-- [[State Acts/Index|State Acts]]
-- [[Subordinate Legislation/Index|Rules and regulations]]
-- [[Judgments/Index|Judgments]]
+- [[Constitution/Amendments/Index|Constitutional amendment register]]
+- [[Statutes/Index|All Acts, rules and other statutory documents]]
+- [[Central Acts/Index|Central Acts and rules]]
+- [[State Acts/Index|State and UT legislation]]
+- [[Subordinate Legislation/Index|Subordinate legislation]]
+- [[Judgments/Index|Judicial decisions and sources]]
 - [[Gazette/Index|Gazette and amendments]]
 
-Open the vault folder in Obsidian. Only the Constitution snapshot has been ingested initially; other indexes identify pending corpora.
+Research corpus: 10,458 imported statutory documents plus the Constitution. Not authoritative legal text; verify against official sources.
