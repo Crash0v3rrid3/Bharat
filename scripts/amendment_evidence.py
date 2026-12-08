@@ -8,6 +8,7 @@ import argparse
 import collections
 import concurrent.futures
 import hashlib
+import os
 import json
 import re
 import subprocess
@@ -23,7 +24,8 @@ ROOT=Path("vault")
 OUT=ROOT/"Constitution/Instrument Evidence"
 DATA=Path("data/amendment-evidence")
 ROUTE=ROOT/"Constitution/Amendment Sources/source-route-manifest.json"
-HOSTS=PDF_HOSTS|{"bombayhighcourt.gov.in","www.bombayhighcourt.gov.in","prsindia.org","www.prsindia.org","eparlib.sansad.in","legalaidclinic.puchd.ac.in","dtf.in","www.ppsingh.org"}
+HOSTS=PDF_HOSTS|{"bombayhighcourt.gov.in","www.bombayhighcourt.gov.in","prsindia.org","www.prsindia.org","eparlib.sansad.in","legalaidclinic.puchd.ac.in","dtf.in","www.ppsingh.org","dearcolleague.in","www.dearcolleague.in"}
+ALTERNATE={66:["https://www.legislative.gov.in/static/uploads/2025/07/ea709c4d92276c96a05a4a72b4f032c9.pdf"],72:["https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/202310191777381238.pdf"],91:["https://dearcolleague.in/constitution/amendments/91.pdf"],92:["https://dearcolleague.in/constitution/amendments/92.pdf"]}
 COMP="https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf"
 EDITION_URLS=[
     "https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf",
@@ -65,7 +67,8 @@ def article_refs(s,valid):
         if k in valid:result.add(k)
     return sorted(result,key=article_order),ranges
 def register():
-    raw,url=fetch(REG,HOSTS,5*1024*1024)
+    try:raw,url=fetch(REG,HOSTS,5*1024*1024)
+    except Exception:raw,url=fetch(REG.replace("://bombayhighcourt.","://www.bombayhighcourt."),HOSTS,5*1024*1024)
     soup=BeautifulSoup(raw,"html.parser")
     result={}
     for tr in soup.find_all("tr"):
@@ -97,21 +100,21 @@ def pdf_bytes(url):
     raw,final=fetch(url.split("#",1)[0],HOSTS,120*1024*1024)
     if not raw.startswith(b"%PDF"):raise ValueError("response is not PDF")
     return raw,final
-def page_text(page,ocr):
+def page_text(page,ocr,force=False):
     s=page.get_text(sort=True)
-    if len(re.findall(r"[A-Za-z]",s))>=35 or not ocr:return s,"text_layer"
+    if (len(re.findall(r"[A-Za-z]",s))>=35 and not force) or not ocr:return s,"text_layer"
     # OCR is a last resort for image-only or practically empty text layers.
-    pix=page.get_pixmap(matrix=pymupdf.Matrix(2.5,2.5),alpha=False)
+    pix=page.get_pixmap(matrix=pymupdf.Matrix(1.7,1.7),colorspace=pymupdf.csGRAY,alpha=False)
     with tempfile.TemporaryDirectory() as td:
         p=Path(td)/"page.png";pix.save(p)
-        proc=subprocess.run(["tesseract",str(p),"stdout","-l","eng","--psm","3"],capture_output=True,text=True,timeout=100)
+        proc=subprocess.run(["tesseract",str(p),"stdout","-l","eng","--psm","3"],capture_output=True,text=True,timeout=120,env=dict(os.environ,OMP_THREAD_LIMIT="1"))
         if proc.returncode:raise ValueError("OCR process failed")
         return proc.stdout,"ocr"
-def extract(raw,ocr):
+def extract(raw,ocr,force=False):
     with pymupdf.open(stream=raw,filetype="pdf") as doc:
         if len(doc)>1200:raise ValueError("PDF too large")
         if ocr and len(doc)>80:raise ValueError("OCR page bound")
-        pages=[page_text(p,ocr) for p in doc]
+        pages=[page_text(p,ocr,force) for p in doc]
     return pages
 def export_private(local,n,pages,meta):
     if not local:return
@@ -122,6 +125,7 @@ def export_private(local,n,pages,meta):
 def individual(n,route,entry,local,ocr):
     failures=[];candidates=[]
     if route["status"]!="official_compilation_scope":candidates.append((route["url"],route.get("sha256"),route["status"]))
+    candidates.extend((u,None,"alternate_source_candidate") for u in ALTERNATE.get(n,[]))
     candidates.extend((u,None,"court_register_act_link") for u in entry.get("act_links",[]))
     candidates.append((f"https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C{n:03d}Act.pdf",None,"court_archive_candidate"))
     seen=set()
@@ -132,8 +136,8 @@ def individual(n,route,entry,local,ocr):
             raw,final=pdf_bytes(url);h=sha(raw)
             if pinned and h!=pinned:raise ValueError("pinned source checksum changed")
             pages=extract(raw,False)
-            if not identity(n,[p for p,_ in pages]) and ocr and any(len(re.findall(r"[A-Za-z]",p))<35 for p,_ in pages):
-                pages=extract(raw,True)
+            if not identity(n,[p for p,_ in pages]) and ocr and len(pages)<=80:
+                pages=extract(raw,True,True)
             if not identity(n,[p for p,_ in pages]):
                 raise ValueError("identity not established from extracted enactment text")
             if any(len(re.findall(r"[A-Za-z]",p))<35 for p,_ in pages) and ocr and len(pages)<=80:
@@ -215,13 +219,14 @@ def history(recs):
                      "source_pdf":route.get("source_pdf"),"extraction_status":route.get("status"),
                      "verification":"source_route_only_missing_historical_wording_not_restored"})
     return rows
-def run(local,ocr):
+def run(local,ocr,retry=False):
+    previous=json.loads((DATA/"manifest.json").read_text()) if retry and (DATA/"manifest.json").is_file() else {}
     routes=json.loads(ROUTE.read_text())["records"]
     try:reg,register_hash=register();register_error=None
     except Exception as e:reg={};register_hash=None;register_error=str(e)
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        futures={n:pool.submit(individual,n,routes[str(n)],reg.get(n,{}),local,ocr) for n in range(1,107)}
-        recs={}
+    recs={int(k):v for k,v in previous.get("records",{}).items() if v.get("status") in ("text_layer_extracted","extracted_with_ocr_review")}
+    with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+        futures={n:pool.submit(individual,n,routes[str(n)],reg.get(n,{}),local,ocr) for n in range(1,107) if n not in recs}
         for n,f in futures.items():
             recs[n]=f.result()
             print("amendment",n,recs[n]["status"],flush=True)
@@ -261,7 +266,9 @@ def run(local,ocr):
         lines.extend(["","No conclusion about partial commencement, retrospectivity, invalidity or operative wording is inferred."])
         write(ROOT/(dest+".md"),"\n".join(lines)+"\n")
         index.append(f"- [[{dest}|Amendment {n:03d}]] — {rec['status'].replace('_',' ')}")
-    ed=edition(local);hist=history(recs)
+    ed=previous.get("historical_edition",{})
+    if ed.get("status")!="text_layer_extracted":ed=edition(local)
+    hist=history(recs)
     unique={json.dumps(e,sort_keys=True):e for e in edges};edges=[unique[k] for k in sorted(unique)]
     for e in edges:
         for key in ("source","target"):
@@ -284,8 +291,9 @@ def self_test():
     assert article_refs("243P to 243R",a)[0]==["243P","243Q","243R"]
     assert ART_RE.search("2. Amendment of article 15.")
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--ocr",action="store_true");p.add_argument("--local-text",type=Path)
+    p=argparse.ArgumentParser();p.add_argument("--self-test",action="store_true");p.add_argument("--ocr",action="store_true");p.add_argument("--local-text",type=Path);p.add_argument("--retry-missing",action="store_true")
     a=p.parse_args();self_test()
     if not a.self_test:
         if a.local_text and not a.local_text.resolve().is_relative_to(Path("local").resolve()):p.error("private text output must stay in ignored local/")
-        run(a.local_text,a.ocr)
+        if a.local_text and a.retry_missing:p.error("retry mode preserves evidence only; use full run for local text export")
+        run(a.local_text,a.ocr,a.retry_missing)
