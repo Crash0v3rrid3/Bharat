@@ -4,6 +4,8 @@ Source: https://github.com/vijaya22/constitution-history/tree/a030d7e38422ca0d94
 
 Unofficial reconstruction, with missing historical wording where noted upstream. Not proof of operative text. Dates in commit trailers are source claims.
 
+[[Constitution/Reconstructed History/Chronology and gaps|Chronology and unresolved wording placeholders]]
+
 - [[Constitution/Reconstructed History/Version 0 c3d3c9f3|Version 0]]
 - [[Constitution/Reconstructed History/Version 1 3cb51d4f|Version 1]]
 - [[Constitution/Reconstructed History/Version 3 8e3246df|Version 3]]
