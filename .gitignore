@@ -6,3 +6,4 @@ vault/.obsidian/workspace-mobile.json
 *.parquet
 *.sqlite
 *.sqlite3
+local/
