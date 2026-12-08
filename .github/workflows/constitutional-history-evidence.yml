@@ -1,0 +1,35 @@
+name: Constitutional history evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/constitutional-history-evidence.yml']
+permissions:
+  contents: write
+concurrency:
+  group: constitutional-history-evidence
+  cancel-in-progress: false
+jobs:
+  index:
+    if: github.repository_id == '1487981344'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            vault/Constitution/Reconstructed History
+            data/constitutional-history
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scripts/constitutional_history_evidence.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/constitutional-history "vault/Constitution/Reconstructed History/Chronology and gaps.md"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Publish reconstructed constitutional chronology and wording gap index"
+          git pull --rebase origin main
+          git push origin HEAD:main
