@@ -268,3 +268,10 @@ Provided that no such order shall be made after the expiry of the period of two 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 338|Article 338]]
+- [[Constitution/Articles/Article 338A|Article 338A]]

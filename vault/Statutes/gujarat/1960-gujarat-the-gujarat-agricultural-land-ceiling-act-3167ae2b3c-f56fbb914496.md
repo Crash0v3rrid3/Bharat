@@ -978,3 +978,11 @@ Explanation to sub-section (3) was inserted by Guj. 4 of 1968, s. 2 (5). New sec
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 291|Article 291]]
+- [[Constitution/Articles/Article 342|Article 342]]
+- [[Constitution/Articles/Article 366|Article 366]]

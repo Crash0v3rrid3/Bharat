@@ -375,3 +375,9 @@ Provided that no record relating to an order or a resolution shall be called for
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 166|Article 166]]

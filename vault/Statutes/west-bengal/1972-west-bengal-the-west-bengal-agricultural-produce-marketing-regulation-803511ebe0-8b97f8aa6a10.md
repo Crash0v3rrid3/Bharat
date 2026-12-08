@@ -248,3 +248,9 @@ SCHEDULE See section 2 (1)(a).1 I. Cereals(cid:9) • • •(cid:9) (1) Paddy
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 304|Article 304]]

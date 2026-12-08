@@ -522,3 +522,9 @@ SERVANTS SERVICE ASSOCIATIONS RECOGNITION RULES, 1981. (G.O.Ms.No.581, Housing &
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 14|Article 14]]

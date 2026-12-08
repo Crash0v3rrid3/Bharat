@@ -352,3 +352,9 @@ SCHEDULE II See sections 2(o), 4(1), 5 and 6 TABLE 1 Applicable to wholly or par
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 110|Article 110]]

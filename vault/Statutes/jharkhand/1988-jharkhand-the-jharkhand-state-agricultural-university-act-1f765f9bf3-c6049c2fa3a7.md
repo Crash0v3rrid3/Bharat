@@ -491,3 +491,9 @@ An Act to amend The Jharkhand Agriculture University Act-2000 (adopted) In the 6
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 321|Article 321]]

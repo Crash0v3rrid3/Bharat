@@ -136,3 +136,10 @@ ADDITIONAL SECRETARY -mm)(oor2n 6)cro&qc eonn1thj OL •iii 2'J bO*Dil cnm3afl f
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 343|Article 343]]
+- [[Constitution/Articles/Article 348|Article 348]]

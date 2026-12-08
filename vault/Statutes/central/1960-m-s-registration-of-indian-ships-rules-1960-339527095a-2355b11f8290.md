@@ -282,3 +282,9 @@ TO J(I IL J .t & c-'o c =.+lt {^ E ()o 8p G'E tr< Qo) N ; ll 1 ls 3 s p Y9 s o C
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 6|Article 6]]

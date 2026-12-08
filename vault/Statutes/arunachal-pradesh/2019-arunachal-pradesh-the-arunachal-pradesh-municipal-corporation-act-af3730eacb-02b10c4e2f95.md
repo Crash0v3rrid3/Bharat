@@ -2028,3 +2028,10 @@ Explanation: The entries in the second column of the following table headed Subj
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243ZD|Article 243ZD]]
+- [[Constitution/Articles/Article 366|Article 366]]

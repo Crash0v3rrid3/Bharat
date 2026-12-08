@@ -375,3 +375,9 @@ SECOND SCHEDULE See section 37(10) Form of oath or affirmation of Chief Executiv
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 236|Article 236]]

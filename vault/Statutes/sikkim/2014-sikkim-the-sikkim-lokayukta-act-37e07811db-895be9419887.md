@@ -305,3 +305,10 @@ Provided that cases which were instituted or registered prior to the commencemen
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 194|Article 194]]
+- [[Constitution/Articles/Article 320|Article 320]]

@@ -240,3 +240,16 @@ THE FOURTH SCHEDULE. Omitted by the Citizenship (Amendment) Act, 2005 (32 of 200
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 124|Article 124]]
+- [[Constitution/Articles/Article 16|Article 16]]
+- [[Constitution/Articles/Article 217|Article 217]]
+- [[Constitution/Articles/Article 5|Article 5]]
+- [[Constitution/Articles/Article 58|Article 58]]
+- [[Constitution/Articles/Article 6|Article 6]]
+- [[Constitution/Articles/Article 66|Article 66]]
+- [[Constitution/Articles/Article 8|Article 8]]

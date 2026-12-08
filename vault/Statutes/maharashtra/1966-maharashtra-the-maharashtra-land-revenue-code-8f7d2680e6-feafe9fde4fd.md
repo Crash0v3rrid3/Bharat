@@ -1831,3 +1831,10 @@ AND THE RECOGNISED BOOKSELLERS
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 244|Article 244]]
+- [[Constitution/Articles/Article 342|Article 342]]

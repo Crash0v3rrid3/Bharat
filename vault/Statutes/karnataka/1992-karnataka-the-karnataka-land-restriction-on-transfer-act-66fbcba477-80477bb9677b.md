@@ -76,3 +76,9 @@ NOTIFICATION Bangalore, dated 16th April 1993 NO.HUD 121 MNJ 90(P) S.O.No.651.- 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 348|Article 348]]

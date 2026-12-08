@@ -189,3 +189,9 @@ An Act further to amend the Karnataka Small Cause Courts Act, 1964 and the Karna
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 236|Article 236]]

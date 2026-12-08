@@ -4143,3 +4143,12 @@ REPEAL AND SAVINGS
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 147|Article 147]]
+- [[Constitution/Articles/Article 226|Article 226]]
+- [[Constitution/Articles/Article 227|Article 227]]
+- [[Constitution/Articles/Article 363|Article 363]]

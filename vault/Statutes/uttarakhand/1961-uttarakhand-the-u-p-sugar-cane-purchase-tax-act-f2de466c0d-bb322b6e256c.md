@@ -123,3 +123,9 @@ Provided that a court convicting a person under this section for removing or cau
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 213|Article 213]]

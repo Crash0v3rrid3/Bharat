@@ -330,3 +330,10 @@ FORMS OF OATHS OR AFFIRMATIONS I Form of oath or affirmation to be made by a can
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239|Article 239]]
+- [[Constitution/Articles/Article 239AA|Article 239AA]]

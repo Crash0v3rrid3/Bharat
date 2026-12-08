@@ -166,3 +166,9 @@ THE FOURTH SCHEDULE.—Rep. by s. 2 and the First Schedule, ibid. (w.e.f. 3-9-20
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239|Article 239]]

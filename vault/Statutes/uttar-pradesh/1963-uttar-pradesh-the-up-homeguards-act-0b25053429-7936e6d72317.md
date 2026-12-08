@@ -96,3 +96,9 @@ Explanation.-A home guard shall not be deemed to be a holder of a civil post mer
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 12|Article 12]]

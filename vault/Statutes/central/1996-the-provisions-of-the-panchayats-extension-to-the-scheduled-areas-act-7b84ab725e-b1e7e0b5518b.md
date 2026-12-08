@@ -56,3 +56,9 @@ Provided that all the Panchayats existing immediately before such date shall con
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 244|Article 244]]

@@ -102,3 +102,9 @@ Provided that nothing contained in this section shall affect the power of the Go
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 22|Article 22]]

@@ -68,3 +68,9 @@ Provided that these rules shall not apply to sitting judge of the High Court app
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 217|Article 217]]

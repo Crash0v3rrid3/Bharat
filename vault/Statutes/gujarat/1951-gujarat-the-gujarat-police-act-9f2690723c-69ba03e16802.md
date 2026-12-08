@@ -830,3 +830,9 @@ SCHEDULE - III (See sub-section 3) of section 167) Year No. Short Title. Amendme
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 311|Article 311]]

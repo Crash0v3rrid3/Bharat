@@ -24,3 +24,9 @@ SECTIONS 1- Short title and extent. 2- Amendment of section 137 of Act V of 1908
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 201|Article 201]]

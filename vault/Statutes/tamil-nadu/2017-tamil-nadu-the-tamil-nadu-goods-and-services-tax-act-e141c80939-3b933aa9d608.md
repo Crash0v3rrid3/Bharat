@@ -1619,3 +1619,14 @@ ON BEHALF OF THE GOVERNMENT OF TAMIL NADU
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 1|Article 1]]
+- [[Constitution/Articles/Article 243|Article 243]]
+- [[Constitution/Articles/Article 243P|Article 243P]]
+- [[Constitution/Articles/Article 279A|Article 279A]]
+- [[Constitution/Articles/Article 371|Article 371]]
+- [[Constitution/Articles/Article 371A|Article 371A]]

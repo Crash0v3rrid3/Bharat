@@ -789,3 +789,9 @@ THE TENTH SCHEDULE See section 76(b) AMENDMENTS TO THE TRIPURA (COURTS) ORDER, 1
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239|Article 239]]

@@ -1080,3 +1080,16 @@ Provided further, that if the thing in question is liable to speedy and natural 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 13|Article 13]]
+- [[Constitution/Articles/Article 14|Article 14]]
+- [[Constitution/Articles/Article 19|Article 19]]
+- [[Constitution/Articles/Article 20|Article 20]]
+- [[Constitution/Articles/Article 254|Article 254]]
+- [[Constitution/Articles/Article 298|Article 298]]
+- [[Constitution/Articles/Article 302|Article 302]]
+- [[Constitution/Articles/Article 47|Article 47]]

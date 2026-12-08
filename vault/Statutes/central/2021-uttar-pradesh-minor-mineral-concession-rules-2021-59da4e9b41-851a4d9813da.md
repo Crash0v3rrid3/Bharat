@@ -912,3 +912,9 @@ FIFTH SCHEDULE 42 str{ q-iyr 3t-{ilEIRq I!d, 2s 3r({t, 292.1 I 2 3 4 April First
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 348|Article 348]]

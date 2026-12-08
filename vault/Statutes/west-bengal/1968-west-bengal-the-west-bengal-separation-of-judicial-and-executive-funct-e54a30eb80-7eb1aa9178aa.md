@@ -402,3 +402,9 @@ PART I1A. I.—Powers with which an Executive Magistrate of the First Class may 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 237|Article 237]]

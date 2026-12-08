@@ -97,3 +97,9 @@ Provided that no such order shall be made after 1he expiry of a penod of two yea
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 341|Article 341]]

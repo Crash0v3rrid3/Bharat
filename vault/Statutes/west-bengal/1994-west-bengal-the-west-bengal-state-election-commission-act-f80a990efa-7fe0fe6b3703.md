@@ -111,3 +111,11 @@ Provided that the poll on any day shall continue for a period of not less than e
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243|Article 243]]
+- [[Constitution/Articles/Article 243K|Article 243K]]
+- [[Constitution/Articles/Article 243P|Article 243P]]

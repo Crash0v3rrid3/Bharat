@@ -87,3 +87,10 @@ NEW DELHI AND PUBLISHED JV THE MANAGER OF PUBLICATIONS, DELHI,
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 148|Article 148]]
+- [[Constitution/Articles/Article 299|Article 299]]

@@ -284,3 +284,9 @@ PART III – BOMBAY ACTS. Year. No. Short title. Extent of amendment. 1 2 3 4 18
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 237|Article 237]]

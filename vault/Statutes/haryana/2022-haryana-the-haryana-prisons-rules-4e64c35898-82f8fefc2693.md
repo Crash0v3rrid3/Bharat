@@ -3267,3 +3267,10 @@ Provided that no product shall be sold above the maximum retail price under any 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 161|Article 161]]
+- [[Constitution/Articles/Article 39A|Article 39A]]

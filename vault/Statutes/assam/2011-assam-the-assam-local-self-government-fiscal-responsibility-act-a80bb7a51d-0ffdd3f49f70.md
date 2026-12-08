@@ -130,3 +130,10 @@ FISCAL IN DIC ATORS FY FY F Y FY FY A. Revenue Account
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243H|Article 243H]]
+- [[Constitution/Articles/Article 243X|Article 243X]]

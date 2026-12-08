@@ -174,3 +174,10 @@ SATYAPRIYA RATH Deputy Secretary to Government Ex.Gaz.No.148-173+400
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 202|Article 202]]
+- [[Constitution/Articles/Article 280|Article 280]]

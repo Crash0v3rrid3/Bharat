@@ -365,3 +365,9 @@ THE SCHEDULE See section 33 (1) Sl. No. Breach of provisions of this Act or rule
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 12|Article 12]]

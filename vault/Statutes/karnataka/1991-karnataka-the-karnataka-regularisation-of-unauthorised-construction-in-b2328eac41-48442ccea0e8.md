@@ -84,3 +84,9 @@ NOTIFICATION Bangalore, dated 28th July 1992 No.HUD 291 MNJ 92 S.O.2281.- In exe
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 348|Article 348]]

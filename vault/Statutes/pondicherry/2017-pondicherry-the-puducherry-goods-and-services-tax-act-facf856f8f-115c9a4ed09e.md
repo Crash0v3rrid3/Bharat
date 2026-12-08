@@ -1647,3 +1647,15 @@ STATEMENT OF OBJECTS AND REASONS FOR THE PUDUCHERRY GOODS AND SERVICES TAX (SECO
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 1|Article 1]]
+- [[Constitution/Articles/Article 239B|Article 239B]]
+- [[Constitution/Articles/Article 243|Article 243]]
+- [[Constitution/Articles/Article 243P|Article 243P]]
+- [[Constitution/Articles/Article 279A|Article 279A]]
+- [[Constitution/Articles/Article 371A|Article 371A]]
+- [[Constitution/Articles/Article 371J|Article 371J]]

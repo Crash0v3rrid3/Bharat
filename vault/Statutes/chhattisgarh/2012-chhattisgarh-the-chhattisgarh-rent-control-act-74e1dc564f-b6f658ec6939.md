@@ -188,3 +188,9 @@ An Act further to amend the Chhattisgarh Rent Control Acl, 2011 (No. 19of2012). 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 136|Article 136]]

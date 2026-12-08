@@ -196,3 +196,11 @@ THE FIRST SCHEDULE See Section 3(2) I......................... having been appoi
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 236|Article 236]]
+- [[Constitution/Articles/Article 311|Article 311]]
+- [[Constitution/Articles/Article 324|Article 324]]

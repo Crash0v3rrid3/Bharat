@@ -1026,3 +1026,10 @@ THIRD SCHEDULE Form of oath or affirmation to be made by a member of a Gram Panc
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 341|Article 341]]
+- [[Constitution/Articles/Article 342|Article 342]]

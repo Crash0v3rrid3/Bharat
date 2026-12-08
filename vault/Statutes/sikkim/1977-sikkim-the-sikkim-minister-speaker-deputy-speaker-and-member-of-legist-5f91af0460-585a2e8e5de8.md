@@ -76,3 +76,9 @@ TS TO THE SIKKIM MINISTERS, SPEAKER, DEPUTY SPEAKER AND MEMBERS OF THE LEG NO. O
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 207|Article 207]]

@@ -2629,3 +2629,11 @@ Provided that the offices of the Mayors reserved under this section shall be all
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 20|Article 20]]
+- [[Constitution/Articles/Article 311|Article 311]]
+- [[Constitution/Articles/Article 334|Article 334]]

@@ -32,3 +32,9 @@ THE FIRST SCHEDULE. (See section 2.) 1 THE SECOND 'SCHEDULE. (See section 3.) Ce
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 266|Article 266]]

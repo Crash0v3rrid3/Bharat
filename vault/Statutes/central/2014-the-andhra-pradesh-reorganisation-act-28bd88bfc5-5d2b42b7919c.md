@@ -1290,3 +1290,15 @@ THE THIRTEENTH SCHEDULE (See section 93) Education
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 168|Article 168]]
+- [[Constitution/Articles/Article 169|Article 169]]
+- [[Constitution/Articles/Article 170|Article 170]]
+- [[Constitution/Articles/Article 214|Article 214]]
+- [[Constitution/Articles/Article 315|Article 315]]
+- [[Constitution/Articles/Article 333|Article 333]]
+- [[Constitution/Articles/Article 371D|Article 371D]]

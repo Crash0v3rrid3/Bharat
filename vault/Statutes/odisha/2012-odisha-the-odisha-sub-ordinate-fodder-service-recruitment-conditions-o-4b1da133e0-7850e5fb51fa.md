@@ -100,3 +100,9 @@ Provided that the member so absenting was duly1nv1ted to attend the meeting of t
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 309|Article 309]]

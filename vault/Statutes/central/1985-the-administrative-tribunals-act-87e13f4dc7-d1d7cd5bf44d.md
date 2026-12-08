@@ -245,3 +245,10 @@ Explanation.—For the purposes of this sub-section, “State Tribunal” means 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 136|Article 136]]
+- [[Constitution/Articles/Article 323A|Article 323A]]

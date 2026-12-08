@@ -62,3 +62,10 @@ Explanation- For the purpose of this sub section selection process shall be deem
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 13|Article 13]]
+- [[Constitution/Articles/Article 16|Article 16]]

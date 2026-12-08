@@ -1938,3 +1938,9 @@ ANNUAL SALE STATEMENT Under Rule 16 (4A) of the TVAT Rules, 2005 Charge No. - Ye
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 299|Article 299]]

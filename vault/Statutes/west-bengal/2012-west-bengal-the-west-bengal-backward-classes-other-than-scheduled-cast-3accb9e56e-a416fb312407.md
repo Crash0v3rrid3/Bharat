@@ -207,3 +207,13 @@ MALAY MARUT BANERJEE, Secy. to the Govt. of West Bengal, Law Department.
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 15|Article 15]]
+- [[Constitution/Articles/Article 16|Article 16]]
+- [[Constitution/Articles/Article 38|Article 38]]
+- [[Constitution/Articles/Article 39|Article 39]]
+- [[Constitution/Articles/Article 46|Article 46]]

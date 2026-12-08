@@ -58,3 +58,9 @@ Provided that during the period beginning on the 10th day of August 1992 and end
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 206|Article 206]]

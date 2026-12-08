@@ -393,3 +393,9 @@ THE SCHEDULE (See sections 2(c), 17, 21 and 29 ). Qualifications the possession 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 236|Article 236]]

@@ -95,3 +95,9 @@ Provided that no certificate under sub-section (1) shall be refused to be grante
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 48|Article 48]]

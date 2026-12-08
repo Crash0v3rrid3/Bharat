@@ -255,3 +255,10 @@ ADDITIONAL CHIEF SECRETARY TO GOVERNMENT OF PUNJAB, DEPARTMENT OF LABOUR. 2148/1
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243B|Article 243B]]
+- [[Constitution/Articles/Article 243Q|Article 243Q]]

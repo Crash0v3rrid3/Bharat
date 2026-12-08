@@ -3677,3 +3677,14 @@ LICENCE OR WRITTEN PERMISSION
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 15|Article 15]]
+- [[Constitution/Articles/Article 243ZE|Article 243ZE]]
+- [[Constitution/Articles/Article 315|Article 315]]
+- [[Constitution/Articles/Article 334|Article 334]]
+- [[Constitution/Articles/Article 341|Article 341]]
+- [[Constitution/Articles/Article 342|Article 342]]

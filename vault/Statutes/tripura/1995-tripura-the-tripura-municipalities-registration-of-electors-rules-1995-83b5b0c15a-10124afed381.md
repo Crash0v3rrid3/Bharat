@@ -162,3 +162,9 @@ DUPLICATE OFFICE-é COPY FORM—14 (See Rule 23 (1) Notice of hearVng on an obje
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243K|Article 243K]]

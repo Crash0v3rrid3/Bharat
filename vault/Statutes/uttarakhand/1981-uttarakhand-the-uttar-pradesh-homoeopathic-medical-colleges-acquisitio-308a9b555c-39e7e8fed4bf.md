@@ -88,3 +88,9 @@ THE SCHEDULE See section 2(c) Serial No. Name of the colleges
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 30|Article 30]]

@@ -1112,3 +1112,10 @@ Provided that if service of the notice cannot be effected by any manner provided
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 341|Article 341]]
+- [[Constitution/Articles/Article 342|Article 342]]

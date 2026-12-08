@@ -190,3 +190,9 @@ CHHATTISGARH ACT (No. 14of20I5) THE CHHAITISGARH ZILA YOJANA SAMITI (SANSHODHAN)
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 213|Article 213]]

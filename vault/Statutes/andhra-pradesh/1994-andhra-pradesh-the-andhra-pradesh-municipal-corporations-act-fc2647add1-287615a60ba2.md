@@ -147,3 +147,10 @@ Provided further that any officer or other employee serving in the Municipality 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 15|Article 15]]
+- [[Constitution/Articles/Article 366|Article 366]]

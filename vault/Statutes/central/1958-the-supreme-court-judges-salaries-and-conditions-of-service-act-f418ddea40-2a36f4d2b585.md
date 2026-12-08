@@ -163,3 +163,11 @@ Provided that the pension under clause (a) and the additional pension under clau
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 124|Article 124]]
+- [[Constitution/Articles/Article 126|Article 126]]
+- [[Constitution/Articles/Article 127|Article 127]]

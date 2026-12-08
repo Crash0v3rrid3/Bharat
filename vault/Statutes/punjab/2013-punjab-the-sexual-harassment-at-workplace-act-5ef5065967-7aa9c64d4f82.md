@@ -202,3 +202,9 @@ THE PREVENTION OF MONEY-LAUNDERING (AMENDMENATC)T, Al page 21, in line 14, for â
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 21|Article 21]]

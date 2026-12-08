@@ -29,3 +29,9 @@ Explanation:— In sub-section (2), the expression ‘law’ means Lei, Decreto-
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239B|Article 239B]]

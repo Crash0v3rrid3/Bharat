@@ -866,3 +866,11 @@ AND LIVELIHOOD A. Skill Development, Entrepreneurship and Livelihood
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 166|Article 166]]
+- [[Constitution/Articles/Article 299|Article 299]]
+- [[Constitution/Articles/Article 371|Article 371]]

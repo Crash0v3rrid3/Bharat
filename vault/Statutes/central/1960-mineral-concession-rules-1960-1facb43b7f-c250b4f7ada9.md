@@ -1365,3 +1365,9 @@ Provided further that the provisions of this sub-rule shali not apply to renewal
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 226|Article 226]]

@@ -34,3 +34,9 @@ CONFIDENTIAL AND CABINET DEPARTMENT (G.O.Ms. No.49, dated 16th April 1985.) ORDE
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239|Article 239]]

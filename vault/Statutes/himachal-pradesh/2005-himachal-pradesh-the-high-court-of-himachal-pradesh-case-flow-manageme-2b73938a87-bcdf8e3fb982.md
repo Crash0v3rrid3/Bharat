@@ -29,3 +29,10 @@ REGISTRAR (RULES)
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 225|Article 225]]
+- [[Constitution/Articles/Article 227|Article 227]]

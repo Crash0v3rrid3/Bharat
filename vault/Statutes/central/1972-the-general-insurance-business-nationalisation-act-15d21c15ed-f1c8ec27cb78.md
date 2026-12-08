@@ -340,3 +340,10 @@ THE SCHEDULE (See section 11) Amounts to be paid PART A Serial Name of Indian In
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 12|Article 12]]
+- [[Constitution/Articles/Article 39|Article 39]]

@@ -126,3 +126,9 @@ EXPLANATORY STATEMENT The provisions of the Seeds Act, 1966 (Central Act 54 of 6
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 39|Article 39]]

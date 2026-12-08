@@ -1935,3 +1935,9 @@ SCHEDULE I Areas comprised within the City of Panaji Corporation are as follows:
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 334|Article 334]]

@@ -284,3 +284,9 @@ NOTIFICATION No:FEE 52 ENV 2013 (part-1), Bengaluru Dated 03 -06 -2015 In exerci
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 21|Article 21]]

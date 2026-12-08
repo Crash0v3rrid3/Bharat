@@ -151,3 +151,9 @@ Provided that nothing contained in sub-section (1) or sub-section (2) shall be c
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 217|Article 217]]

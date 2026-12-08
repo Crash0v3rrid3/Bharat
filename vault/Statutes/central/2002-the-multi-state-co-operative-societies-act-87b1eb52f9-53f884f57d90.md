@@ -1077,3 +1077,9 @@ THE THIRD SCHEDULE See clause (h) of sub-section (1) of section 43 Sl. No. Name 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243ZH|Article 243ZH]]

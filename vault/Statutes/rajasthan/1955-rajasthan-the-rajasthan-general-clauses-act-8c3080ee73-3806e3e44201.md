@@ -227,3 +227,11 @@ Provided that Such reference to the Ruler or Government of a conventing State sh
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 258|Article 258]]
+- [[Constitution/Articles/Article 291|Article 291]]
+- [[Constitution/Articles/Article 385|Article 385]]

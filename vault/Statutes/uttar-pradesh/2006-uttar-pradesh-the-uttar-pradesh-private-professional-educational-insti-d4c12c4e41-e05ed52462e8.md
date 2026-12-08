@@ -108,3 +108,10 @@ STATEMENT OF OBJECTS AND REASONS The State Government has been empowered by the 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 30|Article 30]]
+- [[Constitution/Articles/Article 348|Article 348]]

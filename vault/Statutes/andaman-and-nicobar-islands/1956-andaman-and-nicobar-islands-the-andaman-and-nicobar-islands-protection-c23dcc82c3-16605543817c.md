@@ -69,3 +69,9 @@ NOTIFICATION Port Bialr, the 19th June 1556, No. ANPATR.1(3) 1.— In exercise o
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243|Article 243]]

@@ -199,3 +199,9 @@ THE SECOND SCHEDULE (See sections 13 and 14) Suits of a Civil Nature within the 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 226|Article 226]]

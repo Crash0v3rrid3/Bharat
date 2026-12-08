@@ -181,3 +181,9 @@ NOTIFICATION No. F.4(32)/LA/2000/Errv./6297—In section ofthe Delhi Plastic Bag
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239|Article 239]]

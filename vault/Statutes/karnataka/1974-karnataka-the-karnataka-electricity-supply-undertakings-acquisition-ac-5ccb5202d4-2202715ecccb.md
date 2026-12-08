@@ -186,3 +186,10 @@ NOTIFICATION Bangalore dated 18-12-1974 No. PWD 17 EIG 73 S.O. 2591.- In exercis
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 31C|Article 31C]]
+- [[Constitution/Articles/Article 39|Article 39]]

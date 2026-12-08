@@ -372,3 +372,9 @@ APPENDICES Appendix I Fitment Tables for fixation of pay of the existing incumbe
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 246|Article 246]]

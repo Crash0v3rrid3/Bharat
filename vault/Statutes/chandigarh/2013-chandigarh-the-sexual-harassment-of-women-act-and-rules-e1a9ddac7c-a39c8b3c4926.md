@@ -161,3 +161,9 @@ CORRIGENDUM THE APPROPRIATION ACT, 2013 (9of2013) At page 1, in the marginal hea
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 21|Article 21]]

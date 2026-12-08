@@ -39,3 +39,9 @@ Provided that the State Government may appoint the same person as Administrator 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 200|Article 200]]

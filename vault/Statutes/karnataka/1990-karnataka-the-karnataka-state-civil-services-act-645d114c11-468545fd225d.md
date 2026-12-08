@@ -91,3 +91,12 @@ NOTIFICATION Bangalore dated 4th March 1992 No. DPAR 3 SDE 92 S.O.463.- In exerc
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 187|Article 187]]
+- [[Constitution/Articles/Article 229|Article 229]]
+- [[Constitution/Articles/Article 309|Article 309]]
+- [[Constitution/Articles/Article 320|Article 320]]

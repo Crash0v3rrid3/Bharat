@@ -120,3 +120,9 @@ NOTIFICATION GO.(P) No. 18/2002/SCSTDD Dated, Thiruvananthapuram, 20th April 200
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 366|Article 366]]

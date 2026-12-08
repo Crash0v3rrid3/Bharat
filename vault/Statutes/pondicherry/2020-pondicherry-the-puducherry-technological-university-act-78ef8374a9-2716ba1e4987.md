@@ -426,3 +426,10 @@ Provided that the Finance Officer shall not incur any expenditure exceeding rupe
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 1|Article 1]]
+- [[Constitution/Articles/Article 239|Article 239]]

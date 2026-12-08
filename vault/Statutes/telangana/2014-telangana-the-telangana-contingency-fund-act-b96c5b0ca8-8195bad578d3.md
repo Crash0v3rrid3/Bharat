@@ -37,3 +37,10 @@ CONTINGENCY FUND FOR THE STATE OF TELANGANA. Whereas the State of Telangana is f
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 206|Article 206]]
+- [[Constitution/Articles/Article 267|Article 267]]

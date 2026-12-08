@@ -263,3 +263,9 @@ STATEMENT . With a view to promohng an integrated anc g g rit c i o e o s r, di 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 348|Article 348]]

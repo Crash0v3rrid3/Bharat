@@ -200,3 +200,12 @@ Provided further that the Corporation may employ any such officer or employee in
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239|Article 239]]
+- [[Constitution/Articles/Article 243Q|Article 243Q]]
+- [[Constitution/Articles/Article 243ZD|Article 243ZD]]
+- [[Constitution/Articles/Article 334|Article 334]]

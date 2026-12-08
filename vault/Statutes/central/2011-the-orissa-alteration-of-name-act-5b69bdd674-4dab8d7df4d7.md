@@ -38,3 +38,9 @@ BE it enacted by Parliament in the Sixty-second Year of the Republic of India as
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 164|Article 164]]

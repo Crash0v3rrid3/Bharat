@@ -416,3 +416,10 @@ Provided that the Commission may extend the said period by a further period of s
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 105|Article 105]]
+- [[Constitution/Articles/Article 320|Article 320]]

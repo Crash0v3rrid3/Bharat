@@ -157,3 +157,9 @@ PART III(cid:9) THE KOLKATA GAZETTE. EXTRAORDINARY, AUGUST 29, 2007 5 The West B
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 191|Article 191]]

@@ -943,3 +943,12 @@ THE SCHEDULE (See section 36)
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 334|Article 334]]
+- [[Constitution/Articles/Article 341|Article 341]]
+- [[Constitution/Articles/Article 342|Article 342]]
+- [[Constitution/Articles/Article 366|Article 366]]

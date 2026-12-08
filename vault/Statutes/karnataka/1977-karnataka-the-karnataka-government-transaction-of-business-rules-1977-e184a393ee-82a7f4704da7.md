@@ -621,3 +621,16 @@ GOVERNOR OF KARNATAKA By Order and in the name of the Governor of Karnataka (Cha
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 166|Article 166]]
+- [[Constitution/Articles/Article 167|Article 167]]
+- [[Constitution/Articles/Article 201|Article 201]]
+- [[Constitution/Articles/Article 207|Article 207]]
+- [[Constitution/Articles/Article 213|Article 213]]
+- [[Constitution/Articles/Article 254|Article 254]]
+- [[Constitution/Articles/Article 304|Article 304]]
+- [[Constitution/Articles/Article 356|Article 356]]

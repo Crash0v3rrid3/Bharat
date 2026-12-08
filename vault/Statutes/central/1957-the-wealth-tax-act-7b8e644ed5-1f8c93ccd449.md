@@ -1317,3 +1317,10 @@ APPENDIX See rule 17 Table of ( 1 1) P + d 1 Age nearer birthday Premium for uni
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 1|Article 1]]
+- [[Constitution/Articles/Article 366|Article 366]]

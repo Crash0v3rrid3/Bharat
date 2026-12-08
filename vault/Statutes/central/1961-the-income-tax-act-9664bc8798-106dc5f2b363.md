@@ -10406,3 +10406,16 @@ FOR THE STATE OF HIMACHAL PRADESH AND THE STATE OF UTTARANCHAL S. Activity or ar
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 1|Article 1]]
+- [[Constitution/Articles/Article 136|Article 136]]
+- [[Constitution/Articles/Article 243|Article 243]]
+- [[Constitution/Articles/Article 243P|Article 243P]]
+- [[Constitution/Articles/Article 258|Article 258]]
+- [[Constitution/Articles/Article 276|Article 276]]
+- [[Constitution/Articles/Article 314|Article 314]]
+- [[Constitution/Articles/Article 366|Article 366]]

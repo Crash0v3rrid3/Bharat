@@ -78,3 +78,9 @@ CHAPTFR V Miscellaneous Rule making 11- (1) The Commission may make rules not in
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 316|Article 316]]

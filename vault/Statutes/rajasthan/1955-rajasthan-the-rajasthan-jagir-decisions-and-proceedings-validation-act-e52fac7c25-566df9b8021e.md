@@ -94,3 +94,9 @@ Provided that no action under this section shall be taken in respect of any such
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 372|Article 372]]

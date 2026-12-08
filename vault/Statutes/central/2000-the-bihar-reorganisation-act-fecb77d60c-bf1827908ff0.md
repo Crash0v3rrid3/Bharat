@@ -709,3 +709,9 @@ CONTINUANCE OF FACILITIES IN CERTAIN STATE INSTITUTIONS List of Training Institu
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 280|Article 280]]

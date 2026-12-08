@@ -1063,3 +1063,9 @@ THE SIXTH SCHEDULE See clause (b) of sub-section (2) of section 91 List of non-c
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 240|Article 240]]

@@ -167,3 +167,9 @@ SCHEDULE-IV (See Rule 19) S.No. Name Period of ser- Name of the Merit-Cum- Membe
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 342|Article 342]]

@@ -1894,3 +1894,12 @@ Provided that a member shall not be so restored more than thrice during his term
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 171|Article 171]]
+- [[Constitution/Articles/Article 243Q|Article 243Q]]
+- [[Constitution/Articles/Article 341|Article 341]]
+- [[Constitution/Articles/Article 342|Article 342]]

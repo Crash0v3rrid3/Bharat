@@ -28,3 +28,9 @@ STATEMENT OF OBJECTS AND REASONS This Bill is introduced in pursuance of Article
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 204|Article 204]]

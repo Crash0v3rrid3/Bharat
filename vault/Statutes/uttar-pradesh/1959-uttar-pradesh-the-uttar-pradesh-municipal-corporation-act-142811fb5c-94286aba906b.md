@@ -491,3 +491,11 @@ Provided that no person shall be named in the order under sub-clause (ii) of cla
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 201|Article 201]]
+- [[Constitution/Articles/Article 243Q|Article 243Q]]
+- [[Constitution/Articles/Article 334|Article 334]]

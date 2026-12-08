@@ -59,3 +59,15 @@ Provided that no such order shall be made after the expiry of two years from the
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 14|Article 14]]
+- [[Constitution/Articles/Article 15|Article 15]]
+- [[Constitution/Articles/Article 16|Article 16]]
+- [[Constitution/Articles/Article 30|Article 30]]
+- [[Constitution/Articles/Article 341|Article 341]]
+- [[Constitution/Articles/Article 38|Article 38]]
+- [[Constitution/Articles/Article 39|Article 39]]

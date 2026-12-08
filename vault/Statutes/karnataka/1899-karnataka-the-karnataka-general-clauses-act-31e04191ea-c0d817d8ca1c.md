@@ -226,3 +226,12 @@ Provided that sub-section (1) of section 5 of this Act shall apply to any such O
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 213|Article 213]]
+- [[Constitution/Articles/Article 239|Article 239]]
+- [[Constitution/Articles/Article 243|Article 243]]
+- [[Constitution/Articles/Article 258|Article 258]]

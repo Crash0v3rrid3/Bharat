@@ -94,3 +94,10 @@ NOTIFICATIONS I Bangalore, dated 10th July, 1973 No. GAD 60 SHC 73 S.O. 1116.- I
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 226|Article 226]]
+- [[Constitution/Articles/Article 228|Article 228]]

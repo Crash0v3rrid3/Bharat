@@ -102,3 +102,10 @@ Provided that any other law or rule for the time being inforce any order, notifi
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 338|Article 338]]
+- [[Constitution/Articles/Article 366|Article 366]]

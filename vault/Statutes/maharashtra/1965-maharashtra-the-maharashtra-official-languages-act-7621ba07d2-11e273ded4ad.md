@@ -61,3 +61,10 @@ GOVERNMENT PRESS AND STATIONERY STORE Tarabai Park, Kolhapur-416 003. Phone-(023
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 213|Article 213]]
+- [[Constitution/Articles/Article 345|Article 345]]

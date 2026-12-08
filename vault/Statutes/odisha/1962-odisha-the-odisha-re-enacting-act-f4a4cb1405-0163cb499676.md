@@ -30,3 +30,9 @@ THE SECOND SCHEDULE PFSSIDBNT'S ACTS {See sections 3 and 4) Serial Year Number N
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 357|Article 357]]

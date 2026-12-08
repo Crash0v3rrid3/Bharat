@@ -109,3 +109,9 @@ Provided that where such declaration is made by an officer, it shall be reviewed
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 352|Article 352]]

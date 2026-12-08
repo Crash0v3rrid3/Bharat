@@ -28,3 +28,9 @@ WHEREAS clause (3) of Article 348 of the Constitution of India. Provides inter a
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 348|Article 348]]

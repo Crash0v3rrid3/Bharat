@@ -2445,3 +2445,10 @@ Provided that if the remaining period of the Committee is less than six months s
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 277|Article 277]]
+- [[Constitution/Articles/Article 334|Article 334]]

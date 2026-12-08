@@ -737,3 +737,10 @@ DEPARTMENT OF COOPERATION 2014 Printed at Directorate of Printing 735/2014-Dy.Re
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243ZK|Article 243ZK]]
+- [[Constitution/Articles/Article 243ZQ|Article 243ZQ]]

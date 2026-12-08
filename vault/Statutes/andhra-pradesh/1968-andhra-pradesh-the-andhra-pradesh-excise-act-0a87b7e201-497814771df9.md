@@ -440,3 +440,9 @@ Explanation II – Where in respect of any excisable article the unit of assessm
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 277|Article 277]]

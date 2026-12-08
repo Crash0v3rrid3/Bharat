@@ -81,3 +81,9 @@ Provided further that if there is no sufficient Government Business to hold the 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 208|Article 208]]

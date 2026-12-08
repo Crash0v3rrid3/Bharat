@@ -2273,3 +2273,12 @@ SCHEDULE-X (See Section 510-B) . Planning for economic and social development. .
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 20|Article 20]]
+- [[Constitution/Articles/Article 311|Article 311]]
+- [[Constitution/Articles/Article 334|Article 334]]
+- [[Constitution/Articles/Article 366|Article 366]]

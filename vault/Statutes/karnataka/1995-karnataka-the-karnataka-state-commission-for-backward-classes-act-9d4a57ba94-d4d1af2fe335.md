@@ -106,3 +106,10 @@ An Act further to amend the Karnataka State Commission for Backward Classes Act,
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 16|Article 16]]
+- [[Constitution/Articles/Article 348|Article 348]]

@@ -170,3 +170,10 @@ THE SECOND SCHEDULE See sections 7(a), 11(a) (b), 16, 17, 18 and 20 Order of pri
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 12|Article 12]]
+- [[Constitution/Articles/Article 39|Article 39]]

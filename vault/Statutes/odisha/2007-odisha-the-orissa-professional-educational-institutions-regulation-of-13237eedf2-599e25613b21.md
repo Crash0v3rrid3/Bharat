@@ -187,3 +187,9 @@ Provided that no order shall be made under this Section after expiry of the peri
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 15|Article 15]]

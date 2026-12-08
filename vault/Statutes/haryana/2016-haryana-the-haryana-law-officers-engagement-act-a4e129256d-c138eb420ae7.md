@@ -65,3 +65,10 @@ KULDIP JAIN, Secretary to Government Haryana, Law and Legislative Department.
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 143|Article 143]]
+- [[Constitution/Articles/Article 165|Article 165]]

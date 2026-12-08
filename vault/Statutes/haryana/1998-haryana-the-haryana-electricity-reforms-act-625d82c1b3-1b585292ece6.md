@@ -569,3 +569,9 @@ GENERAL III. (1) As an expense of the Commission there shall be paid to the Chai
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 315|Article 315]]

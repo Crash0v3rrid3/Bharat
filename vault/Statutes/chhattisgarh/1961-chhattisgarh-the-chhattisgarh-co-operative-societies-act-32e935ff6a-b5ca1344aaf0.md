@@ -842,3 +842,12 @@ Provided further that the vacancy arising out of the removal of such salaried of
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243K|Article 243K]]
+- [[Constitution/Articles/Article 243ZK|Article 243ZK]]
+- [[Constitution/Articles/Article 341|Article 341]]
+- [[Constitution/Articles/Article 342|Article 342]]

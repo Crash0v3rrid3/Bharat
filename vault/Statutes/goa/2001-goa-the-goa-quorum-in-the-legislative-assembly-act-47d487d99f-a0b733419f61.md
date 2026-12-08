@@ -29,3 +29,9 @@ The Goa (Quorum in the Legislative Assembly) Act, 2001 (Goa Act 57 of 2001) 12-9
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 189|Article 189]]

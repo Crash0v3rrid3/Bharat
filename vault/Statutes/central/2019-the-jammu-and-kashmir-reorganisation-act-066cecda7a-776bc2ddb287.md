@@ -993,3 +993,13 @@ Provided also that”. C. In section 9, in sub-section (1),—
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239|Article 239]]
+- [[Constitution/Articles/Article 239A|Article 239A]]
+- [[Constitution/Articles/Article 240|Article 240]]
+- [[Constitution/Articles/Article 324|Article 324]]
+- [[Constitution/Articles/Article 334|Article 334]]

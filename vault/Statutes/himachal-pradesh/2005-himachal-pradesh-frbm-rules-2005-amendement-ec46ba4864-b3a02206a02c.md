@@ -98,3 +98,9 @@ AINIAB ORR sllab siljaPe| pK KIDEIDDI deh SIONP 121 / eiB ah KIDaIbDI & ®h ib a
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 348|Article 348]]

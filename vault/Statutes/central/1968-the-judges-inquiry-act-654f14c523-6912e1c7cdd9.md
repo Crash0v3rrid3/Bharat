@@ -69,3 +69,9 @@ Provided further that where notices of a motion as aforesaid are given in the Ho
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 218|Article 218]]

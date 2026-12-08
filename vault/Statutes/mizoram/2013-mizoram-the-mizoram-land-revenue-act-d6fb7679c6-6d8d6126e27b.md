@@ -558,3 +558,9 @@ Provided that in case more than one law have been given the overriding effect an
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 342|Article 342]]

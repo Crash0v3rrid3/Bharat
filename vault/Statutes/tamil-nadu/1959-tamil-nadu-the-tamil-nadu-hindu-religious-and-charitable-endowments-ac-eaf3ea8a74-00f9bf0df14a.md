@@ -1522,3 +1522,11 @@ SCHEDULE – III COURT-FEE PAYABLE UNDER THE ACT. (See section 104) Proper Secti
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 25|Article 25]]
+- [[Constitution/Articles/Article 26|Article 26]]
+- [[Constitution/Articles/Article 365|Article 365]]

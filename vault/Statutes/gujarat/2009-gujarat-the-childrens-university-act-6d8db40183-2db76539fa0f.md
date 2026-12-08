@@ -474,3 +474,9 @@ Provided that no such appointment shall be made until financial provision has be
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 51A|Article 51A]]

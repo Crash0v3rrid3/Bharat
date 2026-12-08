@@ -135,3 +135,9 @@ GOVT OP ASSAM It mini ul (Ik Aium <n»rniR<nl l‘ipw GvMllMi -Taifttl
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 311|Article 311]]

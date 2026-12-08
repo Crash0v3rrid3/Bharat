@@ -107,3 +107,9 @@ Provided that no person shall be removed under this clause until that person has
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 29|Article 29]]

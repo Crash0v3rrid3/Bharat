@@ -234,3 +234,9 @@ SECOND SCHEDULE See Section 9(l)(a)I Action taken for the purpose of investigati
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 320|Article 320]]

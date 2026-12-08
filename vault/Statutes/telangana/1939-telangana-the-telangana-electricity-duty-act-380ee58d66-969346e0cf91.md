@@ -79,3 +79,10 @@ Explanation:- Save as provided in sub-section (4) of section 3, the duty recover
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 288|Article 288]]
+- [[Constitution/Articles/Article 366|Article 366]]

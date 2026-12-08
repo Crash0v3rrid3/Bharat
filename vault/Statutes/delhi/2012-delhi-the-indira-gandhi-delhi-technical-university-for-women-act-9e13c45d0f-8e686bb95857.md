@@ -321,3 +321,9 @@ Provided that no such order be made under this section after the expiry' of thre
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 239AA|Article 239AA]]

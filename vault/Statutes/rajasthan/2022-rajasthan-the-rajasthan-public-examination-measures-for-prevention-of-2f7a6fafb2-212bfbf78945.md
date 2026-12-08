@@ -140,3 +140,9 @@ NOTIFICATION Jaipur, April 12, 2022 S.O.8 -In exercise of the powers conferred b
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 348|Article 348]]

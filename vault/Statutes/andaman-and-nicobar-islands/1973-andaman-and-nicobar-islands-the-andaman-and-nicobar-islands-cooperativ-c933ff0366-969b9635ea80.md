@@ -976,3 +976,9 @@ NOTIFICATION Port Blair, the 2nd June, 2010 No. 115/2010/F.No.RCS/26-5/2008(PF)-
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 240|Article 240]]

@@ -80,3 +80,11 @@ Provided that no such order shall be made after the expiry of a period of five y
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 124|Article 124]]
+- [[Constitution/Articles/Article 124A|Article 124A]]
+- [[Constitution/Articles/Article 217|Article 217]]

@@ -591,3 +591,9 @@ MJSCJ I I ANEOUS 7S J)Jifl<'l vi uutf>'illflel (I) II -.}•all l-~ the Jut) ot 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 342|Article 342]]

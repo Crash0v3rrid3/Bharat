@@ -58,3 +58,10 @@ Provided that the provisions of this clause shall not apply for the purpose of a
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 172|Article 172]]
+- [[Constitution/Articles/Article 356|Article 356]]

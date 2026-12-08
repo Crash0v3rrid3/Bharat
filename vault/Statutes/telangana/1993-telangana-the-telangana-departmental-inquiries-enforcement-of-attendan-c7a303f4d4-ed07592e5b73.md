@@ -74,3 +74,9 @@ THE TELANGANA DEPARTMENTAL INQUIRIES (ENFORCEMENT OF ATTENDANCE OF WITNESS AND P
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 313|Article 313]]

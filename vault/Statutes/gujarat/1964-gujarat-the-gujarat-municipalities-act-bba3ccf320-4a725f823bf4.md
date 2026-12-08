@@ -2170,3 +2170,12 @@ SCHEDULE VI See clause (c) of sub-section (5) of section 133 and sub-section (1)
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 243K|Article 243K]]
+- [[Constitution/Articles/Article 243Q|Article 243Q]]
+- [[Constitution/Articles/Article 334|Article 334]]
+- [[Constitution/Articles/Article 342|Article 342]]

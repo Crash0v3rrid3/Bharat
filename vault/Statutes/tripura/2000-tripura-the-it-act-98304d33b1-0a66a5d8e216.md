@@ -597,3 +597,9 @@ PRINTED BY THE MANAGER, GOVERNMENT OF INDIA PRESS (PLU), MINTO ROAD, NEW DELHI A
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 357|Article 357]]

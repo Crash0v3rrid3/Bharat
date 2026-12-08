@@ -77,3 +77,11 @@ Explanation II.- For the removal of doubts, it is hereby declared that-
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 309|Article 309]]
+- [[Constitution/Articles/Article 311|Article 311]]
+- [[Constitution/Articles/Article 313|Article 313]]

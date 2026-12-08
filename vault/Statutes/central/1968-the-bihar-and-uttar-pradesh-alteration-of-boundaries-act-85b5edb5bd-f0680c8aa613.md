@@ -174,3 +174,9 @@ EXPLANATORY NOTE The village boundaries and names mentioned in this Schedule hav
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 151|Article 151]]

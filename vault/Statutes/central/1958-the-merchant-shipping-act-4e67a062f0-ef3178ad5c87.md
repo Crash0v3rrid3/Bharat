@@ -2829,3 +2829,9 @@ PART II See section 461 (2) Year Short title 1823 Lascars Act (4 Geo. 4 c. 80). 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 352|Article 352]]

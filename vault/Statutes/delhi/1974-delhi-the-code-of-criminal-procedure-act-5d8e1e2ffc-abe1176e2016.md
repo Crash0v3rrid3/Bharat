@@ -2423,3 +2423,13 @@ Explanation.—―Arms‖ means articles of any description designed or adapted 
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 134|Article 134]]
+- [[Constitution/Articles/Article 136|Article 136]]
+- [[Constitution/Articles/Article 227|Article 227]]
+- [[Constitution/Articles/Article 356|Article 356]]
+- [[Constitution/Articles/Article 363|Article 363]]

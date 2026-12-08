@@ -87,3 +87,10 @@ Explanation - For the purpose of this Sub-section 'residence' includes the staff
 ## Research notes
 
 Source transcription; verify legal effect, commencement and current text against the Gazette.
+
+## Constitutional reference candidates (generated)
+
+These are automated textual citation candidates; legal interpretation requires verification.
+
+- [[Constitution/Articles/Article 172|Article 172]]
+- [[Constitution/Articles/Article 188|Article 188]]
