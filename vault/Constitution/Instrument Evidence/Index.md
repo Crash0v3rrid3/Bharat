@@ -67,7 +67,7 @@ Identity-checked PDF extractions, page fingerprints and source-listed chronology
 - [[Constitution/Instrument Evidence/Amendment 063|Amendment 063]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 064|Amendment 064]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 065|Amendment 065]] — text layer extracted
-- [[Constitution/Instrument Evidence/Amendment 066|Amendment 066]] — source review required
+- [[Constitution/Instrument Evidence/Amendment 066|Amendment 066]] — extracted with ocr review
 - [[Constitution/Instrument Evidence/Amendment 067|Amendment 067]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 068|Amendment 068]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 069|Amendment 069]] — text layer extracted
@@ -92,8 +92,8 @@ Identity-checked PDF extractions, page fingerprints and source-listed chronology
 - [[Constitution/Instrument Evidence/Amendment 088|Amendment 088]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 089|Amendment 089]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 090|Amendment 090]] — text layer extracted
-- [[Constitution/Instrument Evidence/Amendment 091|Amendment 091]] — source review required
-- [[Constitution/Instrument Evidence/Amendment 092|Amendment 092]] — source review required
+- [[Constitution/Instrument Evidence/Amendment 091|Amendment 091]] — text layer extracted
+- [[Constitution/Instrument Evidence/Amendment 092|Amendment 092]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 093|Amendment 093]] — text layer extracted
 - [[Constitution/Instrument Evidence/Amendment 094|Amendment 094]] — extracted with ocr review
 - [[Constitution/Instrument Evidence/Amendment 095|Amendment 095]] — text layer extracted
