@@ -10,7 +10,22 @@ concurrency:
   group: high-court-index
   cancel-in-progress: false
 jobs:
+  probe:
+    if: github.repository == 'Crash0v3rrid3/india'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install 'huggingface_hub>=0.34,<2' 'pyarrow>=18,<24'
+      - run: python scripts/index_high_courts.py --self-test
+      - run: python scripts/index_high_courts.py --probe
   scan:
+    needs: probe
     if: github.repository == 'Crash0v3rrid3/india'
     runs-on: ubuntu-latest
     timeout-minutes: 120
