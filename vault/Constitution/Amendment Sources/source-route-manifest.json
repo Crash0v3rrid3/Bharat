@@ -1,0 +1,554 @@
+{
+  "as_of": "2026-12-08",
+  "counts": {
+    "automated": 94,
+    "visual": 9,
+    "compilation": 3,
+    "unresolved": 0
+  },
+  "records": {
+    "1": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/f3789482ad0dfee795e54fb88c0401e6.pdf",
+      "sha256": "316dae4a42e11ccab825e47b495a8bf2ff0bebbb8877cfe61ba0756c19d1e9c9"
+    },
+    "2": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/38ef0247f825a631d62ae585a9bf529c.pdf",
+      "sha256": "4b50f2c25d89dd550df9946baa68049454bc69ef72d495bfe8c4291ba562e251"
+    },
+    "3": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293-1.pdf",
+      "sha256": "838c153d4a22aec2a5de527316f6214675b62c38031d7ac32bebac85ee932e50"
+    },
+    "4": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/68badaa2da25d641c51992f854344773.pdf",
+      "sha256": "162e5b7f2a7a27be0dc7823426ec4e5e089138cc0758fad0c5740085c24054c2"
+    },
+    "5": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282-1.pdf",
+      "sha256": "c3629021804a9e0aacb88cd8652635ca128b558cc2f0315efdb66dc89445d609"
+    },
+    "6": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213-1.pdf",
+      "sha256": "4d05b7f5ce74c7695a0774141fce00dc7731a96f400c64e5d3a3a38741634867"
+    },
+    "7": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030239-1.pdf",
+      "sha256": "301c37b48ef6b42451f524c41aaab36db200a5a18f4e41d380bc39dcba4b627f"
+    },
+    "8": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030219-2.pdf",
+      "sha256": "61057b407610959f0bc909741fe975b02cc458a7688218efc64003a4e4c2cff0"
+    },
+    "9": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-3.pdf",
+      "sha256": "51dc73d0d0bf015c3c98a814a00fb9716d49c53737b953829bc285dc0890cc5d"
+    },
+    "10": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030245.pdf",
+      "sha256": "5100b1e227f68a65b7aa5facf2bfe1f2ebb81623c5afff400b4b034f8b6b7818"
+    },
+    "11": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-2.pdf",
+      "sha256": "639037838bccb831f3a37c198eb28c82ab3230c392b746a0d3ea701b7542e7fb"
+    },
+    "12": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274-1.pdf",
+      "sha256": "5bb0b70814b9e19fbe28b82a4cd4aa52ec1c5f496e3612cfc821c15e363cc4dd"
+    },
+    "13": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030265.pdf",
+      "sha256": "b23f47730c8b9c98cdb801be821136a2c72f631f122844cffb9f5a9f0fc5c848"
+    },
+    "14": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030241.pdf",
+      "sha256": "41376f434508eab1fd219d7911272ad229759dd4c0916202abf0c65a969ae693"
+    },
+    "15": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/e783be6f8c7c01084bd341be7389878b.pdf",
+      "sha256": "9540d734aa50d1a3be2c6594babef6e722f99fc8fbc38922047b73ac31d9a075"
+    },
+    "16": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234-1.pdf",
+      "sha256": "0740e7d99c0a341699749f873602084868dcf3442d62fe8eed2af4f55a5f3f96"
+    },
+    "17": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030298.pdf",
+      "sha256": "406ac5672925f755420950ebc006db8884d79efd207d2c64954b7919298d36ad"
+    },
+    "18": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236-1.pdf",
+      "sha256": "97646c83318bd9d96211441e60ada6290db2313f4c963b82989da719b8d1191c"
+    },
+    "19": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-2.pdf",
+      "sha256": "ab441730fde742bfedf397b9746c5e4a69faff53c922bc7898dc7cc70da56836"
+    },
+    "20": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/20230302100.pdf",
+      "sha256": "91173c758f8f1876ed202e6dc50145396e5aeb334d623feb30a406bbd2b1688f"
+    },
+    "21": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-3.pdf",
+      "sha256": "2571fbf51b45c492c5a474e03760a1e0f89d8fea2fbe0c12819f84eaa75c3fa1"
+    },
+    "22": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-2.pdf",
+      "sha256": "6c2321fcd309f01e695bac34fb4d38b014157c3cbf967851e9a463900008beac"
+    },
+    "23": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030287-2.pdf",
+      "sha256": "c46c2444ecc9b41a20cfa665ac8f98bda2acaf4caa2ae415d75cf6a80529d79d"
+    },
+    "24": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030215.pdf",
+      "sha256": "d7fbb7a715b05ad2331d2beec0d3feb0cccd81fd15a31209cfc21d27b3966c62"
+    },
+    "25": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-2.pdf",
+      "sha256": "176ee3ae26fe7c341a1908b97eadb0a3e4655169f97b3eee4b991a5872b081cd"
+    },
+    "26": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/c61e222417607ab6e944b07f79b55d1b.pdf",
+      "sha256": "5e0fdf7b99d0929171c73f6f8007e98272dd21f14ff36d4ada5d8c9652d45323"
+    },
+    "27": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030285.pdf",
+      "sha256": "853fd0bf3f9cc64c112701d9696516214eb46c7a8792d7f922b226acad42b867"
+    },
+    "28": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030233.pdf",
+      "sha256": "53569ccc8d51d299273040b555e32104ee831a7a1c12a3c8149f004c7f8cafc9"
+    },
+    "29": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030227.pdf",
+      "sha256": "ea4e2ad274107574c2996964fd66a6a870a742473896f8bc3080ab547adcd9ef"
+    },
+    "30": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255-1.pdf",
+      "sha256": "9ecbf6ffc010c2929b886b07dc0d7665a931f9b79244f624e66e05e723794dd0"
+    },
+    "31": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259-1.pdf",
+      "sha256": "9fc34c397b29cc016a0f1f24d351ec76d42912e1a770cceab1fb8ecfa8eaf76d"
+    },
+    "32": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030213.pdf",
+      "sha256": "b38071161cdc212ce1f2dc21f5a85bf54727ae63debe0a86488cd9bf085cfb3f"
+    },
+    "33": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030224-1.pdf",
+      "sha256": "2d292ef2213051dd0b724cb06cc13330d29804a95c51d35b0eef21444600601c"
+    },
+    "34": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030277.pdf",
+      "sha256": "bab44058782e0f65ee07a65b7762b9b07d38d3d15c74d4aa9542bc3bee19f291"
+    },
+    "35": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030275.pdf",
+      "sha256": "da6d8824237801c1e204b60a7fea09768652ea8791383f856eedf3ee1b11a304"
+    },
+    "36": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/2a875dab390ddae1419f7f050ccd6ed0.pdf",
+      "sha256": "2aedd8249df25258ff012a3cbede974b64f1e99d6ff9c3e6b725027f785f90db"
+    },
+    "37": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030251-1.pdf",
+      "sha256": "b2223b8a7defdd10a7b42ab8b0aa66e323e5181cd9c143466fad7647d4189ea6"
+    },
+    "38": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030225.pdf",
+      "sha256": "f45bb2d1968dd335650b810d39fa4d77bbee99d7a7b845acebd80a6aa799a2b0"
+    },
+    "39": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030253.pdf",
+      "sha256": "14eb4a18285487566ef2ceb018f5ca2387e8db97f350c5cbf710eabfb24f5e24"
+    },
+    "40": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-2.pdf",
+      "sha256": "7ffc07dc4838fa43c7d2819646bd6dfc0e738c4228f5aed432fa50134ccb1637"
+    },
+    "41": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240-1.pdf",
+      "sha256": "1205931bc421496708a22e05c9a88d279a945a903505ef85403ae8d23b75f2c3"
+    },
+    "42": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030290.pdf",
+      "sha256": "9148fe881a4565beac0a545f710bf351e44ea551d1893b39875af8acb66ffc9f"
+    },
+    "43": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288-1.pdf",
+      "sha256": "6827cab7c33b35f1f9671543295ab95862b6ad526931000ffcb3685a9134cc7b"
+    },
+    "44": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-2.pdf",
+      "sha256": "428d3b207e4b62ab1568de542b45efe72e3ba75c69ebc60807e1567fabe2098d"
+    },
+    "45": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030234.pdf",
+      "sha256": "ac675da542b7e4a8b2405a013a01548c99fe4ad42ab697ab17e4691dfb33471d"
+    },
+    "46": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250-1.pdf",
+      "sha256": "668fd4dc6d7f2448dd9ee8a43381e67639c1c9ea195c9f51a76c866c7eae8baf"
+    },
+    "47": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030271-1.pdf",
+      "sha256": "6439fcca69e8e3b5eadc2dd09239f35ff5bc68367a241d8f6276610af2f8e080"
+    },
+    "48": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030293.pdf",
+      "sha256": "8a338ff931394656b85e2d2446b1d4e006c307bfb56bafe0be0e5b1777672746"
+    },
+    "49": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030262.pdf",
+      "sha256": "fc44222975055b22d9f86108099122e951c358f064deb62df6047d552f5bca15"
+    },
+    "50": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030216-2.pdf",
+      "sha256": "918d923573ad4632538d4dca2ffda93a8e58a25b69cbe62cafc742a2ea72424d"
+    },
+    "51": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030288.pdf",
+      "sha256": "e83236b4a78a27d9fe8f913dbbd6a68e152745e6672e0810629fc6260678ad5f"
+    },
+    "52": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030250.pdf",
+      "sha256": "261c88937cfcf9f2bbc0b5af74e8560bbd5924c41d6103d124db8c9205bb7d66"
+    },
+    "53": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270-1.pdf",
+      "sha256": "bb6633395beeac47cb257dcf684a026ff9692c78ec25459c5d6b6614f51f41aa"
+    },
+    "54": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030282.pdf",
+      "sha256": "2957f2f18ae6c2a3fc52ebbe867c35d36c8e92003dc261393baa90fcf0202857"
+    },
+    "55": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-2.pdf",
+      "sha256": "ec765ad30d721da992fb943350756b5b08118e2d2ae53ca2a59bcca2f087b134"
+    },
+    "56": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-2.pdf",
+      "sha256": "68544dd6c03bbc6fd5fca3f67eeef8ccea8ae316e7283e2864f4faad14d22d8d"
+    },
+    "57": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030210.pdf",
+      "sha256": "c6ab8632627ef4ed6c51cbff38f64b256c712cbb5100b6d7c28c08dd9809149e"
+    },
+    "58": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030274.pdf",
+      "sha256": "8a7b94a524acfd63f32458e3cea6fbf3682403c2c0ffff6c91e28b6f365fc2de"
+    },
+    "59": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242-1.pdf",
+      "sha256": "7fd419bfe852fd923370afaebda2893d9d665329988877c8ba4672926b330683"
+    },
+    "60": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030222-1.pdf",
+      "sha256": "b4aa8104af5360242bf6ffcd779c0adf8069474cfda05ba4ffa8b4fa62d11cfa"
+    },
+    "61": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030259.pdf",
+      "sha256": "bf3c9930f323fc1a573ff584fa3a0a781ee7f82c03e4ba22a758baa7dbecfb04"
+    },
+    "62": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-2.pdf",
+      "sha256": "fcb4bf9352868a69ca68d0a9e7c4067032c2021ec0e8c327628b5e5f2b9787ca"
+    },
+    "63": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030260.pdf",
+      "sha256": "130ec2e27466a565acd6e251542722380725a8ecd5e6952b06001b24de6d5688"
+    },
+    "64": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030283.pdf",
+      "sha256": "6b4c9f88c2c0a3892b405b09c6341229cb25f309d3e80bd4a852cc19e8f3ee4b"
+    },
+    "65": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/17b7a09c7b1fbb07df2a26209e631d7b.pdf",
+      "sha256": "a5d08ec7448719dfd0711a9346a66943c32bd68a927ed03ec4f1db86fb7ccc54"
+    },
+    "66": {
+      "status": "official_compilation_scope",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+      "printed_annexure": "A, pages 363–676",
+      "individual_page_verified": false
+    },
+    "67": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030254.pdf",
+      "sha256": "d56b368d92ef7f9546c4ec30494351c2b999770ed38c2fcfb4f1cb315f0cda92"
+    },
+    "68": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261-1.pdf",
+      "sha256": "67a5e7d8dcbb733e1757eede35b4bd26b2953b64b28f3add3735044f05d20036"
+    },
+    "69": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/cb901ee7998206ee9f74849dff237ade.pdf",
+      "sha256": "57355bd11bcf776bbfcb7a8c4eaa70e56bb2763929f0780a322bb6a58809df5f"
+    },
+    "70": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030256.pdf",
+      "sha256": "e622bf705a5a4a974d0c706ace413ce37d357c8ec2ef700defd24e3c04e19715"
+    },
+    "71": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030242.pdf",
+      "sha256": "f0c5f900fccd78243a3b5d5c2e206734414cda5df08f0ef29f12931d048a5f2a"
+    },
+    "72": {
+      "status": "official_compilation_scope",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf#page=620",
+      "printed_annexure": "A, pages 363–676",
+      "individual_page_verified": true
+    },
+    "73": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030272.pdf",
+      "sha256": "92aee61f11e8ba4ea99f5fbca4170a0be9ddc1af59e487731051f5728c352914"
+    },
+    "74": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030214.pdf",
+      "sha256": "049e28f7cff79720c5a298e9facc5fdc7eaecdb78a707baad0504b214a788fd3"
+    },
+    "75": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030273-1.pdf",
+      "sha256": "b7ef202cff6edcb03a9a459e1e63512d639bba02261adc0583d242117293e081"
+    },
+    "76": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030264-1.pdf",
+      "sha256": "cf7846291f6cdad2e9f8aeec0c3771c9a381a309e881c85818706b590b1934a3"
+    },
+    "77": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030267-1.pdf",
+      "sha256": "b44400f310e2b39044bebbedc01b2a51cf9a2b12c3e5880d7b3965fd9d5d404f"
+    },
+    "78": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030240.pdf",
+      "sha256": "54ba091577faef973f9946c5ce64baad61f69d9cab772c67d754ed83e03395ad"
+    },
+    "79": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/f44bc2266c00bac19672e503dcf056a2.pdf",
+      "sha256": "4fc3b50c96560453c67f755c3d285f54ff4ddfa35e02668ab8e13f7f82e1add2"
+    },
+    "80": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030297-1.pdf",
+      "sha256": "a877f10e4325a0d501a1e168b1bd2fd1cca0d4296613efd7e271987f9f44074e"
+    },
+    "81": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-2.pdf",
+      "sha256": "a11b75f8d610a528563f211064290401b7552511d089ef3884b0d13c4cfa5ebd"
+    },
+    "82": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030218-1.pdf",
+      "sha256": "1c681452e347c85005e47226a7c532c4924dce0873b0789810ff2f385325292d"
+    },
+    "83": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030286.pdf",
+      "sha256": "a62b5a203dbbdd3185cfd06c04090e9a60981a9172cc12438700be9f6fa1aa48"
+    },
+    "84": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030231-1.pdf",
+      "sha256": "85c9aee94d0d5a03248ce0286dd6a9bf2dd2454b402cc8f97921a002c46e9482"
+    },
+    "85": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030246-1.pdf",
+      "sha256": "057eb802bee15cd1d576729b70966f8972240eba580b82d43d1224c4d1ebb6ff"
+    },
+    "86": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030232-1.pdf",
+      "sha256": "588aa67f5dc92dba88553ab0348aad7f9eed36b71305997cd21fe5837525f854"
+    },
+    "87": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030226-1.pdf",
+      "sha256": "fbac66ef1502a5e5e4ce66cf063972816f5e3685211f1223b739ec0bea84591a"
+    },
+    "88": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030270.pdf",
+      "sha256": "9e8cc82b0339844e93fdf03d86f397cd70156614f4c51edc663cd2c5dd7262e2"
+    },
+    "89": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230-1.pdf",
+      "sha256": "f7a390daa4dbaf331af79cdbfd81461afbb4e945816107410dbfab4490a0533a"
+    },
+    "90": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030261.pdf",
+      "sha256": "6e3b88232747dcc708b2450d81d0e62e3ac9447ec73a3148897ee271a23275f5"
+    },
+    "91": {
+      "status": "official_compilation_scope",
+      "url": "https://eparlib.sansad.in/bitstream/123456789/63/1/Constitution_Amendment_India_LS_2008.pdf",
+      "printed_annexure": "A, pages 363–676",
+      "individual_page_verified": false
+    },
+    "92": {
+      "status": "visual_first_page_identity",
+      "url": "https://bombayhighcourt.gov.in/bhc/libweb/misc/coi/constitution/act/ACT/C092Act.pdf",
+      "publication": "2004-01-08",
+      "origin": "Bombay High Court Gazette scan"
+    },
+    "93": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/aa777da5ac292230760bcc5778f5e0cc.pdf",
+      "sha256": "8594c731ca153b0160cc5469a452748f53e0fbcebb88fb3996d32e9e5c57c199"
+    },
+    "94": {
+      "status": "visual_first_page_identity",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/9dc56d2e8add2dcaa2bc7c53cc6f6a04.pdf",
+      "publication": "2006-06-13",
+      "origin": "Legislative Department Gazette scan"
+    },
+    "95": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030236.pdf",
+      "sha256": "944ca4cc31c5a63f9f2e8b1c28036baa38c9286026cc607fbd52af59dfc05735"
+    },
+    "96": {
+      "status": "visual_first_page_identity",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/534530333a967f990e4a48baca37fb81.pdf",
+      "publication": "2011-09-23",
+      "origin": "Legislative Department Gazette scan"
+    },
+    "97": {
+      "status": "visual_first_page_identity",
+      "url": "https://prsindia.org/files/bills_acts/acts_parliament/2011/the-constitution-%2897th-amendment%29-act%2C-2011.pdf",
+      "publication": "2012-01-13",
+      "origin": "Gazette scan hosted by PRS Legislative Research"
+    },
+    "98": {
+      "status": "visual_first_page_identity",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030230.pdf",
+      "publication": "2013-01-02",
+      "origin": "Government CDN Gazette scan"
+    },
+    "99": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030255.pdf",
+      "sha256": "5f58f429044f61659521710a610fbe888a276ec98a9c1aa465a9726871b0b02b"
+    },
+    "100": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://cdnbbsr.s3waas.gov.in/s380537a945c7aaa788ccfcdf1b99b5d8f/uploads/2023/03/2023030235.pdf",
+      "sha256": "3ad91d6d208e999ad835f54444d96544c4bfa812853f9f44a2ddacf238bbddf1"
+    },
+    "101": {
+      "status": "visual_first_page_identity",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/a4250c5ad613af2f4f9347ef45add1db.pdf",
+      "publication": "2016-09-08",
+      "origin": "Legislative Department Gazette scan"
+    },
+    "102": {
+      "status": "visual_first_page_identity",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/8c366f8ebe268d1bee2992bfb4ae9db1.pdf",
+      "publication": "2018-08-11",
+      "origin": "Legislative Department Gazette scan"
+    },
+    "103": {
+      "status": "visual_first_page_identity",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/1e84d2ca7394641dfb2653b0a5ef0e86.pdf",
+      "publication": "2019-01-12",
+      "origin": "Legislative Department Gazette scan"
+    },
+    "104": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/e8e83c0faf01f4dc4fdad9ef4d37f556.pdf",
+      "sha256": "46125bd43eef53d4a5680ad8cc15f2498ca7baeb39749e770132e5da8febbb35"
+    },
+    "105": {
+      "status": "visual_first_page_identity",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/f98100221cb33fa76e84162532b48d56.pdf",
+      "publication": "2021-08-19",
+      "origin": "Legislative Department Gazette scan"
+    },
+    "106": {
+      "status": "automated_text_identity_candidate",
+      "url": "https://www.legislative.gov.in/static/uploads/2025/07/677f65dda7c606ba1d13b8430af70555.pdf",
+      "sha256": "6cfed39cd43e1bf000ff19a9a614d6852df79c067c26ee8d679a765bfc148e35"
+    }
+  },
+  "verification": "mixed_source_route_evidence_not_full_text_verification"
+}
