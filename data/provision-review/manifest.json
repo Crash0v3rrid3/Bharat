@@ -1,0 +1,22 @@
+{
+  "release": "v2026.08.1",
+  "counts": {
+    "source_rows_compared": 47720,
+    "anchor_pairs_compared": 72123,
+    "structured_rows_indexed_for_review": 22694,
+    "unique_numbered_rows_for_review": 4293,
+    "ambiguous_or_unnumbered_rows_for_review": 18401,
+    "review_groups_without_number_navigation": 335,
+    "review_groups_with_number_navigation": 420,
+    "original_review_backlog": 11282,
+    "review_notes_with_alternative_number_navigation": 478,
+    "review_notes_without_alternative_number_navigation": 10804
+  },
+  "comparison_classes": {
+    "different_text_review": 24126,
+    "partial_overlap_review": 47508,
+    "contained_text_review": 462,
+    "high_overlap_numeric_difference_review": 27
+  },
+  "verification": "mechanical_source_comparison_not_legal_equivalence"
+}

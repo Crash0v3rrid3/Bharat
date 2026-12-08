@@ -1,0 +1,69 @@
+# central
+
+- [[Legal Graph/Provision Review/Recovery/central/043db3cf43fa10083e312a92|central goods and services tax act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/046fc5e18134d545ca58b1e3|indo tibetan border police force act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/0ae8c366082dc3e797f0abdb|environment protection act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/0b2140e728bb9412edcc45f1|reserve bank of india act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/0f1c06281e514fe12b28380b|post office act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/13bb9064645e1802476c8a25|scheduled tribes and other traditional forest dwellers recognition of forest rights act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/14038986400fdbe11b7e4bca|provincial insolvency act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/1d090f3dee0d479d36768584|shore nuisances bombay and kotaba act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/2374346496af56cb8fcd7ca4|national green tribunal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/23f4009735346d19d9b9a60f|prevention and control of infectious and contagious diseases in animals act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/26c9595ecedfc5e48dc17144|aadhaar targeted delivery of financial and other subsidies benefits and services act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/2eaa0a8f8c0efedf5a4ccc81|central sales tax act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/2f931659e83f952c3283a83e|companies profits surtax act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/36bf542c08525a14f574c414|public examinations prevention of unfair means act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/3a2546c4f92001966de69b7b|maternity benefit act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/3dfc2df7b9be78036c262be0|indian red cross society act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/424ccbcf198933a62d826d48|bharatiya nyaya sanhita]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/46dda751dab45ff128e703f8|legal services authorities act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/48909bdd3607085f6e226d60|payment of wages act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/4f693dcb10a1127e5bb58acc|government of union territories act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/502bd8a24bfb42f2aea43ba7|super profits tax act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/5abc26aea07d9d832351a563|legal practitioners act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/68e3b68e022b59b8bb0740d6|mines and minerals development and regulation act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/6918464b6e9d14cea0c723dd|competition act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/6a6dfafc2b7355ec62d18747|warehousing corporations act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/6e0481af0e9b0f1c9d56350c|indian penal code]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/738c8c233e9530595a98d089|prevention of corruption act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/756279e5f4f2f70d9fc716ee|spices board act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/7628de1a7428ec2742a3d9e9|slum areas improvement and clearance act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/7bd5fe113672b849ae5a7898|prize competitions act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/8296e826f1c43a297a213207|women s and children s institutions licensing act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/89cb3f2385c48e13c9a1bd78|orissa weights and measures delhi repeal act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/8c40d62eae47ad873a76af9d|places of worship special provisions act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/92fa4cdf3024f8526c9e89e0|national highways authority of india act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/9a3c60b2886f11b937d0da27|cigarettes and other tobacco products prohibition of advertisement and regulation of trade and commerce production supply and distribution act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/9bf541b5db9bf83e041b7ac7|prevention of cruelty to animals act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/9d8bd12123e498c5bb6f0e77|unlawful activities prevention act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/9e69b1b9c2541af394a9f138|improvements in towns act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/a4091b7582baf7114f87dc5c|essential commodities act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/ab977b7823fd1dd5995ee993|bengal land revenue sales act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/acd897bd42a1ba06bb25e3c0|assam reorganisation meghalaya act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/adb745d63d144585564c4823|central goods and services tax extension to jammu and kashmir act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/ae1391256dc9514df01be34c|parliament prevention of disqualification act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/ae2c8debdaa0ff396650ceb6|integrated goods and services tax extension to jammu and kashmir act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/af738f6a1c053513809e2428|factories act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/bccc764a4d8639d812cf06a6|societies registration act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/bdb1019da6f903f6754ca4b7|boilers act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/c527f9474589b489edf929af|armed forces special powers act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/cdc21ba7d00df80225c43819|supreme court judges salaries and conditions of service act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/d0d87d36d1ea0cf4faab52f7|representation of the people act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/d489231aadd21042b4e93cfb|waste lands claims act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/dbd36fbee876eea463f9c9cf|company secretaries act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/dd3942c9ae3904ffa9b46675|transfer of prisoners act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/de5ded2f2dbec1b8182d2b8c|special marriage act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/df99052aff33fdf982fd98f4|indian contract act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/e05b65ffb1c59ad5d891aa29|sexual harassment of women at workplace prevention prohibition and redressal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/e2ed63d4f56519cd14f4ee19|authoritative texts central laws act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/e4f19db9c98ac5f815d325d2|food corporations act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/e524ee3d7ca0c295ff746ebf|coinage act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/ea5dd84a71759589c2d20cc6|juvenile justice care and protection of children act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/ea7d1416dec95173ff7c3c11|water prevention and control of pollution act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/ec4ff2f4f1244e0d28dddd89|maintenance and welfare of parents and senior citizens act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/f15f2bf99fbd536e09f9751b|orphanages and other charitable homes supervision and control act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/f483064b6081732e5a414bd2|partition of revenue paying estates act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/f90f080608d28de0e1c82f8c|extradition act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/f9fb0841be17d723dc41c7b1|rent recovery act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/central/ffb3e85177af763a8f8279a7|acquired territories merger act]] — 1 original review notes

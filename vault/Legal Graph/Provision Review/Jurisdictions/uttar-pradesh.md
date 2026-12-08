@@ -1,0 +1,85 @@
+# uttar-pradesh
+
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/037ab1d4414eacb83b541577|uttar pradesh promotion and protection of fruit trees regulation of harmful establishments and housing schemes act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/039ce905c9c542cb71fb0e4d|uttar pradesh rashtra virodhi tatwa niwaran nirsan act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/07939741954ef5fbb8243942|uttar pradesh control of goondas act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/07abb633f3160f791f98b1fa|uttar pradesh taj economic zone development authority act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/0e1c7254879a602c98493908|uttar pradesh public premisis eviction of certain unauthorised occupants act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/0ee6e1e21697beec1ad8ee3b|uttar pradesh forest corporation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/0ffe57152b19079da739e428|uttar pradesh shree chitrakoot dham teerth vikas parishad act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/10440f5ee963177522b42bc0|uttar pradesh state public service commission regulation of procedure act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/1379776a14bee90b8ece0bd1|uttar pradesh state legislature members emoluments and pension act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/14464b1a9690475467d63e56|uttar pradesh public services reservation for scheduled castes scheduled tribes and other back ward classes act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/155cae412712904eb53affab|uttar pradesh official language subordinatecourts act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/18e297c6fe196e378d7d49c3|uttar pradesh kshettra samitis and zila parishads alpakalik vyavastha act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/1a15720f63b05c2ce8d5f6a9|uttar pradesh fundamental rule 56 amendnent and validation act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/1a9c55e139a15c7341a01a5f|uttar pradesh state legislature proceedings protection of publication act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/2611e1606987d020fc277f5a|uttar pradesh industrial peace timely payment of wages act]] — 4 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/262704c84aa99f3323583754|uttar pradesh commission for minorities act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/263294776681a1086103419d|uttar pradesh health workers and health supervisors regulation of pay act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/2653ff88489dfbeb63f45d6c|uttar pradesh state emblem prohibition of improper use act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/28d325112bef2a0d4961e6a4|uttar pradesh repealing act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/29a9a2904f4244bc476474ba|uttar pradesh state industrial development corporation limited transfer of assets and liabilities act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/2b676adff408e3bb1180ab61|uttar pradesh subordinate services selection commission repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/35056e0239e836a7a1c84a42|uttar pradesh ministers and legislators publication of assets and liabilities act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/3524211f4d1c7e1dc39e73ac|uttar pradesh anatomy act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/357864d047719915b57bb569|uttar pradesh universities provisions regarding conduct of examinations act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/39c74ce2a69cd838829af9b0|uttar pradesh ground water management and regulation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/3bbed0c49743f5768aac0bd6|uttar pradesh warehouse act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/3ed454b1a9fdb88377ff9a6c|uttar pradesh local authorities payment of census expenses act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/3ee694e75d09c73e0f4d0f55|uttar pradesh parks playgrounds and open spaces preservation and regulation act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/463fc497955aa55c1b5b51c3|uttar pradesh participatory irrigation management act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/467f4a8ba9bc3c75289d15b9|uttar pradesh milk act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/4b85f493b4c8c911d681fd7b|uttar pradesh qualifying service for pension and validation act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/515aa7a8d9ae47563dcd31d1|uttar pradesh prohibition of smoking cinema houses repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/56df5696dd88490e69719596|uttar pradesh state legislature proceedings protection of publication repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/581c8f6dfbe729ac4e8e1f68|uttar pradesh board of secondary sanskrit education act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/58daaaa8957a5ff75751db09|uttar pradesh public premises eviction of unauthorised occupants act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/5975f637f9d1d9554fbd94e9|uttar pradesh sports registration recognition and regulation of associations repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/5e8603ad40e1263aa2e7304d|uttar pradesh commission for the scheduled castes and scheduled tribes act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/5f52b8ef3b59adfde6167fae|uttar pradesh state universities valdation of appointments act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/614ab688af0ce4debdc763a1|uttar pradesh jute goods control act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/623375fde721099276be4d5a|uttar pradesh micro small and medium enterprises facilitation of establishment and operation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/62fa7c6ea6ea1e6a81463c8f|uttar pradesh state highways authority act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/6420104243558522d8e69e1c|uttar pradesh kesari gram prohibition act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/655e6628856e14bd183cfaa0|sam higginbottom university of agriculture technology and sciences uttar pradesh act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/69c0dad1ad7280404a43c9fb|uttar pradesh protection of interest of depositors in financial establishments act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/6a7468571ab447ff77518a53|uttar pradesh contingency fund act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/6a90e4bbef2372ac2c3348db|uttar pradesh public service tribunal act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/7396a808f00845f8295ea5b1|uttar pradesh state universities act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/852e0c70d1cb973b3efa16d2|uttar pradesh state road transport corporation employees other than officers appointing authorities act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/868383900b656e74ac7b52ed|uttar pradesh fundamental rule 56 amendment and validation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/877cfa8133db90a16942c71a|uttar pradesh departmental inquiries enforcement of attendance of witnesses and production of documents act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/8daf545376e6bdf12fb2dce5|uttar pradesh private universities act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/8df0ce68dbc90766d2fa7164|uttar pradesh urban development authorities toll act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/8f6391ef403243eb5b489c10|uttar pradesh training colleges payment of salaries of teachers and other employees act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/92b34b6b8547a9416c346d7d|uttar pradesh self financed independent schools fee regulation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/934881ba9eb46c7564e3cd0b|uttar pradesh medicare service persons and medicare service institutions prevention of violence and damage to property act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/951ac8ce993d37f4f4a4372a|uttar pradesh unauthorised medical educational institutions prevention act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/953ccf20ac020f6c469fedb0|uttar pradesh general clauses act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/9ab54455d2287244cc1a4880|uttar pradesh regulation of buildings and use of land nuclear installations area act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/9b8b4feea5ed751b7b01fe07|uttar pradesh prohibition of simultaneous membership of legislature act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/9cb0891c2f7bf05214a4d45f|uttar pradesh slum areas improvement and clearance act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/9e5c1c32e99bbaae5b36ec70|uttar pradesh kans eradication act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/a3be3db769d91dc229f3219c|uttar pradesh labour welfare fund act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/a98a6d29a98437f93f50e3d1|uttar pradesh state control over public corporation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/adb322e0493ef0200192c82f|uttar pradesh basic education act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/af0ace29f4962b9da6a2d5db|uttar pradesh gangsters and anti social activities prevention act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/b0f0efc572de64f668cae4ba|uttar pradesh public records act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/c161c40085de203847b31340|uttar pradesh indian medical institutions acquisition and miscellaneous provisions act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/c53edfef09964cf86cc2ee53|uttar pradesh motor transport vehicles toll repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/d69ff3e996967790ef73f3d6|uttar pradesh fruit nurseries regulation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/d7908bab970d42471d715dfd|uttar pradesh senior officer s to residences repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/dc648d2be15632eaae168c3a|uttar pradesh state cement corporation limited acquisition of shares act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/e0fc5893b19f3ebed9d9c86d|uttar pradesh value added tax act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/e56e62c251aa2badab0978ea|uttar pradesh state legislature officers salaries and allowances act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/e6b5131dca3ae2e6cd7034a5|uttar pradesh braj teerth vikash parishad act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/ea4d008b46094d1191ece1db|uttar pradesh regulation of cold storages act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/ee91a2885efba1c83b2f0d36|uttar pradesh laws extension of application act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/f0e5bc90cae5024551462eff|uttar pradesh vocational education and training repeal act]] — 2 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/f483b054ed3e6b6980b1aeaf|uttar pradesh admission to educational institutions act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/f595cbe5350dbad6059fbe13|uttar pradesh laws extension to territories transferred from bihar act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/f92c91d922c6c8cb8c338eff|uttar pradesh education service selection commission act]] — 3 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/fa3ed2e177725fe174a4586d|uttar pradesh unauthorised lottery prevention act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/fc91ce104659f4765a343952|uttar pradesh vindhya dham teerth vikas parishad act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/uttar-pradesh/fd956e1d7f7d37f9410ec2a4|uttar pradesh protection of trees act]] — 1 original review notes

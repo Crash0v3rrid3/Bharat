@@ -1,0 +1,24 @@
+# andhra-pradesh
+
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/05c5f8eb95a47caffe35fbe8|andhra pradesh police reforms act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/1d6002d1767ba8914f68ddb3|andhra pradesh medical education and research corporation apmerc act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/2ea93667e91e7056d4773ff5|andhra pradesh yogadhyayana parishad act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/3266e6612bc78ec650c588f9|andhra pradesh energy university act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/374a20a00093206ff1bba4ae|andhra pradesh guaranteed pension system act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/482b89943ed2ff08f31ff0bc|andhra pradesh prohibition of cow slaughter and animal preservation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/5142b38faad662019aee4aec|andhra pradesh district collector s powers delegation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/565b978ef81eb6340a0de879|andhra pradesh relief undertakings special provisions act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/585e38343539a9a8945ad8c9|andhra pradesh housing schemes acquisition of land act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/5faf1437cc00ed795171864f|andhra pradesh co operative spinning mills regulation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/75d61f8985df742cf3356d15|andhra pradesh taxation offences inapplicability of limitation act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/81516c55bc6a2ae6ac37187a|andhra pradesh mineral bearing lands infrastructure cess act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/8a9bc8b9ecc48267aa16107c|andhra pradesh college service commission repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/8c35ca738509d71f63b3f1c1|andhra pradesh dotted lands updation in re settlement register act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/91aea77e8207fa47bf947cea|andhra pradesh fisheries university act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/94a0557017ae834c4f4c9a6b|andhra pradesh infrastructure transparency through judicial preview act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/a29a8d02649d607634f0b927|andhra pradesh acts and regulations repeal act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/a86d98e97432fda2fcbd2ac6|andhra pradesh public safety measures enforcement act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/b2f6ef6be7b91fcdbe3773d3|commission for development of backward areas of andhra pradesh act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/c19f04b39fe264e93a6b786f|andhra pradesh land licensed cultivators act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/cfa08cf6b709dd6f992fe806|andhra pradesh prisons development board act]] — 1 original review notes
+- [[Legal Graph/Provision Review/Recovery/andhra-pradesh/ff07f6e04a178bfd62b5f5c8|andhra pradesh prevention of begging act]] — 1 original review notes
