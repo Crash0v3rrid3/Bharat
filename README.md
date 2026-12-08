@@ -7,19 +7,23 @@ Open `vault/` as an Obsidian vault; start at [Home.md](vault/Home.md).
 | Corpus | Imported / indexed | Important limitation |
 |---|---:|---|
 | Constitution | 506 article records, 12 schedules, 3 appendices, preamble | Source records, not independently verified operative text |
-| Constitutional amendments | 106 register entries; 88 PDF identity candidates; 2 full text extractions | 18 PDFs require manual review; 104 instrument texts not yet in the public vault |
-| Constitutional history | 153 reconstructed versions; 2 indexed dated editions | Unofficial reconstruction; missing historical wording and edition review |
+| Constitutional amendments | 106 register entries; 94 automated PDF identities, 9 additional first-page checks, 3 official compilation routes; 2 full text extractions | Source routes for all 106; 104 instrument texts not yet in public vault |
+| Constitutional history | 153 reconstructed versions; 2 indexed dated editions plus recovered 2020 official PDF source | Unofficial reconstruction; missing historical wording and edition review |
 | Primary statutory corpus | 10,458 source notes | May overlap with additional corpus |
 | Additional legal corpus | 35,845 source notes | Includes rules, notifications, circulars and non-legislation |
 | Strict provision pass | 441,249 candidate provisions in 23,062 documents | 23,241 documents without confident boundaries |
 | Second navigation pass | 12,561 navigation candidates in 1,087 additional documents | 22,145 documents without confident headings according to second-pass manifest; distinct method and baseline, not a verified provision count |
 | Third navigation pass | 909 additional navigation candidates in 102 documents | 22,043 remaining without confident navigation, including 11,282 targeted statutory documents requiring source review |
 | Supreme Court | 50,053 source rows scanned; 4,130 with recognized constitutional references | Citation candidates only |
-| High Courts | 14,600,029 source rows scanned; 1,807,562 with references; 2,060,652 citation candidates | All records have unknown court label; aggregate mentions, not verified cases or holdings |
+| High Courts | 14,600,029 source rows scanned; 1,807,562 with references; 2,060,652 citation candidates | 25 court labels; zero unknown; aggregate mentions, not verified cases or holdings |
+| Structured legislation and regulations | 1,098,269 checksum-verified source rows; 22,264 instrument IDs; 3,935 match candidates | Catalogue and local import only; possible overlap |
+| Structured tribunal archive | 813,168 matters across 15 source files | Year aggregates, not unique judgments or full text |
 | NCLAT | 4,242 archive records | Catalogue only |
 | Central Gazette | 55,474 distinct valid source IDs across 83 months | Metadata only, not a complete archive |
 
 ## Navigation and verification
+
+- [Structured law and tribunal catalogue](vault/Structured%20Law%20Sources/Index.md) · [Checksum-verified import manifest](vault/Structured%20Law%20Sources/manifest.json) · [Complete constitutional amendment source routes](vault/Constitution/Amendment%20Sources/Complete%20Source%20Routes.md)
 
 - [Provision manifest](data/provision-manifest.json) · [Second-pass manifest](data/second-pass-manifest.json) · [Third-pass manifest](data/third-pass-manifest.json)
 - [Amendment instrument sources](vault/Constitution/Amendment%20Sources/Index.md) · [PDF recovery](vault/Constitution/Amendment%20Sources/Recovery.md) · [High Court aggregates](vault/Judgments/High%20Courts/Index.md) · [Gazette catalogue](vault/Gazette/Central%20Catalogue/Index.md)
@@ -29,6 +33,6 @@ Weekly upstream source monitoring is configured; this does not establish operati
 
 ## Remaining work
 
-Resolve High Court court labels and date coverage; verify and obtain missing amendment instruments; complete historical editions, Gazette and tribunal coverage; improve heading detection where source structure supports it; deduplicate and reconcile instruments against authoritative sources; verify commencement, repeal, amendments and citation relationships.
+Verify court date coverage and citation semantics; retrieve and review individual amendment texts; complete historical editions, Gazette and tribunal coverage; improve heading detection where source structure supports it; deduplicate and reconcile instruments against authoritative sources; verify commencement, repeal, amendments and citation relationships.
 
 This public research repository is neither exhaustive nor legally verified. Counts refer to source records, heuristic candidates or catalogue entries, not unique laws in force. Keep unreviewed court text, identifying case metadata and private artifacts outside the public repository. Review source terms, applicable restrictions and redaction before redistribution.
