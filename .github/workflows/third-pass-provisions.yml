@@ -11,7 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   recover:
-    if: github.repository == 'Crash0v3rrid3/india'
+    if: github.repository_id == '1487981344'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
