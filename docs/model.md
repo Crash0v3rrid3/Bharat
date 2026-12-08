@@ -1,0 +1,5 @@
+# Corpus model
+
+Each provision has a stable jurisdiction-specific ID, original source text, source fingerprint, source edition and verification state. The Constitution uses one note per article, including omitted records, schedule, appendix and preamble. Part indexes provide navigational hierarchy. Cross-reference edges are candidates from a simple regex, not legal conclusions; plural lists, ranges and ambiguous citations require review. Keep amendment history and operative dates distinct from source edition. Preserve source records, record future changes with Git and never silently substitute paraphrase for legislation.
+
+Future instruments: canonical ID `in:<jurisdiction>:<instrument-type>:<year>:<number>`; provision IDs append the source provision identifier. Track promulgation, commencement, repeal and applicability independently. Store decisions separately with citation, court, date, provenance, paragraph identifiers and redaction status. Avoid placing millions of judgments in a single vault.

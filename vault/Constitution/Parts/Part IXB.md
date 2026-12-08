@@ -1,0 +1,15 @@
+# Part IXB — THE CO-OPERATIVE SOCIETIES
+
+- [[Constitution/Articles/Article 243ZH|Article 243ZH — Definitions]]
+- [[Constitution/Articles/Article 243Z-I|Article 243Z-I — Incorporation of co-operative societies]]
+- [[Constitution/Articles/Article 243ZJ|Article 243ZJ — Number and term of members of board and its office bearers]]
+- [[Constitution/Articles/Article 243ZK|Article 243ZK — Election of members of board]]
+- [[Constitution/Articles/Article 243ZL|Article 243ZL — Supersession and suspension of board and interim management]]
+- [[Constitution/Articles/Article 243ZM|Article 243ZM — Audit of accounts of co-operative societies]]
+- [[Constitution/Articles/Article 243ZN|Article 243ZN — Convening of general body meetings]]
+- [[Constitution/Articles/Article 243Z-O|Article 243Z-O — Right of a member to get information]]
+- [[Constitution/Articles/Article 243ZP|Article 243ZP — Returns]]
+- [[Constitution/Articles/Article 243ZQ|Article 243ZQ — Offences and penalties]]
+- [[Constitution/Articles/Article 243ZR|Article 243ZR — Application to multi-State co-operative societies]]
+- [[Constitution/Articles/Article 243ZS|Article 243ZS — Application to Union territories]]
+- [[Constitution/Articles/Article 243ZT|Article 243ZT — Continuance of existing laws]]

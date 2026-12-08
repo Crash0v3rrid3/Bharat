@@ -1,0 +1,27 @@
+{
+  "source": "https://github.com/GSMS-B/constitution-of-india-json/blob/main/CONSTITUTION_DATASET.json",
+  "source_blob_sha": "07b7bf7f2dab0a4d3656476f5be4814d586125fd",
+  "upstream_license": "CC-BY-4.0 (dataset metadata)",
+  "document": {
+    "title": "THE CONSTITUTION OF INDIA",
+    "edition_as_on": "1st May, 2026",
+    "amendments_incorporated_through": "The Constitution (One Hundred and Sixth Amendment) Act, 2023",
+    "source_file": "The Constitution of India in English 2026.pdf",
+    "source_sha256": "5b1a6b7632eeaee87f50d6e04e97dfbf3bbaa9e0984f30b9ab5e283881291642",
+    "pdf_pages": 402
+  },
+  "counts": {
+    "articles": 506,
+    "schedules": 12,
+    "appendices": 3,
+    "preamble": 1,
+    "parts": 26,
+    "reference_candidates": 344
+  },
+  "verification": "unverified_transcription",
+  "transformations": [
+    "split into notes",
+    "add YAML metadata",
+    "extract candidate references separately; preserve source text"
+  ]
+}

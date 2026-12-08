@@ -1,0 +1,27 @@
+---
+id: "in:constitution:article-114"
+kind: "article"
+jurisdiction: "IN"
+language: "en"
+edition_as_on: "2026-05-01"
+source: "https://github.com/GSMS-B/constitution-of-india-json/blob/main/CONSTITUTION_DATASET.json"
+source_blob_sha: "07b7bf7f2dab0a4d3656476f5be4814d586125fd"
+verification: "unverified_transcription"
+article: "114"
+part: "V"
+part_title: "THE UNION"
+---
+
+# Article 114 — Appropriation Bills
+
+(1) As soon as may be after the grants under article 113 have been made by the House of the People, there shall be introduced a Bill to provide for the appropriation out of the Consolidated Fund of India of all moneys required to meet— (a) the grants so made by the House of the People; and (b) the expenditure charged on the Consolidated Fund of India but not exceeding in any case the amount shown in the statement previously laid before Parliament. (2) No amendment shall be proposed to any such Bill in either House of Parliament which will have the effect of varying the amount or altering the destination of any grant so made or of varying the amount of any expenditure charged on the Consolidated Fund of India, and the decision of the person presiding as to whether an amendment is inadmissible under this clause shall be final. (3) Subject to the provisions of articles 115 and 116, no money shall be withdrawn from the Consolidated Fund of India except under appropriation made by law passed in accordance with the provisions of this article.
+
+## Cross-references (automated candidates)
+
+- [[Constitution/Articles/Article 113|Article 113]]
+- [[Constitution/Articles/Article 115|Article 115]]
+
+## Context
+
+- [[Constitution/Index|Constitution]]
+- [[Constitution/Parts/Part V|Part V]]

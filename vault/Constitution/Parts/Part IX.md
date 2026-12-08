@@ -1,0 +1,18 @@
+# Part IX — THE PANCHAYATS
+
+- [[Constitution/Articles/Article 243|Article 243 — Definitions]]
+- [[Constitution/Articles/Article 243A|Article 243A — Gram Sabha]]
+- [[Constitution/Articles/Article 243B|Article 243B — Constitution of Panchayats]]
+- [[Constitution/Articles/Article 243C|Article 243C — Composition of Panchayats]]
+- [[Constitution/Articles/Article 243D|Article 243D — Reservation of seats]]
+- [[Constitution/Articles/Article 243E|Article 243E — Duration of Panchayats, etc]]
+- [[Constitution/Articles/Article 243F|Article 243F — Disqualifications for membership]]
+- [[Constitution/Articles/Article 243G|Article 243G — Powers, authority and responsibilities of Panchayats]]
+- [[Constitution/Articles/Article 243H|Article 243H — Powers to impose taxes by, and Funds of, the Panchayats]]
+- [[Constitution/Articles/Article 243-I|Article 243-I — Constitution of Finance Commission to review financial position]]
+- [[Constitution/Articles/Article 243J|Article 243J — Audit of accounts of Panchayats]]
+- [[Constitution/Articles/Article 243K|Article 243K — Elections to the Panchayats]]
+- [[Constitution/Articles/Article 243L|Article 243L — Application to Union territories]]
+- [[Constitution/Articles/Article 243M|Article 243M — Part not to apply to certain areas]]
+- [[Constitution/Articles/Article 243N|Article 243N — Continuance of existing laws and Panchayats]]
+- [[Constitution/Articles/Article 243-O|Article 243-O — Bar to interference by courts in electoral matters]]
