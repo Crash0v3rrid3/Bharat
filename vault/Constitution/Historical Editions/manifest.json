@@ -1,8 +1,16 @@
 {
   "2020-12-09": {
-    "status": "needs_review",
-    "error": "HTTPSConnectionPool(host='upload.indiacode.nic.in', port=443): Max retries exceeded with url: /showfile?actid=AC_PY_81_837_00101_00101_1612163968634&filename=the_constitution_of_india.pdf&type=actfile (Caused by ConnectTimeoutError(<HTTPSConnection(host='upload.indiacode.nic.in', port=443) at 0x76b153d9e2d0>, 'Connection to upload.indiacode.nic.in timed out. (connect timeout=15)'))",
-    "source": "https://upload.indiacode.nic.in/showfile?actid=AC_PY_81_837_00101_00101_1612163968634&filename=the_constitution_of_india.pdf&type=actfile"
+    "status": "source_recovered_visual_cover_verified",
+    "source_pdf": "https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf",
+    "edition_label": "2020-12-09",
+    "kind": "historical_edition",
+    "verification": "cover_and_edition_date_checked",
+    "extraction_status": "pending",
+    "previous_failed_source": {
+      "status": "needs_review",
+      "error": "HTTPSConnectionPool(host='upload.indiacode.nic.in', port=443): Max retries exceeded with url: /showfile?actid=AC_PY_81_837_00101_00101_1612163968634&filename=the_constitution_of_india.pdf&type=actfile (Caused by ConnectTimeoutError(<HTTPSConnection(host='upload.indiacode.nic.in', port=443) at 0x76b153d9e2d0>, 'Connection to upload.indiacode.nic.in timed out. (connect timeout=15)'))",
+      "source": "https://upload.indiacode.nic.in/showfile?actid=AC_PY_81_837_00101_00101_1612163968634&filename=the_constitution_of_india.pdf&type=actfile"
+    }
   },
   "2024-05-01": {
     "status": "text_extracted",
