@@ -2,6 +2,7 @@
 
 - [[Constitution/Amendments/Index|Amendment register]]
 - [[Additional Documents/Index|Additional legal documents by type and jurisdiction]] (9,107 records classified exactly as notification, plus additional variants and Gazette records)
+- [[Gazette/Central Catalogue/Index|Central Gazette source-ID catalogue]] — 55,474 distinct valid IDs across 83 months; metadata only.
 - [e-Gazette](https://egazette.gov.in/)
 - [Legislative Department](https://www.legislative.gov.in/documents)
 
