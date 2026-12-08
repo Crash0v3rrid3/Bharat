@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "source_notes_scanned": 46303,
+    "unresolved_authority_citations": 5790,
+    "catalogue_pdf_route_candidates": 55474,
+    "gazette_ids_linked_to_existing_notes": 1731,
+    "existing_notes_with_catalogued_gazette_id_mentions": 1772,
+    "exact_id_mention_edges": 1854,
+    "gazette_ids_not_in_pinned_catalogue": 8,
+    "delegated_authority_candidates": 3899,
+    "commencement_clause_candidates": 12017,
+    "pdf_identity_pilot_attempted": 4,
+    "pdf_identity_pilot_confirmed": 0
+  },
+  "commencement_by_kind": {
+    "date_to_be_appointed": 6479,
+    "publication_trigger": 4440,
+    "explicit_commencement_date": 1018,
+    "appointed_date_notice_candidate": 80
+  },
+  "catalogue_sha256": "2e424ace5a120f98809ff56a76481357ad48ddbd827f02f80af98747823c74d9",
+  "verification": "source_identifier_and_clause_candidates_not_legal_effect"
+}

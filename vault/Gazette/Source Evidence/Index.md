@@ -1,0 +1,93 @@
+# Gazette source evidence
+
+Every valid ID has a deterministic official PDF-route candidate. A URL is not proof that the PDF exists or matches; only the separate pilot validates downloaded PDF identities. Encoded, issue and publication dates are not operative dates.
+
+- [[Gazette/Source Evidence/Months/2020-01|2020-01]] — 592 routes
+- [[Gazette/Source Evidence/Months/2020-02|2020-02]] — 598 routes
+- [[Gazette/Source Evidence/Months/2020-03|2020-03]] — 491 routes
+- [[Gazette/Source Evidence/Months/2020-04|2020-04]] — 255 routes
+- [[Gazette/Source Evidence/Months/2020-05|2020-05]] — 388 routes
+- [[Gazette/Source Evidence/Months/2020-06|2020-06]] — 579 routes
+- [[Gazette/Source Evidence/Months/2020-07|2020-07]] — 490 routes
+- [[Gazette/Source Evidence/Months/2020-08|2020-08]] — 598 routes
+- [[Gazette/Source Evidence/Months/2020-09|2020-09]] — 645 routes
+- [[Gazette/Source Evidence/Months/2020-10|2020-10]] — 674 routes
+- [[Gazette/Source Evidence/Months/2020-11|2020-11]] — 490 routes
+- [[Gazette/Source Evidence/Months/2020-12|2020-12]] — 595 routes
+- [[Gazette/Source Evidence/Months/2021-01|2021-01]] — 698 routes
+- [[Gazette/Source Evidence/Months/2021-02|2021-02]] — 644 routes
+- [[Gazette/Source Evidence/Months/2021-03|2021-03]] — 692 routes
+- [[Gazette/Source Evidence/Months/2021-04|2021-04]] — 457 routes
+- [[Gazette/Source Evidence/Months/2021-05|2021-05]] — 454 routes
+- [[Gazette/Source Evidence/Months/2021-06|2021-06]] — 720 routes
+- [[Gazette/Source Evidence/Months/2021-07|2021-07]] — 587 routes
+- [[Gazette/Source Evidence/Months/2021-08|2021-08]] — 599 routes
+- [[Gazette/Source Evidence/Months/2021-09|2021-09]] — 698 routes
+- [[Gazette/Source Evidence/Months/2021-10|2021-10]] — 716 routes
+- [[Gazette/Source Evidence/Months/2021-11|2021-11]] — 602 routes
+- [[Gazette/Source Evidence/Months/2021-12|2021-12]] — 730 routes
+- [[Gazette/Source Evidence/Months/2022-01|2022-01]] — 649 routes
+- [[Gazette/Source Evidence/Months/2022-02|2022-02]] — 680 routes
+- [[Gazette/Source Evidence/Months/2022-03|2022-03]] — 848 routes
+- [[Gazette/Source Evidence/Months/2022-04|2022-04]] — 676 routes
+- [[Gazette/Source Evidence/Months/2022-05|2022-05]] — 620 routes
+- [[Gazette/Source Evidence/Months/2022-06|2022-06]] — 685 routes
+- [[Gazette/Source Evidence/Months/2022-07|2022-07]] — 785 routes
+- [[Gazette/Source Evidence/Months/2022-08|2022-08]] — 671 routes
+- [[Gazette/Source Evidence/Months/2022-09|2022-09]] — 726 routes
+- [[Gazette/Source Evidence/Months/2022-10|2022-10]] — 638 routes
+- [[Gazette/Source Evidence/Months/2022-11|2022-11]] — 670 routes
+- [[Gazette/Source Evidence/Months/2022-12|2022-12]] — 822 routes
+- [[Gazette/Source Evidence/Months/2023-01|2023-01]] — 695 routes
+- [[Gazette/Source Evidence/Months/2023-02|2023-02]] — 620 routes
+- [[Gazette/Source Evidence/Months/2023-03|2023-03]] — 810 routes
+- [[Gazette/Source Evidence/Months/2023-04|2023-04]] — 649 routes
+- [[Gazette/Source Evidence/Months/2023-05|2023-05]] — 612 routes
+- [[Gazette/Source Evidence/Months/2023-06|2023-06]] — 653 routes
+- [[Gazette/Source Evidence/Months/2023-07|2023-07]] — 791 routes
+- [[Gazette/Source Evidence/Months/2023-08|2023-08]] — 677 routes
+- [[Gazette/Source Evidence/Months/2023-09|2023-09]] — 590 routes
+- [[Gazette/Source Evidence/Months/2023-10|2023-10]] — 685 routes
+- [[Gazette/Source Evidence/Months/2023-11|2023-11]] — 490 routes
+- [[Gazette/Source Evidence/Months/2023-12|2023-12]] — 614 routes
+- [[Gazette/Source Evidence/Months/2024-01|2024-01]] — 615 routes
+- [[Gazette/Source Evidence/Months/2024-02|2024-02]] — 777 routes
+- [[Gazette/Source Evidence/Months/2024-03|2024-03]] — 926 routes
+- [[Gazette/Source Evidence/Months/2024-04|2024-04]] — 472 routes
+- [[Gazette/Source Evidence/Months/2024-05|2024-05]] — 466 routes
+- [[Gazette/Source Evidence/Months/2024-06|2024-06]] — 542 routes
+- [[Gazette/Source Evidence/Months/2024-07|2024-07]] — 879 routes
+- [[Gazette/Source Evidence/Months/2024-08|2024-08]] — 820 routes
+- [[Gazette/Source Evidence/Months/2024-09|2024-09]] — 752 routes
+- [[Gazette/Source Evidence/Months/2024-10|2024-10]] — 735 routes
+- [[Gazette/Source Evidence/Months/2024-11|2024-11]] — 623 routes
+- [[Gazette/Source Evidence/Months/2024-12|2024-12]] — 690 routes
+- [[Gazette/Source Evidence/Months/2025-01|2025-01]] — 834 routes
+- [[Gazette/Source Evidence/Months/2025-02|2025-02]] — 668 routes
+- [[Gazette/Source Evidence/Months/2025-03|2025-03]] — 754 routes
+- [[Gazette/Source Evidence/Months/2025-04|2025-04]] — 586 routes
+- [[Gazette/Source Evidence/Months/2025-05|2025-05]] — 664 routes
+- [[Gazette/Source Evidence/Months/2025-06|2025-06]] — 710 routes
+- [[Gazette/Source Evidence/Months/2025-07|2025-07]] — 861 routes
+- [[Gazette/Source Evidence/Months/2025-08|2025-08]] — 636 routes
+- [[Gazette/Source Evidence/Months/2025-09|2025-09]] — 678 routes
+- [[Gazette/Source Evidence/Months/2025-10|2025-10]] — 697 routes
+- [[Gazette/Source Evidence/Months/2025-11|2025-11]] — 744 routes
+- [[Gazette/Source Evidence/Months/2025-12|2025-12]] — 834 routes
+- [[Gazette/Source Evidence/Months/2026-01|2026-01]] — 703 routes
+- [[Gazette/Source Evidence/Months/2026-02|2026-02]] — 839 routes
+- [[Gazette/Source Evidence/Months/2026-03|2026-03]] — 825 routes
+- [[Gazette/Source Evidence/Months/2026-04|2026-04]] — 687 routes
+- [[Gazette/Source Evidence/Months/2026-05|2026-05]] — 790 routes
+- [[Gazette/Source Evidence/Months/2026-06|2026-06]] — 917 routes
+- [[Gazette/Source Evidence/Months/2026-07|2026-07]] — 1,028 routes
+- [[Gazette/Source Evidence/Months/2026-08|2026-08]] — 798 routes
+- [[Gazette/Source Evidence/Months/2026-09|2026-09]] — 738 routes
+- [[Gazette/Source Evidence/Months/2026-10|2026-10]] — 837 routes
+- [[Gazette/Source Evidence/Months/2026-11|2026-11]] — 1 routes
+
+## Related evidence
+- [[Gazette/Source Evidence/Delegated Authority|Delegated authority citations]]
+- [[Gazette/Source Evidence/Commencement|Commencement evidence]]
+
+Catalogue-linked source-note mentions: 1,854. See the manifest for the bounded PDF pilot results.

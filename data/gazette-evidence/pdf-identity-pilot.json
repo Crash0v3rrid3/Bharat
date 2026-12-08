@@ -1,0 +1,22 @@
+{
+  "CG-DL-E-18082023-248184": {
+    "status": "source_review_required",
+    "error": "HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: /WriteReadData/2023/248184.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+    "source_pdf": "https://egazette.gov.in/WriteReadData/2023/248184.pdf"
+  },
+  "CG-DL-E-12122025-268455": {
+    "status": "source_review_required",
+    "error": "HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: /WriteReadData/2025/268455.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+    "source_pdf": "https://egazette.gov.in/WriteReadData/2025/268455.pdf"
+  },
+  "CG-DL-E-09082025-265333": {
+    "status": "source_review_required",
+    "error": "HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: /WriteReadData/2025/265333.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+    "source_pdf": "https://egazette.gov.in/WriteReadData/2025/265333.pdf"
+  },
+  "CG-DL-E-07012025-260002": {
+    "status": "source_review_required",
+    "error": "HTTPSConnectionPool(host='egazette.gov.in', port=443): Max retries exceeded with url: /WriteReadData/2025/260002.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)')))",
+    "source_pdf": "https://egazette.gov.in/WriteReadData/2025/260002.pdf"
+  }
+}
