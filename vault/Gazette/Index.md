@@ -7,3 +7,7 @@
 - [Legislative Department](https://www.legislative.gov.in/documents)
 
 Not a complete Gazette archive. Weekly source metadata checks are configured; see repository docs/official-sources.md.
+
+- [[Gazette/Source Evidence/Index|Gazette PDF routes and exact identifier mentions]]
+- [[Gazette/Source Evidence/Commencement|Commencement clause candidates]]
+- [[Gazette/Source Evidence/Delegated Authority|Delegated authority candidates]]
