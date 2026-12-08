@@ -1,0 +1,15 @@
+# act — state-goa-daman-and-diu
+
+- [[Additional Documents/act/state-goa-daman-and-diu/2c76fc823a07331e-50ac109c9737|The Registration (Goa, Daman and Diu Amendment) Act, 1985]]
+- [[Additional Documents/act/state-goa-daman-and-diu/d8ee452b7c47c0d0-d0997aeac0e2|The Legislative Diploma No. 1984 dated 14-4-1960 (Third Amendment) Act, 1980]]
+- [[Additional Documents/act/state-goa-daman-and-diu/64d20f83bee911ae-b88494b543be|The Goa, Daman and Diu (Extension of the Powers of Attorney Act) Act, 1980]]
+- [[Additional Documents/act/state-goa-daman-and-diu/6c3c8c4c76d3065a-7ca74a2c7098|The Goa, Daman and Diu (Extension of the Indian Easements Act) Act, 1978]]
+- [[Additional Documents/act/state-goa-daman-and-diu/19c0cf435c6940bb-856d2a246588|The Goa Daman and Diu Barge (Taxation on Goods) Act, 1985]]
+- [[Additional Documents/act/state-goa-daman-and-diu/1e9ed7e31bc64a1b-675e577ba2cd|The Goa, Daman and Diu Prevention of Cow Slaughter Act, 1978 (Act No. 13 of 1978)]]
+- [[Additional Documents/act/state-goa-daman-and-diu/e46f15d737c9963e-3202f6f32e4e|The Goa, Daman and Diu Highways Act, 1974 (Act No. 10 of 1974)]]
+- [[Additional Documents/act/state-goa-daman-and-diu/894e4b2fa79f4cfc-fa782a94b20d|The Goa, Daman and Diu Barge Tax Act, 1973]]
+- [[Additional Documents/act/state-goa-daman-and-diu/9ed93dadd2087612-6548ac6f0c14|The Goa, Daman and Diu Usury Laws (Amendment) Act, 1965]]
+- [[Additional Documents/act/state-goa-daman-and-diu/9fafcb787ffdd537-e0edf9e5577e|The Indian Partnership (Goa, Daman and Diu Amendment) Act, 1966]]
+- [[Additional Documents/act/state-goa-daman-and-diu/b8cde6e9c5297bbc-deaecbb6210b|The Goa, Daman and Diu Weights and Measures (Enforcement) Act, 1968]]
+- [[Additional Documents/act/state-goa-daman-and-diu/94d6cc9e538f68f5-825834b5b7f0|The Goa, Daman and Diu Mundkars (Protection from Eviction) Act, 1975]]
+- [[Additional Documents/act/state-goa-daman-and-diu/df03fb7609b89c2b-b40f9cab373e|THE GOA, DAMAN AND DIU (OPINION POLL) ACT, 1966]]

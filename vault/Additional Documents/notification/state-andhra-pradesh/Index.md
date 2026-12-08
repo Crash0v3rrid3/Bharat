@@ -1,0 +1,15 @@
+# notification — state-andhra-pradesh
+
+- [[Additional Documents/notification/state-andhra-pradesh/648b16f94dd325df-2ca1bd25aac3|Amendments to AP Building Rules, 2017]]
+- [[Additional Documents/notification/state-andhra-pradesh/e25af2588930c754-43cfe80c7b2e|Draft Notification on General Revision of VCTPL SOR under 2019 Guidelines]]
+- [[Additional Documents/notification/state-andhra-pradesh/5ccba90dd60530f5-3513dd2f8e4c|The Andhra Pradesh Land Development (Layout and Sub-division) Rules, 2017 – Amendments]]
+- [[Additional Documents/notification/state-andhra-pradesh/15e518836a9178ee-faca8963d3e0|Amendments to Panchayat Secretaries - Subordinate Service Rules - The Andhra Pradesh Panchayat Raj Subordinate Service Rules, 2010]]
+- [[Additional Documents/notification/state-andhra-pradesh/d16a72bfba1cedf1-39e653b4e293|HIGH COURT OF ANDHRA PRADESH - ADDITION OF NEW RULE i.e., 35-E (i) TO (v) IN THE CRIMINAL RULES OF PRACTICE AND CIRCULAR ORDERS. 1990 - AMENDMENT.]]
+- [[Additional Documents/notification/state-andhra-pradesh/b11a7f15c15324ee-d98858c47379|Rules for On-line Electronic Filing (e-filing) - Date of Commencement of the Rules Notified]]
+- [[Additional Documents/notification/state-andhra-pradesh/666002843ad2b0b0-a1959279737a|Amendment to Rule 122 of CRI Criminal Rules of Practice and Circular Orders, 1990]]
+- [[Additional Documents/notification/state-andhra-pradesh/14d10e04a7b55b19-46f064277585|Amendment to the Andhra Pradesh Maternity Benefit Rules, 1966 - Final Notification]]
+- [[Additional Documents/notification/state-andhra-pradesh/6446e1d6841c009b-23b8036cef60|Amendments to The Andhra Pradesh Panchayat Raj Subordinate Service Rules, 2010 (G.O.Ms.No.148)]]
+- [[Additional Documents/notification/state-andhra-pradesh/0268150737530fbe-962a5cbc767e|Andhra Pradesh Municipal Educational Subordinate Service Rules, 2016 (Amendment)]]
+- [[Additional Documents/notification/state-andhra-pradesh/f33d1cdb464ad0d8-f303d1add132|Amendments to the Andhra Pradesh General Subordinate Service Rules, 1995]]
+- [[Additional Documents/notification/state-andhra-pradesh/621f0383ea61d2d9-5544ac2e3f16|Andhra Pradesh Integrated Medical Attendance Rules, 1972 - Certain amendments]]
+- [[Additional Documents/notification/state-andhra-pradesh/a0b017a6906937dd-a3b4a86ec1f7|Notice of Intention to Move a Motion Expressing Want of Confidence in Sril Smt./Kum. Chairperson/Vice-Chairperson of (Name) Municipal Council/Nagar Panchayat]]

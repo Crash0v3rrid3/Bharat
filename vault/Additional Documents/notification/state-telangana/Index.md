@@ -1,0 +1,16 @@
+# notification — state-telangana
+
+- [[Additional Documents/notification/state-telangana/507c4ea23f48b86a-0d477b564522|Telangana Civil Services (Classification, Control and Appeal) Rules, 1991 - Rule 9 and 25 - Amendments — Notification]]
+- [[Additional Documents/notification/state-telangana/e26d1f19d849dc26-e6a2444b08e4|The Telangana State Judicial (Service and Cadre) Rules, 2023 - Amendments]]
+- [[Additional Documents/notification/state-telangana/007cbbca2521217c-48a51c9b1cf4|Criminal Rules of Practice and Circular Orders, 1990 - Amendment: Incorporation of New Chapter VIII-A "Procedure under FASTER"]]
+- [[Additional Documents/notification/state-telangana/b7b04a1694c624f3-0a97bd8ac631|Rules for Video Conferencing for Courts in the State of Telangana - Amendment to Sub-rule 4 of Rule 5]]
+- [[Additional Documents/notification/state-telangana/9b2b57b1ccb3a90f-40a2b1e40fca|The Telangana State and Subordinate Service Rules, 1996 – Amendment to Rule 12 and 22]]
+- [[Additional Documents/notification/state-telangana/f5cba410e0b44e1a-46f5a118a5ae|नई दिल्ली, 27 अक्टूबर, 2020 / कार्तिक 6, 1942 सं. 3425 (क) आ. का. 3879(अ)— कसु मांनि रेजी (के.बी.आर) परीक्षण हेराबाद जिले में, हेराबाद महानगर में घनी आवासिय आबादी और वातावरणीय क्षेत्र में स्थित है, जिसका क्षेत्रफल 1.42 वर्ग किलोमीटर है।]]
+- [[Additional Documents/notification/state-telangana/81399f6cead7390e-264c70e12c09|The Telangana State and Subordinate Service Rules, 1996 – Amendment]]
+- [[Additional Documents/notification/state-telangana/6946800fc40c6025-a6bbc674699f|G.O.Ms.No. 9, Telangana State Commission for Scheduled Castes and Scheduled Tribes (Constitution) Notification, 2018]]
+- [[Additional Documents/notification/state-telangana/a9dd145773aa58aa-86f314456b02|Kakrapani Wildlife Sanctuary (Buffer Zone) Notification, 2017]]
+- [[Additional Documents/notification/state-telangana/126b058807d58b8a-a4464cbd5162|The notification amending the Telangana State Medak and Nizamabad Districts Poovarim Wildlife Sanctuary (Buffer Zone) Notification, 2017.]]
+- [[Additional Documents/notification/state-telangana/257da088f17d4e28-cef4d9d9a432|नई दिल्ली, 30 नवंबर, 2016: भारत सरकार के पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय की अधिसूचना सं. 1450 (अ) तारीख 1 जून, 2015 के अंतर्गत - पक्षल वन्यजीव अभयारथ्य का नामकरण 'पक्षल झील (नमभूमि)' के नाम पर किया गया है; तेलंगाना राज्य में पक्षल वन्यजीव अभयारथ्य की सीमा से 0 से 10 किलोमीटर तक के क्षेत्र को 'परिष्कृत संवेदी जोन' घोषित किया गया है।]]
+- [[Additional Documents/notification/state-telangana/7f1cabcc6268d103-d4dd5981a282|The Telangana Tax on Professions, Trades, Callings and Employments Rules, 1987 – Amendment to sub-rule (4) of Rule 4]]
+- [[Additional Documents/notification/state-telangana/13858f7eec1c1b73-b811efac3b7b|हैदराबाद टाउन प्लान, जलरा बाराबंकी की सीमाओं में स्थित समस्त दुकान एवं वाणिज्यिक संस्थान पर लागू (Hyderabad Town Plan, Limited to the Limits of Jala Ra Barabanki Area)]]
+- [[Additional Documents/notification/state-telangana/7a7cb60df3002b1a-328455324357|Telangana Electric Vehicle and Energy Storage Policy 2020-2030]]

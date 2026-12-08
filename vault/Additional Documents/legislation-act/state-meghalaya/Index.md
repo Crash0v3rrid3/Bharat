@@ -1,0 +1,15 @@
+# legislation-act — state-meghalaya
+
+- [[Additional Documents/legislation-act/state-meghalaya/9092936873efa745-5fe2ad9765bf|The Meghalaya Goods and Services Tax (Amendment) Act, 2025]]
+- [[Additional Documents/legislation-act/state-meghalaya/647227ed9efbee5d-52cf020e41db|The Meghalaya State Housing Board Repealing Act, 2024 (Act No. 10 of 2024)]]
+- [[Additional Documents/legislation-act/state-meghalaya/c3d20a610b5a09f9-56e0efa104ec|The Meghalaya Civil Task Force Repealing Act, 2024]]
+- [[Additional Documents/legislation-act/state-meghalaya/4a2145d715026efb-ce52b1d50368|Captain Williamson Sangma Technical University Act, 2011 (Act No. 17 of 2011)]]
+- [[Additional Documents/legislation-act/state-meghalaya/5545039255f7f77c-979be54bf938|The Meghalaya Fiscal Responsibility and Budget Management Act, 2006]]
+- [[Additional Documents/legislation-act/state-meghalaya/8a639f8607772f28-a4d3eff99cde|The Institute of Chartered Financial Analysts of India University Act, 2005 (Meghalaya Act No. 12 of 2005)]]
+- [[Additional Documents/legislation-act/state-meghalaya/533aefed94a1f6ec-3ebf14f19a90|The Meghalaya Value Added Tax (Amendment) Act, 2005]]
+- [[Additional Documents/legislation-act/state-meghalaya/8c2a06971797fad2-587d074fa8ae|The Meghalaya Nursing Council Act, 1992]]
+- [[Additional Documents/legislation-act/state-meghalaya/38a62a6cff403f77-63456672afa8|The Meghalaya Removal of Restrictions on Use and Enjoyment of Land Act, 1980 (Meghalaya Act 11 of 1981)]]
+- [[Additional Documents/legislation-act/state-meghalaya/17b70f8a3de0faf9-203d5677e671|The Meghalaya Forest Regulation (Application and Amendment) Act, 1973]]
+- [[Additional Documents/legislation-act/state-meghalaya/510774d55860d833-9ef1642f3b1d|The Meghalaya Subsidiary Force Act, 1971]]
+- [[Additional Documents/legislation-act/state-meghalaya/53d96b0a75811b4d-72cb495b1d98|THE MEGHALAYA PREVENTION OF GAMBLING ACT, 1970]]
+- [[Additional Documents/legislation-act/state-meghalaya/44cb9dbd9b1c3194-5eebeca3e76f|Meghalaya Goods and Services Tax (Amendment) Act, 2025]]

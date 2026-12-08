@@ -1,0 +1,17 @@
+# legislation-act — state-bihar
+
+- [[Additional Documents/legislation-act/state-bihar/e0b280861904e143-52870abf6178|The Bihar Bhoodan Yagna Act, 1954]]
+- [[Additional Documents/legislation-act/state-bihar/0d86406b42619ece-ab8a9f5f4786|THE BIHAR OFFICIAL LANGUAGE ACT, 1950]]
+- [[Additional Documents/legislation-act/state-bihar/386694d5e742af6c-4b323a539a57|THE BIHAR GOSHALA ACT, 1950]]
+- [[Additional Documents/legislation-act/state-bihar/8a33fd4b38157e41-37b630095d0f|BIHAR PROHIBITION AND EXCISE ACT, 2016]]
+- [[Additional Documents/legislation-act/state-bihar/8ad91140fbb38b3d-5aa8557f685f|The Bihar Fiscal Responsibility and Budget Management (Amendment) Act, 2016 (Bihar Act 9 of 2016)]]
+- [[Additional Documents/legislation-act/state-bihar/ea17dac285e4f2f8-b9c95ffd31a4|The Bihar Irrigation Act, 1997]]
+- [[Additional Documents/legislation-act/state-bihar/5a48d06184f3444a-197518666136|Bihar Finance Act, 2010]]
+- [[Additional Documents/legislation-act/state-bihar/94500e1733f1c6e2-1ec59e2f0b75|THE BIHAR CONTINGENCY FUND ACT, 1950. (BIHAR ACT XIX OF 1950.)]]
+- [[Additional Documents/legislation-act/state-bihar/a4922e4614410f4a-5342bcf17288|The Bihar Special Courts Act, 2009 (Act 5 of 2010)]]
+- [[Additional Documents/legislation-act/state-bihar/f5727150e8bbab41-089c26f432ca|1969 खुदाबश ओरयंटल पिकलेरी अधिनियम (The Khudabash Oriental Picture Library Act, 1969)]]
+- [[Additional Documents/legislation-act/state-bihar/b47719065d14f97a-31dc48206ad9|The Bihar Land Tribunal Act, 2009 (Act 9 of 2009)]]
+- [[Additional Documents/legislation-act/state-bihar/b1e20cfab839100e-7d513a8cf01c|The Bihar Police Sub-ordinate Services Commission Act, 2016]]
+- [[Additional Documents/legislation-act/state-bihar/38f17453d728de0a-64e0fa7a8a58|The Bihar Urban Planning and Development Act, 2012]]
+- [[Additional Documents/legislation-act/state-bihar/329cf47f304f45af-32a8b728b9af|Bihar Apartment Ownership Act, 2006]]
+- [[Additional Documents/legislation-act/state-bihar/af99ef799cefa5b7-e712161bd5d8|The Bihar Land Mutation Act, 2011 (Act 23 of 2011)]]

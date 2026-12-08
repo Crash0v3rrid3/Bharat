@@ -1,0 +1,15 @@
+# act — odisha-india
+
+- [[Additional Documents/act/odisha-india/15d7537e69260e1f-ab03f8e0c8a0|THE ODISHA SHOPS AND COMMERCIAL ESTABLISHMENTS (AMENDMENT) ACT, 2025]]
+- [[Additional Documents/act/odisha-india/ca0a642e26ca8bc9-f13719e33100|THE ODISHA UNIVERSITIES (AMENDMENT) ACT, 2024]]
+- [[Additional Documents/act/odisha-india/268566842b9a2322-4776f572e6bc|THE DRIEMS UNIVERSITY ODISHA ACT, 2022]]
+- [[Additional Documents/act/odisha-india/bd1bf94f50c374ab-1d759d23fe51|THE ODISHA GOODS AND SERVICES TAX (AMENDMENT) ACT, 2023]]
+- [[Additional Documents/act/odisha-india/e537fc039490fe08-10ffa069b4f1|THE ODISHA GOODS AND SERVICES TAX (AMENDMENT) ACT, 2022]]
+- [[Additional Documents/act/odisha-india/84b2d58865b06bc6-cc6ee5ac972d|THE ODISHA MUNICIPAL CORPORATION (AMENDMENT) ACT, 2022]]
+- [[Additional Documents/act/odisha-india/123938478dc07e5f-95b5a6426508|THE ODISHA LOKAYUKTA (AMENDMENT) ACT., 2020]]
+- [[Additional Documents/act/odisha-india/c4dd87f732529dee-dfd398b77996|THE C. V. RAMAN GLOBAL UNIVERSITY, ODISHA ACT 2020]]
+- [[Additional Documents/act/odisha-india/82e0253d16e8d133-cb4db8678271|THE ODISHA LAND RIGHTS TO SLUM DWELLERS ACT, 2017]]
+- [[Additional Documents/act/odisha-india/7b27b2c97a2f4039-673c3977789e|The Odisha Panchayat Samiti (Re-Election of Office Bearers) Act 1977]]
+- [[Additional Documents/act/odisha-india/e6ccd3f3b71aa74a-a9b041a509a4|THE ODISHA PREVENTION OF GAMBLING ACT, 1955]]
+- [[Additional Documents/act/odisha-india/ab39ecb63b6fe8e3-d2be3a29deaf|The Odisha Shops and Commercial Establishments Act, 1956]]
+- [[Additional Documents/act/odisha-india/df028aae209cd555-48928b018614|Orissa Improvement in Irrigation Act, 1955 (ଓଡିଶା ଉନ୍ନତିମୂଳକ ଦେୟ ଅଧିନିୟମ, 1955)]]

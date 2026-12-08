@@ -1,0 +1,17 @@
+# notification — state-puducherry
+
+- [[Additional Documents/notification/state-puducherry/f1a364e9278fd22a-304cb9e8cfe9|Scheme of Conferring “Puduvai Kalaimamani Award” to Eminent Scholars / Artistes in Tamil, Telugu and Malayalam languages in the Union territory of Puducherry]]
+- [[Additional Documents/notification/state-puducherry/6e1bf4d2db4d4378-76aef7a1aa17|The Puducherry One-Time Regularization Scheme for the unpermitted constructions and deviations 2025]]
+- [[Additional Documents/notification/state-puducherry/c787ef5a95ef70cc-6a4494e05048|State Action Plan on Air Pollution Control for the U.T. of Puducherry]]
+- [[Additional Documents/notification/state-puducherry/e19ec7038269c614-0ab01bea84ee|Puducherry Building Bye-Laws and Zoning Regulations (Amendment), 2024]]
+- [[Additional Documents/notification/state-puducherry/6ea03d407f1cc326-c3df46f69513|Puducherry Building Bye-laws and Zoning Regulations (Amendment), 2023]]
+- [[Additional Documents/notification/state-puducherry/b542f873c3cf46e1-f871500f9a7e|Puducherry Building Bye-Laws and Zoning (Amendment) Regulations, 2021]]
+- [[Additional Documents/notification/state-puducherry/a44e3f77e8e30dc9-b2f853c2609b|The Madras High Court E-Filling Rules, 2020]]
+- [[Additional Documents/notification/state-puducherry/9b3d5550fd6d6b0e-84efff81a225|Puducherry Building Bye-laws and Zoning Regulations (Amendment), 2020]]
+- [[Additional Documents/notification/state-puducherry/93d8686a962f3ba2-a14ceecc5608|The Directions]]
+- [[Additional Documents/notification/state-puducherry/c7fe26bff1037d34-ed2838d6e263|Puducherry Building Bye-Laws and Zoning Regulations (Amendment), 2017]]
+- [[Additional Documents/notification/state-puducherry/24e3f3d1ee7c4da8-79457cda9756|Puducherry Building Bye-Laws and Zoning Regulations (Amendment), 2017]]
+- [[Additional Documents/notification/state-puducherry/acfd413680628bb8-04892e52a555|Puducherry Building Bye-laws and Zoning Regulations (Amendment), 2014]]
+- [[Additional Documents/notification/state-puducherry/06929f4c3de837a3-63c4786b0a3f|Union territory of Puducherry Victim Assistance (Amendment) Scheme, 2013]]
+- [[Additional Documents/notification/state-puducherry/5101658fc9abd16d-86669c0d7676|Union territory of Puducherry Victim Assistance Scheme, 2012]]
+- [[Additional Documents/notification/state-puducherry/789b8d7d3edf4cfe-c32a4f9d8a74|Puducherry Building Bye-laws and Zoning Regulations (Amendment), 2013]]

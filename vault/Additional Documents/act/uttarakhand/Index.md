@@ -1,0 +1,15 @@
+# act — uttarakhand
+
+- [[Additional Documents/act/uttarakhand/2328b445f963cb46-68fbcabdeafe|Uttarakhand Bhasha Sansthan Act, 2018]]
+- [[Additional Documents/act/uttarakhand/dbab01bdddfd19c2-6020436836df|Uttarakhand Act No. 05 of 2015 (Motherhood University Act, 2014)]]
+- [[Additional Documents/act/uttarakhand/a5570f363b804515-74b0e393053f|Uttarakhand State Mineral Development Board Act, 2014]]
+- [[Additional Documents/act/uttarakhand/acc3ffe323ec6b1d-38ef3dd8ef77|Uttarakhand State Resettlement and Development Council Act, 2014 (उत्तराखण्ड राज्य पुनर्वासना विकास परिषद अधिनियम, 2014)]]
+- [[Additional Documents/act/uttarakhand/071b64b03ab72951-ec0c3e6ce682|Uttarakhand Road Infrastructure Safety Act, 2014 (उत्तराखण्ड सड़क संरचना सुरक्षा अधिनियम, 2014)]]
+- [[Additional Documents/act/uttarakhand/310ef2e624dfbc47-64e0bae6f59a|Uttarakhand Goods in Local Areas Entry Tax Act, 2008 (उत्तराखण्ड माल के स्थानीय क्षेत्रों में प्रवेश पर कर अधिनियम, 2008)]]
+- [[Additional Documents/act/uttarakhand/fd793a747f928bb4-149c87108ce9|Uttarakhand Police Act, 2007 (उत्तराखण्ड पुलिस अधिनियम, 2007)]]
+- [[Additional Documents/act/uttarakhand/7192699002ddd522-f44551c11448|Uttarakhand Unaided Private Professional Educational Institutions (Admission and Fee Regulation) Act, 2006]]
+- [[Additional Documents/act/uttarakhand/fde957f954a5bd0f-25351eb63735|Uttarakhand Protection of Interests of Depositors (in Financial Establishments) Act, 2005]]
+- [[Additional Documents/act/uttarakhand/d0d8254e8a2e9fb2-4129743a8b57|Uttarakhand Him Giri Vishwavidyalaya Act, 2003]]
+- [[Additional Documents/act/uttarakhand/11c8b1537026dcfe-8b7c1321b9b0|Uttarakhand Matsya Adhiniyam, 2003 (उत्तराखण्ड मत्स्य अधिनियम, 2003)]]
+- [[Additional Documents/act/uttarakhand/0b3cfd03153d50b2-c5c6b1a8914b|Uttarakhand State Council of Higher Education Act, 1995]]
+- [[Additional Documents/act/uttarakhand/1d783c172f6d36ab-70d0cfeb0046|The Uttarakhand (the Uttar Pradesh Land Revenue Act, 1901) (Amendment) Act, 2022]]

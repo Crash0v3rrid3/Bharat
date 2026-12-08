@@ -1,0 +1,17 @@
+# legislation-act — state-madhya-pradesh
+
+- [[Additional Documents/legislation-act/state-madhya-pradesh/4b51ac1235108961-06a5d54100e8|The Madhya Pradesh Vidyut Sudhar Adhiniyam, 2000]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/af449d27525d1689-52774c88e601|Madhya Pradesh Sarvajanik Upakramon Ke Karmachariyon Ka Lok Seva Me Samviliyan Pratishedh Adhiniyam, 2000]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/821d5797c0045ab9-c76461f1697f|Madhya Pradesh Rajya Pichhada Varg Ayog Adhiniyam, 1995]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/88e6b81e1415c5ad-ae10bc5f1fe1|The Madhya Pradesh Zila Yojana Samiti Adhiniyam, 1995]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/4d53b3acb5be3e52-6ff6ed2e5527|The Madhya Pradesh Lokayukt Evam Up-Lokayukt Adhiniyam, 1981]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/55d8891da1aa83cc-9c377a4a985e|The M.P. Samaj Ke Kamjor Vargon Ke Krishi Bhumi Dharakon Ka Udhar Dene walon Ke Bhumi Hadapane Sambandhi Kuchakron Se Paritran Tatha Mukti Adhiniyam, 1976 (M.P. Act No. 3 of 1977)]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/9dc1d4d0f7f3d474-6cb842fba367|The Madhya Pradesh Griha Nirman Mandal Adhiniyam, 1972 (No.3 of 1972)]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/2f56837bff61324e-b6cf17c4f2bc|Madhya Pradesh Irrigation Act, 1931]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/92c9f29faafe6c78-aaf3da9a9423|The Madhya Pradesh State Aid to Industries Act, 1958]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/9367ee592d71df15-9f498f6ded09|Madhya Bharat Sinhastha Mela Act, 1955]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/1c792e1cc428537a-25372273eb19|THE MADHYA PRADESH EXCISE ACT, 1915]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/19b1b244749337f6-d7641109061c|The Madhya Pradesh Municipalities Act, 1961]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/2594a348e5452158-0ee0f4f9e038|The Madhya Pradesh Vidyut Shulk Adhiniyam, 2012]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/ccd5e423206e153e-5a6a92552fcb|Madhya Pradesh Municipal Corporation Act, 1956]]
+- [[Additional Documents/legislation-act/state-madhya-pradesh/bb39368f400fd4aa-16c71a094301|The Madhya Pradesh Lok Seva (Anusuchit Jatiyon, Anususchit Janjatiyon aur Anya Pichhade Vargon ke Liye Aarakshan) Adhiniyam, 1994]]

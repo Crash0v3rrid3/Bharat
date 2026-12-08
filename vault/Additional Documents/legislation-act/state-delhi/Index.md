@@ -1,0 +1,15 @@
+# legislation-act — state-delhi
+
+- [[Additional Documents/legislation-act/state-delhi/a260c4becce1620e-8a287ed865ba|THE DELHI MUNICIPAL CORPORATION (AMENDMENT) ACT, 2022]]
+- [[Additional Documents/legislation-act/state-delhi/d13997ff60a1a4de-e4124fbb9116|THE NATIONAL CAPITAL TERRITORY OF DELHI (RECOGNITION OF PROPERTY RIGHTS OF RESIDENTS IN UNAUTHORISED COLONIES) ACT, 2019]]
+- [[Additional Documents/legislation-act/state-delhi/caa5501dcf354cdf-e022f7fa43ed|The Delhi Entertainments and Betting Tax (Amendment) Act, 2012]]
+- [[Additional Documents/legislation-act/state-delhi/761c9cd9c30d700e-d347e6dd5920|The Delhi Fire Service Act, 2007 (Delhi Act 2 of 2009)]]
+- [[Additional Documents/legislation-act/state-delhi/069e491a38e35850-22ae819cedfa|The Delhi Prevention of Defacement of Property Act, 2007 (Delhi Act 1 of 2009)]]
+- [[Additional Documents/legislation-act/state-delhi/83122e9952447dca-c355252d8a69|THE DELHI FIRE PREVENTION AND FIRE SAFETY ACT, 1986]]
+- [[Additional Documents/legislation-act/state-delhi/48881475cd0f80a9-2943a29bf8a8|Delhi School Education Act, 1973 (Act No. 18 of 1973)]]
+- [[Additional Documents/legislation-act/state-delhi/370cf74717d107f4-187fe16e4167|THE DELHI SCHOOL EDUCATION ACT, 1973]]
+- [[Additional Documents/legislation-act/state-delhi/aff02e29b4884db9-6e84d3450475|THE DELHI RENT CONTROL ACT, 1958]]
+- [[Additional Documents/legislation-act/state-delhi/704797653d3bc990-fb93b9a39154|THE DELHI MOTOR VEHICLES TAXATION ACT, 1962]]
+- [[Additional Documents/legislation-act/state-delhi/3303c625724c5a0e-9e4372e06146|THE DELHI MUNICIPAL CORPORATION ACT, 1957]]
+- [[Additional Documents/legislation-act/state-delhi/7043b107f0f63208-c2bb3ec44946|Delhi Panchayat Raj Act, 1954 (Act No. 3 of 1955)]]
+- [[Additional Documents/legislation-act/state-delhi/b1fc655df3cbd45a-dfaffe9db4f6|The Delhi Commission for Safari Karamcharis Act, 2006]]

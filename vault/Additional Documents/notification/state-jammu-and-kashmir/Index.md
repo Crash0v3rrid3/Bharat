@@ -1,0 +1,16 @@
+# notification — state-jammu-and-kashmir
+
+- [[Additional Documents/notification/state-jammu-and-kashmir/6836cf71fe980f9d-a968e1100e9c|Amendments to the Jammu & Kashmir Unified Building Bye-Laws, 2021 (UBBL-2021)]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/901b3e6cc16ed017-005fbcc603b0|प्री-भाबे वन्यजीव अभ्यारण्य (जम्मू-कश्मीर) पर्यावरणीय संवेदनशील क्षेत्र]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/76f8fc61fac1e3d6-62190e6b77e1|Guidelines for Issuance/Renewal of Identity Cards to Enrolled Advocates]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/db7bc00df4944af0-1d1fd117f347|The Jammu and Kashmir Higher Judicial Service Rules, 2009 (Amendment)]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/fa5b19985b2b158d-1aa69c0b2688|Jammu and Kashmir Public Services Guarantee Rules, 2011 (Amendment regarding Online Services)]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/bc143d9c80597321-7e64f117d52e|Kais Wildlife Sanctuary (Notification)]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/c45fe1ef0eac64dc-a1b5b65d77a1|जम्मू-कश्मीर संघ राज्य क्षेत्र पुनगठन (केन्द्रीय कानून में अनुकूलन) सार्वजनिक अधिसूचना, 2020]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/5918236b2fc47af0-27b8c886f583|J&K Tsofofodrk Vykok Vyavastha, 2019]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/01d9af4c052fc68e-ce559e2061b6|The J&K Govt. Gazette, 5th March, 2018/14th Phal., 1939. (No. 48-e)]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/0fc9762077390400-3a3ff8537a58|Notification SRO-460 of 2017 (Revision of Minimum Wages)]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/2f091f75b233af57-17ee98540a00|Notification regarding tax on Intra-State supplies by electronic commerce operator for specified services]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/e9c6a20607388389-fd6579e32b6e|Notification regarding tax on intra-State supplies for specific services by electronic commerce operator]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/9b0b40c28cdfeb4e-30921a89a3a5|SRO - GST-4]]
+- [[Additional Documents/notification/state-jammu-and-kashmir/3f9d12d0ac5cc4cc-1a7a87ae14ca|Notification conducting of Annual Survey of Industries 2015-16 and NSS 74th Round on, "Service Sector Enterprises" (SRO-400)]]

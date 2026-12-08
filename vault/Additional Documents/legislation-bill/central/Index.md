@@ -1,0 +1,15 @@
+# legislation-bill — central
+
+- [[Additional Documents/legislation-bill/central/cc67b07ea8fc7229-6ee731a1919f|The Finance Bill, 2026]]
+- [[Additional Documents/legislation-bill/central/06741e250d5ec406-ec24be0b68ae|THE FINANCE BILL, 2025]]
+- [[Additional Documents/legislation-bill/central/c10a800e45eec5fd-1f05f35ae8c9|THE PREVENTION OF MONEY LAUNDERING (AMENDMENT) BILL, 2025]]
+- [[Additional Documents/legislation-bill/central/772d7d230a596269-49e429a156ee|THE FINANCE (NO. 2) BILL, 2024]]
+- [[Additional Documents/legislation-bill/central/8b6981414f32b438-4530d9b4824c|THE NATIONAL DENTAL COMMISSION BILL, 2023]]
+- [[Additional Documents/legislation-bill/central/f4a5f1407f02ec23-9f5783ad01cf|The Finance Bill, 2021]]
+- [[Additional Documents/legislation-bill/central/e639abeff3a99aaa-d963268b1b82|THE FINANCE BILL, 2020]]
+- [[Additional Documents/legislation-bill/central/1e6b0ab772a40a6b-63932da69be5|THE DIRECT TAX VIVAD SE VISHWAS BILL, 2020]]
+- [[Additional Documents/legislation-bill/central/d45db21f8627f997-3143b96d00fc|The Finance (No. 2) Bill, 2019]]
+- [[Additional Documents/legislation-bill/central/d6a868dcbd16bf5c-08e16ccb162e|THE CINEMATOGRAPH (AMENDMENT) BILL, 1958]]
+- [[Additional Documents/legislation-bill/central/b679aaf7ee82e85d-d9c066b6e11e|The National Dental Commission Bill, 2023]]
+- [[Additional Documents/legislation-bill/central/9f6b4e243e47f06e-e244b656dcb2|THE COASTAL SHIPPING BILL, 2024]]
+- [[Additional Documents/legislation-bill/central/8f1f93f4b36b678a-5bf92543e427|THE PERSONAL DATA PROTECTION BILL, 2019]]

@@ -1,0 +1,614 @@
+---
+doc_id: "5be2de1229a33e818195fd0b6929c0b2d356c0160e8a954bc280860fa3e782df"
+document_title: "U.P. Disaster Management (Flood, Earthquake and Trauma & Mass Casualty) Rules, 2025"
+document_type: "Rules"
+document_jurisdiction: "State (Uttar Pradesh)"
+issuing_authority: "Government of Uttar Pradesh"
+issue_date: "Unknown"
+source: "https://huggingface.co/datasets/KanoonGPT/indian-legal-documents/tree/2076bfec32606be71d5d86d5964678b9ee5fac9a"
+source_license: "Apache-2.0 (compilation)"
+text_sha256: "39cdedd03aa18e142a38f55d7e03bd11b32f801ae683d22cee5111e7cdd040be"
+verification: "unverified_source_transcription"
+---
+
+# U.P. Disaster Management (Flood, Earthquake and Trauma & Mass Casualty) Rules, 2025
+
+==> picture [42 x 13] intentionally omitted <==
+==> picture [40 x 13] intentionally omitted <==
+==> picture [28 x 15] intentionally omitted <==
+|SL.|NameofPost|No.of|| SourceofRecruitment Payscale|
+|---|---|---|---|
+|No. 1 2 3 4 5 6 7 8||ProjectDirectorFlood Management(SectionalHead) |ProjectDirectorSeismicandother Hazard.(SectionalHead) |ProjectDirectorTraumaandMass Casualty.(SectionalHead) |ProjectDirectorEmergency Operation(SectionalHead) |ProjectExpert(FloodControl) |ProjectExpert(FloodWarningand| informationSystem) | |ProjectExpert(Agriculture) | |ProjectExpert(Seismology)|Posts 01| 01 01 01 01 01 01 01|DirectRecruitmentbyU.P.| PayMatrixLevel-12 PublicServiceCommission| (Rs.78.,800-2,09,200) |DirectRecruitmentbyU.P.| PayMatrixLevel-12 PublicServiceCommission| (Rs.78,800-2,09,200) |DirectRecruitmentbyU.P.| PayMatrixLevel-12 publicServiceCommission| (Rs.78,800-2,09,200) |DirectRecruitmentbyU.P.| PayMatrixLevel-12 PublicServiceCommission| (Rs.78,800-2,09,200) |DirectRecruitmentbyU.P.| PayMatrixLevel-09 PublicServiceCommission| (Rs.53,100-1,67,800) |DirectRecruitmentbyU.P. PayMatrixLevel-09 PublicServiceCommission| (Rs.53,100-1,67,800) |DirectRecruitmentbyU.P.| PayMatrixLevel-09 PublicServiceCommission| (Rs.53,100-1,67,800) |DirectRecruitmentbyU.P.| PayMatrixLevel-09 PublicServiceCommission| (Rs-53,100-1,67,800)|
+|9||ProjectExpert(CivilStructure)|01||DirectRecruitmentbyU.P.| PayMatrixLevel-09 PublicServiceCommission| (Rs.53,100-1,67,800)|
+|10||ProjectAssociate(Incident CommandandEmergency|01||DirectRecruitmentbyU.P. |PayMatrixLevel-09 PublicServiceCommission| (Rs.53,100-1,67,800)|
+|11|Management) |ProjectCoordinator(Training)|01||DircetRecruitmentbyU.P.| PayMatrixLevel-09 PublicServiceCommission| (Rs.53,100-1,67,800)|
+AppendixB
+AppendixB
+[SeeRule4 (2)
+and20(2)andrule-5]
+Sl. No.
+NameofPost
+No.of Posts
+`
+SourceofRecruitment`
+1
+`
+`
+AssistantAccountant
+01
+`
+DirectRecruitment<br>U.P.Subordinate`
+ServiceSclection
+Commission
+2
+`
+`
+JuniorAssistant
+01
+`
+DirectRecruitment<br>by<br>U.P.Subordinate`
+ServiceSelection
+Commission
+AppendixC
+(Seerule-8)
+NameofPost
+EducationalQualificationandExperience
+ProjectDirector,Flood
+BEorB.Tech.degreeinMechanicalorCivilfromanyUniversity
+Management
+establishedbylawinIndiaand15yearsofexperienceinthe field
+(SectionalHead)
+ofdisastermanagement. Inthisexperience,thecandidatehaving
+experienceoffloodmanagementworkinanyproject/programof
+CentralorStateGovernmentwillbegivenfirstpreferenceonthe
+basisofdurationandthecandidatehavingexperienceofflood
+managementworkfroma non-governmentinstitutionwillbegiven
+sccondpreference.
+ProjectDirector,Seismic andotherHazard's
+BE or B.Tech. degree in Earthquake Science or Structural EngineeringorCivilfromanyuniversityestablishedby lawin
+(SectionalHead)
+India and 15 years of experience in the field ofdisaster
+management. Inthisexperience,thecandidatehavingexperience
+ofcarthquakemanagementwork inany project /programofthe
+CentralorStateGovernmentwillbegivenfirstpreferenceonthe
+basis of duration and the candidate having experience of
+carthquakemanagementworkfroma non-governmentinstitution
+willbegivensecondpreference.
+ProjectDirector,Trauma
+MBBSdegreefromanyUniversityestablishedbylawin.Indiaand
+andMassCasualty
+15yearsofexperienceinthe field ofdisastermanagement.Inthis
+(SectionalHead)
+experience,thecandidatehavingexperienceofhealthmanagement
+ortraumaandmasscasualtyworkinanyproject/programofthe
+centralorstategovernmentwill begivenfirstpreferenceonthe basisofdurationandthecandidatehavingexperienceofhealth
+management ortraumaand mass casualtyworkfrom anon-
+governmentinstitutionwillbegivensecondpreference.
+ProjectDirectorEmergency
+GraduatedegreefromanyUniversityestablishedbylawinIndia
+Operation(SectionalHead)
+withpostgraduatediplomaordegreeindisastermanagementand
+15yearsofexperienceinthe fieldofdisastermanagement.Inthis
+experience, the candidate having experience of disaster
+managementandemergencyoperationinanyproject/programof
+centralorstategovernmentwillbegivenfirstpreferenceonthe
+basis ofdurationandthecandidatehavingexperienceofdisaster
+managementandemergencyoperationfrom anon-governmental
+institutionwillbegivensecondpreference.
+ProjectExpert
+BEorB.Tech.degreeinMechanicalorCivilfromanyUniversity
+(FloodControl)
+establishedbylawinIndiaand05yearsexperienceinthefieldof
+disastermanagement. In thisexperience,thecandidatehaving
+experienceoffloodmanagementworkinanyproject/ programof
+theCentralorStateGovernmentwillbegivenfirstpreferenceon
+thebasisofdurationandthecandidatehavingexperienceofflood
+managementworkfroma non-governmentinstitutionwillbegiven
+secondpreference.
+ProjectExpert
+BEorB.Tech.degrecinMechanicalorCivilfromanyUniversity
+(Floodwarningand
+establishedbylawinIndiaand05yearsexperienceinthe fieldof
+informationinsystem)
+disastermanagement. Inthisexperience,thecandidatehaving
+experience of flood management and flood warning and
+informationworks inanyproject/programofCentral or State
+Governmentwillbegivenfirstpreferenceonthebasisofduration
+andthecandidatehavingexperienceoffloodmanagementand
+floodwarningand informationworksfrom anon-government
+institutionwillbegivensecondpreference.
+TR
+TRSRT,25BRI,2025 25
+ProjectExpert (Agriculture) ProjectExpert (Seismology)
+Bachelor'sdegreeinAgriculturefromanyUniversityestablished bylaw inIndiaand05yearsexperienceinthefieldofDisaster Management.Inthisexperience,candidateshavingexperienceof agriculturalmanagementinthecontextofdroughtmanagementor other disasters i anyproject/program ofCentral or State Governmentwillbegivenfirstpreferenceonthebasisofduration andcandidateshavingexperienceofagriculturalmanagement in thecontextofdroughtmanagementorotherdisastersfromany non-governmentalorganizationwillbegivensecondpreference. BE or B.Tech. degrec in Earthquake Science orGeology or StructuralEngineeringorCivilfromanyuniversityestablishedby law in Indiaand05 yearsexperience in the fieldofdisaster management.Inthis experience,thecandidatehavingexperienceof earthquakemanagementwork inanyproject /programofthe CentralorStateGovernmentwillbegivenfirstpreferenceonthe basis of duration and the candidate having experience of earthquakemanagementworkfrom anon-governmentinstitution willbegivensecondpreference.
+11
+ProjectExpert (CivilStructure) ProjectAssociate (IncidentCommandand EmergencyManagement) ProjectCoordinator (Training) AssistantAccountant
+BEorB.Tech.degreeinStructuralEngineeringorCivilfromany UniversityestablishedbylawinIndiaand05yearsexperiencein thefieldofdisastermanagement.Inthisexperience,thecandidate havingexperienceofearthquakeresistantbuildingconstruction technologyorearthquakemitigationandmanagementworkinany project/ programoftheCentralorStateGovernmentwill begiven firstpreferenceonthebasisofdurationandthecandidatehaving experienceofearthquakeresistantbuildingconstructiontechnology orcarthquake mitigationandmanagement work from a non- governmentinstitutionwillbegivensecondpreference GraduatedegreefromanyUniversityestablishedbylawinIndia withdegrec ordiploma indisastermanagementand05 years experfenceinthefieldofdisastermanagement.Inthisexperience, the candidate having experience ofdisastermanagement and emergencyoperationworkinanyproject /programofthecentral orstategovernmentwillbegivenfirstpreferenceonthebasisof duration and the candidate having experience of disaster management and emergency operation work from a non- governmentinstitutionwillbegivensecondpreference. GraduatedegreefromanyUniversityestablishedbylawinIndia withdegree ordiploma in disastermanagementand 05years experienceinthefieldofdisastermanagement.Inthisexperience, thecandidatehavingexperienceoftrainingandcapacitybuilding inthefieldofdisastermanagementinanyproject/ programofthe CentralorStateGovernmentwillbegivenfirstpreferenceon the basisofdurationandthecandidatehavingexpericnceoftraining andcapacitybuildinginthefieldofdisastermanagementfroma non-governmentalorganizationwillbegivensecondpreference. Bachelor'sdegreeinCommercefroma Universityestablishedby lawinIndiaand"O"LevelDiplomainComputerOperationfrom anInstituterecognizedbytheGovernmentand3 yearsexperience
+JuniorAssistant
+inthefieldofAccountancy. Intermediate orequivalentqualificationprescribedbytheState Governmentandminimumspeedof25wordsperminuteand30 wordsperminuteinHindiandEnglishtypingrespectivelyand `CCCcertificateincomputeroperationawardedbyD.O.EACC]
+S.No.
+Post
+RolesandResponsibilities
+ProjectDirector Flood
+PreparationofStateDM(flood)Plan; ReviewthéDM(flood)planspreparedbythedepartmentsofthe
+GovernmentoftheState:
+ii.
+Development ofguidelines regarding flood management to be
+followedbythedepartmentsoftheGovernmentoftheStateforthe
+purposesofintegrationofmeasuresforpreventionoffloodandflood
+mitigation in theirdevelopmentplansandprojects and provide
+necessarytechnicalassistancetherefor;
+coordinatetheimplementationoftheStateDM(Flood)Plan;
+Adviseprovisionoffundsforfloodmitigation,floodpreparedness&
+floodmanagement;
+review the measures being taken for flood mitigation, flood
+preparednessbythedepartmentsoftheGovernmentoftheStateand issuesuchguidelinesasmaybenecessary:
+vii.
+examinethevulnerabilityofdifferentpartsoftheState toflood
+disastersandspecifymeasurestobetakenforfloodpreventionor
+mitigation;
+providenecessarytechnical assistance orgiveadvice to District
+Authorities and local authorities for carrying out their flood
+managementrelatedfunctionseffectively;
+develop State level response plans and guidelines for flood
+management;
+monitortheimplementationofdisastermanagement(Flood)plans
+preparedbythedepartmentsof theGovernmentoftheStateand
+DistrictAuthorities;
+xi.
+evaluatepreparednessatallgovernmentalornon-governmentallevels
+torespondtoanythreateningfloodsituationandgivedirections,
+wherenecessary,forenhancingsuchpreparedness;
+xii.
+advise,assistandcoordinatetheactivitiesoftheDepartmentsof the
+GovernmentoftheState,DistrictAuthorities,statutorybodiesand
+othergovernmentalandnon-governmentalorganisationsengagedin
+floodmanagement;
+Xiii.
+providenecessarytechnical assistance orgiveadvice to District
+Authoritiesandlocalauthoritiesandcoordinateforcarryingouttheir
+functionseffectivelyregardingfloodmanagement;
+xiv.
+Research,study,documentation,IECdevelopment;
+xv.
+provideinformationtotheNationaland otherconcernauthorities
+relatingtodifferentaspectsoffloodmanagement;
+Xvi.
+laydown,reviewandupdateStatelevelresponseplans andguidelines
+andensurethatthedistrictlevelfloodplansareprepared,reviewed
+andupdated;
+performsuchotherfunctionsasmaybeassignedtoitbytheState
+Authorityorasitmayconsidernecessary.
+ProjectDirector
+PreparationofStateDM(earthquakesafety)Plan;
+Seismicand otherhazard
+Review the DM (earthquake safety) plans prepared by the departmentsoftheGovernmentoftheState; Developmentofguidelinesregardingcarthquakemanagementtobe
+followedbythedepartmentsoftheGovernmentoftheStateforthe
+purposesofintegrationofearthquakemitigationintheirdevelopment
+plansandprojectsandprovidenecessarytechnicalassistancetherefor;
+coordinatetheimplementationoftheStateDM(earthquakesafety)
+Plan;
+adviseprovisionoffundsforearthquakeriskmitigation,earthquake
+preparedness& relief; " review the measures being taken for _carthquake _mitigation,
+TER
+TRFEERTE,25BRAY,2025 27
+earthquakesafetypreparednessbythedepartmentsof theGovernment oftheStateandissuesuchguidelinesasmaybenecessary;
+examinethevulnerabilityofdifferentpartsoftheStatetoearthquake disastersandspecifymeasurestobetakenformitigationoflossess
+fromearthquake;
+providenecessarytechnicalassistance orgiveadvice toDistrict Authoritiesandlocalauthorities forcarryingouttheirearthquake
+safetyrelatedfunctionseffectively;
+develop Statelevelresponseplansandguidelinesforearthquake
+disaster;
+monitor theimplementation ofdisastermanagement(earthquake safety)planspreparedbythedepartmentsof theGovernmentofthe StateandDistrictAuthorities;
+xi.
+evaluatepreparednessatallgovernmentalornon-governmentallevels to respond to earthquake situation and give directions, where
+necessary,forenhancingsuchpreparedness;
+xii.
+advise,assistandcoordinatetheactivitiesoftheDepartmentsofthe GovernmentoftheState,DistrictAuthorities,statutorybodiesand othergovernmentalandnon-governmentalorganisations ie. civil/ architectassociation,builderassociationetc.engagedinearthquake
+safetyandmanagement;
+Research,study,documentation,[ECdevelopment;
+providenecessarytechnical assistance or give advice to District Authoritiesandlocalauthorities forcarrying outtheirfunctions
+effectivelyregardingearthquakesafety;
+provideinformationtotheNationalandotherconcernauthorities relatingtodifferentaspectsofearthquakesafety;
+xvi.
+laydown,reviewandupdateStatelevelresponseplansandguidelines andensurethatthedistrictlevelearthquakesafetyplansareprepared,
+reviewedandupdated;
+Vil
+performsuchotherfunctionsasmaybeassignedtoitbytheState
+Authorityor asitmayconsidernecessary.
+3
+roject
+Directos
+PreparationofStateDM(Trauma& Masscasualtyandepidemic
+`
+casualty<br>[Trauma`
+`andmass
+`
+oftheState;
+Developmentofguidelines forhospitalsregardingpreparation `of
+‘hospitalsafetyplans;
+coordinatetheimplementationoftheStateDM(Trauma& Mass
+casualtyandepidemicmanagement)Plan;
+recommendprovisionoffundsforTrauma& Masscasualty,epidemic managementandhealthsafetypreparednessmeasures; reviewthemeasuresbeingtakenforsafehospitals;
+examinethepreparednessofhospitals;
+providenecessarytechnicalassistanceinregardtoTrauma& Mass
+casualtyandepidemicmanagement; develop State level Trauma & Mass casualty and epidemic
+managementresponseplans;
+Research,study,documentation,IECdevelopment. evaluatepreparednessatallgovernmentalornon-governmentallevels for enhancing health safety and Trauma & Mass casualty
+xii.
+preparednessandepidemicmanagement; advise,assistandcoordinatetheactivitiesoftheDepartmentsofthe GovernmentoftheState,DistrictAuthorities,statutorybodiesand
+othergovernmentalandnon-governmentalorganisationsie.IMA, Nursinghomeassociation,Pvt.bloodbanks,etc.engagedinTrauma &Masscasualtymanagementandepidemicmanagement;
+TR
+YRTRTNE,26FRER],2025
+Xiii.
+provideinformationtotheNationalandotherconcernauthorities
+relating to health and Trauma & Mass casualty and epidemic
+management;
+Xiv.
+performsuchotherfunctionsasmaybeassignedtoitbytheState
+Authorityorasitmayconsidernecessary.
+4
+`[
+Project`
+Director]
+i.
+[Emergency
+includingEmergencymanagementandQperationplan;
+[Operations
+Coordination and Management of Emergencies, Emergency
+OperationCenter,Crisismanagement;
+PreparationandimplementationofStateDM/crisismanagementPlan.
+LiaisonwithCWC,Irrigationcontrolroom,IMD,RemoteSensing
+Centerandotherstateornationallevelcontrolroomsforgathering
+carlywarning;
+Reviewthedisastermanagementandresponseplanspreparedbythe
+Vi
+departmentsoftheGovernmentoftheState; lay"downguidelines tobefollowed bythedepartmentsofthe GovernmentoftheStateforthepurposesofdisastermitigationand
+emergencyresponse;
+Vii.
+Coordination with all other Emergency Operation Centers i.c.
+concerneddepartment’sEOCs, National, districtEOCsandother
+controlrooms.Preparationofemergencyreports;
+viii.
+coordinate,reviewandmonitortheintegration& mainstreamingof
+DisasterRiskReductionindepartmentalplans& policiessoinorder
+toprepareforemergencyoperations;
+provideinformation totheNationalandotherconcernauthorities
+relatingtodisasterandemergencymanagement; y
+recommend provisions of funds for emergency management,
+mitigationandpreparednessmeasuressothatemergencyopemnon
+couldbecarriedoutproperlyincaseofanydisaster;
+examine the vulnerabilities of the state so that emergency
+managementcouldbecarriedout.
+Xii.
+evaluate preparedness at all governmental or non-governmental
+functionariesandconductpreparednessmeasurestorespondtoany
+emergency;
+xiii.
+coordinateresponseintheeventofanythreateningdisastersituation
+ordisaster;
+Xiv.
+Capacity Buildingofallstakeholdersfordisastermanagementand
+emergencymanagement. Trainingmanagement. promote, general
+education, awareness and community training for emergency
+management.AllProjectandprogrammemanagerment;
+XV,
+advise,review,assistandcoordinatetheactivitiesoftheDepartments oftheGovernmentoftheState,DistrictAuthorities,statutorybodies andothergovernmentalandnon-governmentalorganisationsengaged
+indisastermanagementandemergencyoperation;
+XVi.
+Research,study,documenitation,IECdevelopment;
+Xvii.
+ensurethatcommunicationsystems are inorderandthedisaster
+‘managementdrillsarecarriedoutperiodically;
+xvii.
+coordinateandgivedirectionforrescue,evacuationorproviding immediatereliefsavinglivesorproperty,asmaybenecessaryinits
+opinion;
+Xix.
+ensurethatgovernmentalandnon-governmentalorganisationscarry
+outtheiremergency& reliefactivities inanequitableandnon-
+discriminatorymanner;
+Incharge of all types of Project preparation, review and
+implementationof theprojectsrelatedtoDisasterMitigation,capacity
+building,EOC,AwarenessandtrainingrelatedprojectsofUPSDMA
+fundedbyCentralorStateGovernmentorSDRForanyotherfundof
+thedepartment;
+TR
+YWSR TIE,25BAN,2025
+29
+XXi.
+disseminate information to concerned authorities for public dissemination to deal with any threatening disaster situation or
+disaster;
+performsuchotherfunctionsasmaybeassignedto itby
+the
+State
+Authorityorasitmayconsidernecessary.
+5
+Project
+Expert
+PreparationofStateDM(flood)Plan;
+Flood
+Control
+LiaisonwithCWC,lrrigationcontrolroom,IMD,Remote
+Sensing
+Centerandotherstateornationallevelcontrolroomsfor
+gathering
+carlywarning;
+disseminationoffloodearlywarning;
+ReviewtheDM(flood)planspreparedbythedepartments
+of the
+GovernmentoftheState;
+Development of guidelines regarding flood management
+to be
+followedbythedepartmentsoftheGovernmentoftheState
+forthe
+purposesofintegrationofmeasuresforpreventionofflood
+and
+flood
+mitigation in theirdevelopment plans andprojects and
+provide
+necessarytechnicalassistancetherefor;
+vi.
+review the measures being taken for flood mitigation,
+flood
+preparednessbythedepartmentsoftheGovernmentofthe
+Stateand
+issuesuchguidelinesasmaybenecessary;
+vii.
+develop State level response plans and guidelines
+for
+flood
+management;
+monitortheimplementationofdisastermanagement(Flood)
+plans
+preparedbythedepartmentsoftheGovernmentofthe
+Stateand
+DistrictAuthori
+evaluatepreparednessatallgovernmentalornon-governmental
+levels
+torespondtoanythreateningfloodsituationandgive
+directions,
+wherenegessary,forenhancingsuchpreparedness;
+Research,study,documentation,IECdevelopment;
+performsuchotherfunctionsasmaybeassignedtohim/her
+bythe
+Projectdirectorflood.
+6
+`[
+Project`
+Experf
+i.
+coordinatetheimplementationoftheStateDM(Flood)Plan;
+[Flood
+`Waming
+`
+ii.
+recommend provision offunds for flood mitigation
+and
+land
+`Information
+`
+preparednessmeasures;
+System
+.
+examinethevulnerabilityofdifferentpartsof the State toflood disastersandspecifymeasurestobetakenforfloodpreventionor
+mitigation;
+providenecessarytechnicalassistance orgive advice to Authorities and local authorities for carrying out their
+District flood
+managementrelatedfunctionseffectively;
+advise,assistandcoordinatetheactivitiesoftheDepartmentsofthe Governmentof theState,DistrictAuthorities,statutorybodiesand
+othergovernmentalandnon-governmentalorganisationsengagedin
+floodmanagement;
+providenecessarytechnicalassistance orgiveadvice
+to
+District
+Authoritiesand localauthorities forcarrying outtheir
+functions
+effectivelyregardingfloodmanagement;
+provideinformationtotheNationalandotherconcern
+authorities
+relatingtodifferentaspectsoffloodmanagement;
+iii.
+laydown,reviewandupdateStatelevelresponseplansandguidelines andensurethatthedistrictlevelflood plansareprepared,reviewed
+andupdated;
+Research,study,documentation,IECdevelopment.
+30
+TR
+YAAR TWE,25TR,2025
+i
+performsuchotherfunctionsasmaybeassignedtohim/herbythe
+Projectdirectorflood;
+7
+`
+Project<br>
+agriculture`
+Experf
+ii.
+Development of guidelines regarding crop management to be
+followedbytheconcerneddepartmentsoftheGovernmentofthe
+State forthepurposesofintegrationofmeasuresformitigation `of
+lossestoagriculturefromdrought/flood/coldwave/hailstorm/other
+disasters in their development plans and projects and provide
+necessarytechnicalassistancetherefor;
+iii.
+Support& coordinateindamageassessmenttocrops/agriculturefrom
+disasters.
+iv.
+reviewthemeasuresbeingtaken fordroughtmitigation,drought
+preparednessbythedepartmentsoftheGovernmentof theStateand
+issuesuchguidelinesasmaybenecessary;
+v.
+examinethevulnerabilityofdifferentparts oftheStatetodrought
+disastersandspecifymeasurestobetakenfordroughtmitigation;
+vi.
+providenecessarytechnicalassistanceorgiveadvice toDistrict
+Authorities and local authorities forcarrying out theirdamage
+assessment, droughtmitigationandagriculturelossmitigationrelated
+functionseffectively;
+vii.
+reviewtheimplementationofdisastermanagementplanspreparedby
+the departments of the Government ofthe State and District
+Authoritiesfromagriculturepointofview:
+viii.
+providenecessarytechnical assistance orgiveadvice to District
+Authoritiesand local authorities forcarrying out theirfunctions
+effectivelyregardingagriculturelossmitigation;
+ix.
+provideinformationtotheconcernauthoritiesrelatingtoagriculture
+loss;
+X
+Prepare,reviewandupdateStatelevelresponseplansandguidelines
+andensurethat thedistrict leveldroughtmitigationandmanagement
+plansareprepared,reviewedandupdated;
+Research,study,documentation,IECdevelopment,
+performsuchotherfunctionsasmaybeassignedtohim/herbythe
+Projectdirectordrought.
+8
+ProjectExpert
+%
+Preparationof StateDM(earthquakesafety)Plan;
+Seismology
+ii.
+Developmentofguidelinesregardingcarthquakemanagementtobe
+followedbythedepartmentsoftheGovernmentoftheStatefor the
+purposesofintegrationofearthquakemitigationintheirdevelopment
+plansand projectsandprovidenecessarytechnicalassistancetherefor;
+review the measures being taken for earthquake mitigation,
+earfhquakesafetypreparednessbythedepartmentsoftheGovernment
+oftheStateandissuesuchguidelinesasmaybenecessary;
+developStatelevelresponseplansandguidelinesforearthquake
+disaster;
+evaluatepreparednessat allgovernmentalornon-governmentallevels
+to respond to earthquake situation and give directions, where
+necessary,forenhancingsuchpreparedness;
+advise,assistandcoordinatetheactivitiesoftheDepartmentsofthe
+GovernmentoftheState,DistrictAuthorities,statutorybodiesand
+othergovernmentalandnon-governmentalorganisationsengagedin
+earthquakesafetyandmanagement;
+TR
+TRSRVTSE,25BRAW,2025 31
+Vil
+provide information to the concerned authorities relating to
+earthquake;
+Research,study,documentation,IECdevelopment;
+performsuchotherfunctionsasmaybeassignedtohim/herbythe
+ProjectdirectorSeismichazard.
+9
+ProjectExpert
+Review the DM (carthquake safety) plans prepared by the
+CivilStructure
+departmentsoftheGovernmentof theState;
+coordinatetheimplementationoftheStateDM(earthquakesafety)
+Plan;
+i
+examinethevulnerabilityofdifferentpartsoftheStatetoearthquake disastersandspecifymeasurestobetakenformitigationoflosses
+fromearthquake;
+providenecessarytechnicalassistance orgiveadvice to District
+Authoritiesandlocalauthorities forcarryingouttheirearthquake
+safetyrelatedfunctionseffectively;
+monitor the implementation ofdisastermanagement (carthquake
+safety)planspreparedbythedepartmentsoftheGovernmentofthe
+StateandDistrictAuthorities;
+Vvi.
+Prepare,reviewandupdateStatelevelresponseplansandguidelines
+andensurethatthedistrictlevelearthquakesafetyplansareprepared,
+reviewedandupdated;
+Research,study,documentation,IECdevelopment,
+performsuchotherfunctionsasmaybeassignedtohim/herbythe
+ProjectdirectorSeismichazard.
+10
+`[ProjectAssociatc
+`
+incident
+concerneddepartment’sEOCs,National, districtEOCsandother
+commandand
+controlrooms.Preparationofemergencyreports;
+Emergency
+PreparationofStatedisastermanagementplanincludingEmergency
+Management
+managementandOperationplan;
+iii.
+Coordination and Management of Emergencies, Emergency
+OperationCenter,Crisismanagement;
+PreparationandimplementationofStateDM/crisismanagementPlan;
+Reviewthedisastermanagementandresponseplanspreparedbythe
+departmentsoftheGovernmentof theState;
+Prepare guidelines to be followed by the departments of the
+Governmentofthe State forthepurposesofdisastermitigation,
+response;
+vii.
+coordinateresponseintheeventofanythreateningdisastersituation
+ordisaster;
+ensurethatcommunicationsystems are inorderandthedisaster
+managementdrillsarecarriedoutperiodically;
+coordinateandgivedirection forrescue,evacuationorproviding
+immediatereliefsavinglivesorproperty,asmaybenecessaryinits
+opinion;
+ensurethatgovernmentalandnon-governmentalorganisationscarry
+outtheiremergency& reliefactivities inanequitableandnon-
+discriminatorymanner-
+xi.
+disseminate information to concerned authorities for public
+dissemination to deal with any threatening disaster situation or
+disaster;
+==> picture [175 x 13] intentionally omitted <==
+xii.
+Research,study,documentation,IECdevelopment;
+xiii.
+performsuchotherfunctions asmaybeassigned tohim/herby
+ProjectDirectorEmergencyoperation;
+11
+Project
+1
+Building capacity ofstakeholders for coordination, review and
+Coordinator
+monitoring ofthe integration &mainstreaming ofDisasterRisk
+Training
+Reductionindepartmentalplans &policiesinordertopreparethem
+foremergencyoperations;
+ii.
+Research,study,documentation,IECdevelopment:
+iii.
+coordinatewithconcernauthoritiesrelatingtocapacitybuilding;
+iv.
+CapacityBuildingofallstakeholdersfordisastermanagementand
+emergencymanagement. Trainingmanagement, promote, general
+education, awareness and community training for emergency
+management.AllProjectandprogrammemanagement;
+v.
+advise,review,assistandcoordinatetheactivitiesoftheDepartments
+oftheGovernmentoftheState,DistrictAuthorities,statutorybodies
+andothergovernmentalandnon-governmentalorganisationsengaged
+indisastermanagementandemergencyoperation;
+vi.
+ensurethatgovernmentalandnon-governmentalorganisationscarry
+outtheiremergency& reliefactivities inanequitableandnon-
+discriminatorymanner;
+vii.
+performsuch otherfunctions asmaybeassigned tohim/herby
+ProjectDirectorEmergencyoperation.
+12
+Assistant
+1
+FinancialrecordandBooksmanagement;
+Accountant
+il
+Filesup-keepandmanagementregardingfinancialmatters;
+ii.
+ProcessingthelettersandPUCsregardingfinancialmatters;
+iv.
+performsuchotherfunctions asmaybeassigned tohim/herby
+FinanceOfficerorasitmayconsidernecessary.
+13
+`
+JuniorAssistant`
+[
+i.
+ii.
+Filesup-keepandmanagement;
+ii.
+ProcessingthelettersandPUCsforfurtheractions;
+iv.
+managementanddisposalofmattersregardingdisastermanagement;
+v.
+performsuchotherfunctionsasmaybeassignedtohim/herbyofficer
+concernedorasitmayconsidernecessary.

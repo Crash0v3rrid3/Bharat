@@ -1,0 +1,16 @@
+# notification — state-uttarakhand
+
+- [[Additional Documents/notification/state-uttarakhand/0ed59a16d1262bb6-e518bccc971e|Uttarakhand State of the Biosphere Reserve (Notification No. 4929(A))]]
+- [[Additional Documents/notification/state-uttarakhand/b75781a056c072aa-c4ab7ce709c3|नंदौर घाटी और नंदौर नील वन्यजीव अभयारण्य अधिसूचना, 2020 (Regd. No. D.L.-33004/99)]]
+- [[Additional Documents/notification/state-uttarakhand/c90d70188e87ae82-fc21393d4817|Gangotri National Park Eco-Sensitive Zone Notification, 2019]]
+- [[Additional Documents/notification/state-uttarakhand/09e36576dcf8fef9-0e02ea4076cd|नंदा देवी राष्ट्रीय उद्यान पारिस्थितिक संवेदी ज़ोन अधिसूचना, 2018 (Nanda Devi National Park Ecological Sensitivity Zone Notification, 2018)]]
+- [[Additional Documents/notification/state-uttarakhand/2609a6635fc8cdb4-a8afa6cef342|Haridwar National Biodiversity Reserve (Notification)]]
+- [[Additional Documents/notification/state-uttarakhand/3f99617e70cae486-7814d6794d32|खोल ही रायतन वन्यजीव अभयारण्य पारिस्थितिक संवेदी जोन अधिसूचना]]
+- [[Additional Documents/notification/state-uttarakhand/9b44177eb18a7269-18c2f5952006|Minipur Biosphere Reserve Notification, 2016]]
+- [[Additional Documents/notification/state-uttarakhand/c0b7af6bf0458f01-24a09754a0a3|भड़वास वन्यजीव अभयारण्य परिचालन संवेदनी जोन अधिसूचना, 2016]]
+- [[Additional Documents/notification/state-uttarakhand/9cf72c839456ea22-40adb366035e|Haridwar National Wildlife Sanctuary (Notification)]]
+- [[Additional Documents/notification/state-uttarakhand/670ff4ff63819a6a-9ad7a9144eb7|mRrj izns”k “kklu vkokl ,oa “kgjh fu;kstu vuqHkkx&3 la(;k&857@8&3&16&194 fofo/k@14]]
+- [[Additional Documents/notification/state-uttarakhand/c0319ca8866b288f-32166373c1fe|Talari Vayaviya Sanctuary Notification]]
+- [[Additional Documents/notification/state-uttarakhand/35b13b84f3aae8cd-9294b0252b6e|कालेसर राष्ट्रीय पार्क, कालेसर वन्यजीव अभयारण्य परिचिपित संवेदी क्षेत्र अधिसूचना (2016)]]
+- [[Additional Documents/notification/state-uttarakhand/a951cbb609a3123e-253bde51b76d|कालेसर राष्ट्रीय पार्क, कालेसर वन्यजीव अभयारण्य पर्यावरणीय संवेदनशील क्षेत्र अधिसूचना (सं. का.आ. 1485(अ))]]
+- [[Additional Documents/notification/state-uttarakhand/728be1b867359e31-2b23eb97bdb0|कोटवाड़ नगर पालिका (शहर, दुकान और वाणिज्यिक स्थान अधिनियम, 1962) के अधीन मुक्त शहर की अनुसूची स.ं. 5009-P/3-77-23-216-77]]

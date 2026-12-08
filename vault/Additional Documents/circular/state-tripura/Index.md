@@ -1,0 +1,15 @@
+# circular — state-tripura
+
+- [[Additional Documents/circular/state-tripura/33c8163277d42b94-d83b37f8710b|Circular No. 04/2019 – GST (State): Clarification on GST rate applicable on supply of food and beverage services by educational institution]]
+- [[Additional Documents/circular/state-tripura/82e584c9eab8c9f1-58724c271869|Circular No. 03/2019 – GST (State): Clarification on issue of classification of service of printing of pictures covered under 998386– reg.]]
+- [[Additional Documents/circular/state-tripura/365ccc47fe7aef38-a2b4c7c129cc|Circular No. 01/2019 – GST (State)]]
+- [[Additional Documents/circular/state-tripura/015ad5e176709dc4-90f56fe9e805|Circular No. 05/2019 – GST (State) on Services of Business Facilitator (BF) or a Business Correspondent (BC) to Banking Company]]
+- [[Additional Documents/circular/state-tripura/4724aedf29e717dd-122cf8c71d07|Circular No. 25/2018 – GST (State)]]
+- [[Additional Documents/circular/state-tripura/b77ccb0477b530e8-cc257347115d|Circular No. 23/2018 – GST (State): Clarification on export of services under GST regarding outsourcing]]
+- [[Additional Documents/circular/state-tripura/6009fea1cb25aac2-3c74e1224fcd|Circular No. 26/2018 – GST (State): Clarification regarding GST tax rate for Sprinkler and Drip Irrigation System – including laterals reg.]]
+- [[Additional Documents/circular/state-tripura/3e3a2ff2d8b63a7a-a4d0e90a2e47|Circular No. 18/2018 – GST (State)]]
+- [[Additional Documents/circular/state-tripura/5e8c182f3c670d93-cd0a68c65a43|Circular No. 14/2018 – GST (State)]]
+- [[Additional Documents/circular/state-tripura/1bc49a1b850c9f92-fb55cb5bfa89|Circular No. 13/2018 GST (State): Guidelines for Deductions and Deposits of TDS by the DDO under GST]]
+- [[Additional Documents/circular/state-tripura/abc470fee0717eb6-46d252d48fcd|Circular No. 11/2018 – GST (State)]]
+- [[Additional Documents/circular/state-tripura/3df8b58596e72233-c2974e28dac7|Circular No.12/2018 – GST (State)]]
+- [[Additional Documents/circular/state-tripura/2a0cb83fc2cc7809-66c7c45987f6|Circular No.10/2018 – GST (State): Clarification regarding removal of restriction of refund of accumulated ITC on fabrics - reg.]]

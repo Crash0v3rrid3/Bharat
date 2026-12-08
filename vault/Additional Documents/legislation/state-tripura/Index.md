@@ -1,0 +1,15 @@
+# legislation — state-tripura
+
+- [[Additional Documents/legislation/state-tripura/bf82fe5e19b69ae6-b1f6aa93ec80|The Tripura Jan Vishwas (Amendment of Provisions) Act, 2025]]
+- [[Additional Documents/legislation/state-tripura/ae5d428fab41b940-969e82cc851d|Acts of Tripura Legislature]]
+- [[Additional Documents/legislation/state-tripura/40b8c2b811ed2daa-56662bba51a7|The Tripura Appropriation (No.06) Act, 2020]]
+- [[Additional Documents/legislation/state-tripura/f9966cd2a35bab65-5fbe7ca1e497|The Tripura Appropriation Act, 2020 (The Tripura Act No. 03 of 2020)]]
+- [[Additional Documents/legislation/state-tripura/b3281a4194fb0128-e4ff55a150be|The Tripura Shops and Establishments (Fourth Amendment) Act, 2018]]
+- [[Additional Documents/legislation/state-tripura/718ef0697d5b762c-f360d8237e36|Tripura Motor Vehicles Tax Act, 1972]]
+- [[Additional Documents/legislation/state-tripura/70f894d9505e5dcf-bf8a275eb180|THE TRIPURA INDUSTRIES (FACILITATION) ACT, 2018 (THE TRIPURA ACT NO.5 OF 2019)]]
+- [[Additional Documents/legislation/state-tripura/e71264136981e9b9-768e824dd442|The Tripura Sales Tax Act, 1976 (Act 11 of 1976)]]
+- [[Additional Documents/legislation/state-tripura/7af3a4f003209cb1-012f20876b96|The Tripura Departmental Inquiries (Enforcement of Attendance of Witnesses and Production of Documents) Act, 1974]]
+- [[Additional Documents/legislation/state-tripura/f51288c66ccdee7a-ad244a3d21ce|The Tripura Amusements Tax Act, 1973]]
+- [[Additional Documents/legislation/state-tripura/1f6c4237a3fa6cf7-058a9424c68d|The Tripura Ancient Monuments and Archaeological Sites and Remains Act, 1997]]
+- [[Additional Documents/legislation/state-tripura/409f9667210de0b9-7ff95825972c|The Salaries, Allowances, Pension and Other Benefits of the Ministers, Speaker, Deputy Speaker, Leader of Opposition, Government Chief Whip and the Members of the Legislative Assembly (Tripura) (Ninth Amendment) Bill, 2024]]
+- [[Additional Documents/legislation/state-tripura/97ea2c927b71dfb1-41494d1c0b4e|The Tripura Purchase Tax Act, 1990 (Act 9 of 1990)]]

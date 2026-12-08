@@ -1,0 +1,17 @@
+# rules — state-orissa
+
+- [[Additional Documents/rules/state-orissa/0b91eff51e4aedc7-91253e3e8b43|General Rules and Circular Orders (Civil) Vol.- I]]
+- [[Additional Documents/rules/state-orissa/b82d933d438c9655-73e17ffdcd4d|Orissa Legal Metrology (Enforcement) Rules, 2011]]
+- [[Additional Documents/rules/state-orissa/78d7e41905f79f40-c98fefd64d1a|Civil Procedure Alternative Dispute Resolution Rules, 2007]]
+- [[Additional Documents/rules/state-orissa/a48016574cecbac8-f1c8e75dfdb7|Orissa Superior Judicial Service and Orissa Judicial Service Rules, 2007]]
+- [[Additional Documents/rules/state-orissa/f055a6c4687e1cc8-538179b74a83|Orissa Civil Services (Criteria for Selection for Appointment including Promotion) Rules, 2003]]
+- [[Additional Documents/rules/state-orissa/d5f2fbf784b80c2d-26f1fc87cdc2|Orissa District Planning Committees Rules, 2000]]
+- [[Additional Documents/rules/state-orissa/f81a849bab3e4b95-34249f5ba3ca|The Orissa Civil Service (Rehabilitation Assistance) Rules, 1990]]
+- [[Additional Documents/rules/state-orissa/0ff40acaefcff4cb-8bcbf17becb3|The Orissa Agricultural Produce Markets Rules, 1958]]
+- [[Additional Documents/rules/state-orissa/6961ac901505f287-0b48b2b3eed0|The Orissa Kendu Leaves (Control of Trade) Rules, 1962]]
+- [[Additional Documents/rules/state-orissa/1fa90e8e22f76705-12c3794d90b9|THE ORISSA FACTORIES RULES, 1950]]
+- [[Additional Documents/rules/state-orissa/0d9c622b53f68661-c3c572836dae|Rules Relating to Printed Forms (Volume II - Appellate Side, Civil) of the High Court of Judicature, Orissa]]
+- [[Additional Documents/rules/state-orissa/af79e83bf041445e-82c5563072c5|Contempt of High Court of Orissa and Courts Subordinate to it (Regulation of Proceedings) Rules, 1975]]
+- [[Additional Documents/rules/state-orissa/6061eee2a3db44a3-4f1431711b13|The Orissa Civil Service (Rehabilitation Assistance) Rules, 1990]]
+- [[Additional Documents/rules/state-orissa/89e11a8e97b1fb40-1fd76c37ef1e|CONSOLIDATED RULES AND CIRCULAR ORDERS OF THE HIGH COURT OF JUDICATURE ORISSA (CRIMINAL) VOLUME-I 1977 THIRD EDITION]]
+- [[Additional Documents/rules/state-orissa/a5c1f208c0313344-f50a887e05a5|The Orissa Treasury Code, Volume I]]

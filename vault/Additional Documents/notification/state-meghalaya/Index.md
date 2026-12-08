@@ -1,0 +1,15 @@
+# notification — state-meghalaya
+
+- [[Additional Documents/notification/state-meghalaya/494d07b20049cabd-59a510500bd9|The Gazette of Meghalaya, Part-IIA: Notifications (Office Memorandum on Assured Career Progression/Modified Assured Career Progression Schemes)]]
+- [[Additional Documents/notification/state-meghalaya/6927b9867dca93a9-2b1265dc2945|Meghalaya Journalists Welfare Scheme, 2024]]
+- [[Additional Documents/notification/state-meghalaya/0c9dd884bb88a749-91cfa79fceb9|Guidelines for eligibility/selection and identification of beneficiaries under the Government of India's Scheme "Allocation of Foodgrains under Welfare Institution and Hostel Scheme"]]
+- [[Additional Documents/notification/state-meghalaya/40a9e5a31d7a5670-e830aec06a87|The Gazette of Meghalaya (Extraordinary) No. 21]]
+- [[Additional Documents/notification/state-meghalaya/1191746412673b13-d71c8c67a4b5|नोकरेक राष्ट्रीय उद्यान परिदृश्यीय क्षेत्र (2023)]]
+- [[Additional Documents/notification/state-meghalaya/f118671be8c85b53-60bcc3c558a7|Notification No. ERTS (S) 3/2006/89 - Waiver of Stamp Duty on Loan Instruments under ECLGS and PM SVANidhi Scheme]]
+- [[Additional Documents/notification/state-meghalaya/d69167ac7017b4e8-ab234d03b38b|High Court of Meghalaya Officers and Staff (Recruitment and Conditions of Service) Rules, 2019 (First Amendment) Rules, 2020]]
+- [[Additional Documents/notification/state-meghalaya/0db60d8a31312d35-3e1770f77416|नरपुह वन्यजीव अभयारण्य परिष्कृत आरक्षित वन सन् 2017 (Meghalaya)]]
+- [[Additional Documents/notification/state-meghalaya/7e29c8047ad0cdfa-d8b7f12f50d3|नांखाइलम बायोस्फीयर रिजर्व पार्क पर्यावरण संवेदी जोन अधिसूचना]]
+- [[Additional Documents/notification/state-meghalaya/67fdeb90962e0c86-0a3e100e9776|Minipur State Biodiversity Conservation Area (Biodiversity Conservation) Notification, 2016]]
+- [[Additional Documents/notification/state-meghalaya/fe5a0635e5621a4c-7c7e1dcf0d69|Notification constituting the State Level Environment Impact Assessment Authority (SEIAA), Meghalaya]]
+- [[Additional Documents/notification/state-meghalaya/da1117712c15ed41-7bff269453f0|Notification making provisions of Meghalaya Tree (Preservation) Act, 1976 applicable to villages within 10 Km of District Council's Court Shillong]]
+- [[Additional Documents/notification/state-meghalaya/d9ac5eb41e5bfb52-a0e5123a9d87|Notifications under AFSPA, 1958 in the State of Meghalaya]]

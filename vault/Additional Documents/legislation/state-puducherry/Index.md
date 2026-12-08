@@ -1,0 +1,18 @@
+# legislation — state-puducherry
+
+- [[Additional Documents/legislation/state-puducherry/02edbf558c49596f-a044d0fa6b3c|The Puducherry Goods and Services Tax (Amendment) Act, 2021]]
+- [[Additional Documents/legislation/state-puducherry/e23975823eacf3e9-bb1121bba377|Puducherry Technological University Act, 2019 (Act No. 4 of 2020)]]
+- [[Additional Documents/legislation/state-puducherry/9067978257dcdf16-2790e58636aa|The Puducherry Excise (Amendment) Act, 2011]]
+- [[Additional Documents/legislation/state-puducherry/e0d6edf3caea2854-348b10642fe0|The Puducherry Value Added Tax Act, 2007 (Act No. 9 of 2007)]]
+- [[Additional Documents/legislation/state-puducherry/ba758347091fa9ee-59603eabc2ef|The Puducherry Value Added Tax Act, 2007 (Act No. 9 of 2007)]]
+- [[Additional Documents/legislation/state-puducherry/d65ea5ec561cbda3-c0d90e1c8ee6|The Parliamentary Secretary (Payment of Special Allowance and Prevention of Disqualification) Act, 1971]]
+- [[Additional Documents/legislation/state-puducherry/5b5130fa2baec09f-07de242e19e3|The Puducherry Home Guards Act, 1965 (Act No. 14 of 1965)]]
+- [[Additional Documents/legislation/state-puducherry/38d55250290b0620-c9c5ee2e3e29|THE PUDUCHERRY GROUND WATER (CONTROL AND REGULATION) ACT, 2002]]
+- [[Additional Documents/legislation/state-puducherry/d50b61ff7b3b64b6-4d85ff5fbb4e|The Puducherry Eyes (Authority for Use for Therapeutic Purposes) Act, 1988]]
+- [[Additional Documents/legislation/state-puducherry/f22d6456bb08cb72-2b8524a2c9be|The Puducherry Members of the Legislative Assembly (Prevention of Disqualification) Act, 1994]]
+- [[Additional Documents/legislation/state-puducherry/ebea7f6ee8f784c0-89429e89b2d9|The Puducherry Marine Fishing Regulation Act, 2008 (Act No. 6 of 2008)]]
+- [[Additional Documents/legislation/state-puducherry/5f58e58f86959f6d-805844ee0a33|THE PUDUCHERRY VILLAGE AND COMMUNE PANCHAYATS ACT, 1973 (No. 10 of 1973)]]
+- [[Additional Documents/legislation/state-puducherry/c1ac1cb185a972a5-645401da1f2e|THE PUDUCHERRY TOWN AND COUNTRY PLANNING ACT, 1969 (No. 13 of 1970)]]
+- [[Additional Documents/legislation/state-puducherry/e44ea88a5f1e4fa1-7f6df3cc01a4|The Puducherry Compulsory Elementary Education Act, 2000 (Act No. 8 of 2001)]]
+- [[Additional Documents/legislation/state-puducherry/12474d2fbd05c52e-fc17f09e033d|THE PUDUCHERRY (PUBLIC) HEALTH ACT, 1973]]
+- [[Additional Documents/legislation/state-puducherry/e959f051766eb42e-cedaa6c8b8da|The Puducherry Land Reforms (Fixation of Ceiling on Land) Act, 1973]]
