@@ -22,7 +22,7 @@ JUR_ALIAS={
     "india":"central","in":"central","union":"central","central-government":"central","central-india":"central",
     "andaman-and-nicobar-islands":"andaman-nicobar","andaman-nicobar-islands":"andaman-nicobar",
     "orissa":"odisha","jammu-and-kashmir":"jammu-kashmir","uttaranchal":"uttarakhand",
-    "dadra-and-nagar-haveli":"dadra-nagar-haveli","dadra-and-nagar-haveli-and-daman-and-diu":"dadra-nagar-haveli",
+    "dadra-and-nagar-haveli":"dadra-nagar-haveli",
     "pondicherry":"puducherry","nct-of-delhi":"delhi","national-capital-territory-of-delhi":"delhi",
 }
 # Do not collapse different jurisdictions or generic source categories.
@@ -131,9 +131,11 @@ def lookup_key(groups,j,title,y,kind=None):
     t,_,_=title_info(title,y,kind)
     if not t:return None
     local=group_key(j,t);central=group_key("central",t)
-    choices={k for k in (local,central) if k in groups and len(groups[k]["numbers"])<=1}
-    # A local and central title collision is ambiguous, never choose one.
-    return next(iter(choices)) if len(choices)==1 else None
+    choices={k for k in (local,central) if k in groups}
+    # A local and central title collision is ambiguous, even if one has conflicting metadata.
+    if len(choices)!=1:return None
+    k=next(iter(choices))
+    return k if len(groups[k]["numbers"])<=1 else None
 def no_lookup(index,j,n,y):
     choices=set(index.get((j,n,y),set()))|set(index.get(("central",n,y),set()))
     return next(iter(choices)) if len(choices)==1 else None
@@ -374,10 +376,21 @@ def run():
                     if h not in parts_cache.get(p,{}):raise ValueError("missing anchor "+m["target"])
         stats["relationship_endpoints_verified"]=len(verified_endpoints)
         stats["relationship_edges"]=sum(len(v) for v in edge_by_scope.values())
+        relationship_index=[]
+        for scope,edges in sorted(edge_by_scope.items()):
+            pairs=collections.Counter((e["source"],e["target"],e["kind"]) for e in edges)
+            rows=["# "+scope+" — relationship candidates","","Counts describe source evidence occurrences, not legal holdings or effective legal changes.",""]
+            for (s,t,kind),n in sorted(pairs.items()):
+                rows.append(f"- [[{s}]] → [[{t}]] — {kind.replace('_',' ')} ({n:,} evidence records)")
+            rel="Legal Graph/Relationships/"+scope
+            write(ROOT/(rel+".md"),"\n".join(rows)+"\n")
+            relationship_index.append(f"- [[{rel}|{scope}]] — {len(pairs):,} distinct source/target/type combinations")
+            stats["relationship_combinations"]+=len(pairs)
+        write(OUT/"Relationships/Index.md","# Statutory relationship candidates\n\nEvidence locators and hashes are in data/legal-graph/relationships/.\n\n"+"\n".join(relationship_index)+"\n")
     # Add navigable per-jurisdiction groups.
     index=["# Legal graph — instrument reconciliation","","Identity candidates preserve every original source and conflicting metadata. All links are review candidates; no legal equivalence, effective date, repeal or binding precedent is asserted.",""]
     index.extend(f"- {name.replace('_',' ').title()}: {v:,}" for name,v in sorted(stats.items()))
-    index.extend(["","## Instrument candidate groups",""])
+    index.extend(["","- [[Legal Graph/Relationships/Index|Statutory relationship candidate index]]","","## Instrument candidate groups",""])
     for j,rows in sorted(by_jur.items()):
         rel="Legal Graph/Jurisdictions/"+j
         write(ROOT/(rel+".md"),"# "+j+"\n\n"+"\n".join(f"- [[{p}|{safe(label)}]]" for p,label in rows)+"\n")
